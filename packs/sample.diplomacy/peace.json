@@ -1,0 +1,49 @@
+{
+  "draft": {
+    "parties": [
+      {
+        "slot": 0,
+        "generation": 1
+      },
+      {
+        "slot": 1,
+        "generation": 1
+      }
+    ],
+    "public": true,
+    "deadline": 40,
+    "until": null,
+    "clauses": [
+      {
+        "peace": {
+          "war": 1,
+          "withdraw_hours": null
+        }
+      },
+      {
+        "territory": {
+          "region": 0,
+          "expected": 0,
+          "controller": 1,
+          "owner": 1
+        }
+      },
+      {
+        "release": {
+          "holder": 0,
+          "owner": 1,
+          "equipment": true
+        }
+      },
+      {
+        "payment": {
+          "payer": 1,
+          "payee": 0,
+          "total": 600,
+          "installment": 200,
+          "period": 24
+        }
+      }
+    ]
+  }
+}

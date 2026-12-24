@@ -1,0 +1,96 @@
+{
+  "regions": {
+    "demo:beach": {
+      "ages": [
+        500,
+        2500,
+        500
+      ],
+      "participation_bp": 9000,
+      "unavailable": 50,
+      "jobs": [
+        100,
+        800,
+        100,
+        100
+      ],
+      "priority": [
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    "demo:east": {
+      "ages": [
+        500,
+        2500,
+        500
+      ],
+      "participation_bp": 9000,
+      "unavailable": 50,
+      "jobs": [
+        100,
+        800,
+        100,
+        100
+      ],
+      "priority": [
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    "demo:haven": {
+      "ages": [
+        500,
+        2500,
+        500
+      ],
+      "participation_bp": 9000,
+      "unavailable": 50,
+      "jobs": [
+        100,
+        800,
+        100,
+        100
+      ],
+      "priority": [
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    "demo:west": {
+      "ages": [
+        500,
+        2500,
+        500
+      ],
+      "participation_bp": 9000,
+      "unavailable": 50,
+      "jobs": [
+        100,
+        800,
+        100,
+        100
+      ],
+      "priority": [
+        0,
+        2,
+        3,
+        1
+      ]
+    }
+  },
+  "needs": {
+    "demo:food": 1
+  },
+  "satisfaction_days": 7,
+  "adaptation_days": 3,
+  "demobilization_days": 7,
+  "recovery_days": 14,
+  "transport_load_per_worker": 20
+}

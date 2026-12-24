@@ -1,0 +1,6 @@
+id = "sample.harvest"
+version = "0.1.0"
+api_version = 1
+depends = ["base"]
+rules = "rules.json"
+

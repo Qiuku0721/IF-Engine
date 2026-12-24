@@ -1,0 +1,6 @@
+format = 3
+id = "art.agenda"
+version = "0.35.0"
+api_version = 1
+depends = ["art.events@=0.35.0","art.economy@=0.32.0"]
+resources = "resources.json"

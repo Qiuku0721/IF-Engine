@@ -1,0 +1,51 @@
+﻿名称,地块,行政,归属,1939开局控制,演练12时控制,演练20时控制,1940独立开局控制,陆邻,沿海,港口ID,全球底图采样,接入缺口
+阿姆斯特丹,ns:r_amsterdam,ns:nld_n,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_haarlem ns:r_nld1 ns:r_utrecht,,,earth:r_nld,需独立地块
+安特卫普,ns:r_antwerpen,ns:bel_n,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_bel2 ns:r_bel3 ns:r_brussels ns:r_gent ns:r_middelburg ns:r_nld0 ns:r_nld2,,,earth:r_bel,需独立地块
+阿拉斯,ns:r_arras,ns:fra_s,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_fra2 ns:r_fra3 ns:r_fra5 ns:r_lille,,,earth:r_fra,需独立地块
+,ns:r_bel0,ns:bel_n,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_bel1 ns:r_brugge ns:r_fra3 ns:r_fra4,ns:sea,,,无独立城点
+,ns:r_bel1,ns:bel_s,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_bel0 ns:r_brugge ns:r_fra3 ns:r_fra6 ns:r_gent ns:r_lille ns:r_mons,,,,无独立城点
+,ns:r_bel2,ns:bel_n,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_antwerpen ns:r_bel3 ns:r_nld0,,,,无独立城点
+,ns:r_bel3,ns:bel_s,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_antwerpen ns:r_bel2 ns:r_brussels ns:r_namur,,,,无独立城点
+布赖顿,ns:r_brighton,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr2 ns:r_gbr3 ns:r_london,ns:sea,,earth:r_gbr,需独立地块
+布鲁日,ns:r_brugge,ns:bel_n,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_bel0 ns:r_bel1 ns:r_gent ns:r_middelburg,ns:sea,,earth:r_bel,需独立地块
+布鲁塞尔,ns:r_brussels,ns:bel_s,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_antwerpen ns:r_bel3 ns:r_charleroi ns:r_gent ns:r_mons ns:r_namur,,,earth:r_bel,需独立地块
+加来,ns:r_calais,ns:fra_n,ns:fra,ns:fra,ns:fra,ns:bel,ns:deu,ns:r_fra0 ns:r_fra3 ns:r_fra4,ns:sea,ns:city_calais,earth:r_fra,需独立地块
+剑桥,ns:r_cambridge,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr0 ns:r_gbr5 ns:r_gbr8 ns:r_luton,,,earth:r_gbr,需独立地块
+沙勒罗瓦,ns:r_charleroi,ns:bel_s,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_brussels ns:r_fra7 ns:r_mons ns:r_namur,,,earth:r_bel,需独立地块
+多佛,ns:r_dover,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr10 ns:r_gbr9,ns:sea,ns:city_dover,earth:ocean,落海待复核
+,ns:r_fra0,ns:fra_n,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_calais ns:r_fra1 ns:r_fra3,ns:sea,,,无独立城点
+,ns:r_fra1,ns:fra_s,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_fra0 ns:r_fra2 ns:r_fra3,ns:sea,,,无独立城点
+,ns:r_fra2,ns:fra_s,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_arras ns:r_fra1 ns:r_fra3,,,,无独立城点
+,ns:r_fra3,ns:fra_n,ns:fra,ns:fra,ns:bel,ns:bel,ns:deu,ns:r_arras ns:r_bel0 ns:r_bel1 ns:r_calais ns:r_fra0 ns:r_fra1 ns:r_fra2 ns:r_fra4 ns:r_lille,,,,无独立城点
+,ns:r_fra4,ns:fra_n,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_bel0 ns:r_calais ns:r_fra3,ns:sea,,,无独立城点
+,ns:r_fra5,ns:fra_s,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_arras ns:r_fra6 ns:r_fra7 ns:r_lille,,,,无独立城点
+,ns:r_fra6,ns:fra_s,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_bel1 ns:r_fra5 ns:r_fra7 ns:r_lille ns:r_mons,,,,无独立城点
+,ns:r_fra7,ns:fra_s,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_charleroi ns:r_fra5 ns:r_fra6 ns:r_mons ns:r_namur,,,,无独立城点
+,ns:r_gbr0,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_cambridge ns:r_luton,,,,无独立城点
+,ns:r_gbr1,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr2 ns:r_london ns:r_luton,,,,无独立城点
+,ns:r_gbr10,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_dover ns:r_gbr3 ns:r_gbr4 ns:r_gbr9,ns:sea,,,无独立城点
+,ns:r_gbr2,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_brighton ns:r_gbr1 ns:r_london,ns:sea,,,无独立城点
+,ns:r_gbr3,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_brighton ns:r_gbr10 ns:r_gbr4 ns:r_london,ns:sea,,,无独立城点
+,ns:r_gbr4,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr10 ns:r_gbr3 ns:r_gbr9 ns:r_london ns:r_southend,ns:sea,,,无独立城点
+,ns:r_gbr5,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_cambridge ns:r_gbr6 ns:r_gbr8 ns:r_london ns:r_luton ns:r_southend,,,,无独立城点
+,ns:r_gbr6,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr5 ns:r_gbr8 ns:r_ipswich ns:r_southend,ns:sea,,,无独立城点
+,ns:r_gbr7,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr8 ns:r_ipswich,ns:sea,,,无独立城点
+,ns:r_gbr8,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_cambridge ns:r_gbr5 ns:r_gbr6 ns:r_gbr7 ns:r_ipswich,,,,无独立城点
+,ns:r_gbr9,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_dover ns:r_gbr10 ns:r_gbr4,ns:sea,,,无独立城点
+根特,ns:r_gent,ns:bel_n,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_antwerpen ns:r_bel1 ns:r_brugge ns:r_brussels ns:r_middelburg ns:r_mons,,,earth:r_bel,需独立地块
+哈勒姆,ns:r_haarlem,ns:nld_n,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_amsterdam ns:r_hague ns:r_nld1,ns:sea,,earth:r_nld,需独立地块
+海牙,ns:r_hague,ns:nld_n,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_haarlem ns:r_nld1 ns:r_nld2 ns:r_rotterdam,ns:sea,,earth:r_nld,需独立地块
+伊普斯威奇,ns:r_ipswich,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr6 ns:r_gbr7 ns:r_gbr8,ns:sea,,earth:r_gbr,需独立地块
+里尔,ns:r_lille,ns:fra_n,ns:fra,ns:fra,ns:fra,ns:fra,ns:deu,ns:r_arras ns:r_bel1 ns:r_fra3 ns:r_fra5 ns:r_fra6,,,earth:r_fra,需独立地块
+伦敦,ns:r_london,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_brighton ns:r_gbr1 ns:r_gbr2 ns:r_gbr3 ns:r_gbr4 ns:r_gbr5 ns:r_luton ns:r_southend,,,earth:r_gbr,需独立地块
+卢顿,ns:r_luton,ns:gbr_n,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_cambridge ns:r_gbr0 ns:r_gbr1 ns:r_gbr5 ns:r_london,,,earth:r_gbr,需独立地块
+米德尔堡,ns:r_middelburg,ns:nld_s,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_antwerpen ns:r_brugge ns:r_gent ns:r_nld2,ns:sea,,earth:ocean,落海待复核
+蒙斯,ns:r_mons,ns:bel_s,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_bel1 ns:r_brussels ns:r_charleroi ns:r_fra6 ns:r_fra7 ns:r_gent,,,earth:r_bel,需独立地块
+那慕尔,ns:r_namur,ns:bel_s,ns:bel,ns:bel,ns:bel,ns:bel,ns:deu,ns:r_bel3 ns:r_brussels ns:r_charleroi ns:r_fra7,,,earth:r_bel,需独立地块
+,ns:r_nld0,ns:nld_s,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_antwerpen ns:r_bel2 ns:r_nld2 ns:r_nld3 ns:r_rotterdam,,,,无独立城点
+,ns:r_nld1,ns:nld_n,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_amsterdam ns:r_haarlem ns:r_hague ns:r_nld3 ns:r_rotterdam ns:r_utrecht,,,,无独立城点
+,ns:r_nld2,ns:nld_s,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_antwerpen ns:r_hague ns:r_middelburg ns:r_nld0 ns:r_rotterdam,ns:sea,,,无独立城点
+,ns:r_nld3,ns:nld_s,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_nld0 ns:r_nld1 ns:r_rotterdam ns:r_utrecht,,,,无独立城点
+鹿特丹,ns:r_rotterdam,ns:nld_s,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_hague ns:r_nld0 ns:r_nld1 ns:r_nld2 ns:r_nld3,,,earth:r_nld,需独立地块
+绍森德,ns:r_southend,ns:gbr_s,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:gbr,ns:r_gbr4 ns:r_gbr5 ns:r_gbr6 ns:r_london,ns:sea,,earth:r_gbr,需独立地块
+乌得勒支,ns:r_utrecht,ns:nld_n,ns:nld,ns:nld,ns:nld,ns:nld,ns:deu,ns:r_amsterdam ns:r_nld1 ns:r_nld3,,,earth:r_nld,需独立地块

@@ -1,0 +1,35 @@
+{
+  "contracts": [
+    {
+      "id": "sample.freight:a_food",
+      "supplier": "base:alder",
+      "recipient": "base:cedar",
+      "from": "base:mill",
+      "to": "base:vale",
+      "resource": "sample.factory:food",
+      "quantity": 8,
+      "priority": 1,
+      "due_day": 6
+    },
+    {
+      "id": "sample.freight:b_tools",
+      "supplier": "base:alder",
+      "recipient": "base:cedar",
+      "from": "base:mill",
+      "to": "base:vale",
+      "resource": "sample.factory:equipment",
+      "quantity": 4,
+      "priority": 1,
+      "due_day": 6
+    }
+  ],
+  "cells": [
+    {
+      "region": "base:port",
+      "resource": "sample.factory:fuel",
+      "opening": 16,
+      "base_output": 0,
+      "daily_need": 0
+    }
+  ]
+}

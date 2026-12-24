@@ -1,0 +1,48 @@
+{
+  "countries": ["sample.foundry:league"],
+  "economy.funds": [{"id":"sample.foundry:league","value":600}],
+  "economy.budgets": [
+    {"id":"sample.foundry:league","income_per_thousand":12,"production_limit":40}
+  ],
+  "engineering.budgets": [{"id":"sample.foundry:league","limit":30,"first":false}],
+  "engineering.builders": [{"id":"sample.foundry:league","value":1}],
+  "politics.parties": [
+    {"id":"sample.foundry:guild","country":"demo:a","name":"西岸工会"},
+    {"id":"sample.foundry:council","country":"sample.foundry:league","name":"商港议会"}
+  ],
+  "politics.regions": [
+    {"region":"demo:west","shares":{"sample.foundry:guild":450000},"unaffiliated":550000},
+    {"region":"demo:haven","shares":{},"unaffiliated":1000000},
+    {"region":"demo:east","shares":{},"unaffiliated":1000000},
+    {"region":"demo:beach","shares":{},"unaffiliated":1000000}
+  ],
+  "resources": ["sample.foundry:radio"],
+  "economy.load": [{"id":"sample.foundry:radio","value":2}],
+  "cells": [
+    {"region":"demo:west","resource":"sample.foundry:radio","opening":12,"base_output":0,"daily_need":0}
+  ],
+  "technology.projects": [
+    {"id":"sample.foundry:relay","name":"便携中继","field":"land","requires":["ns:signals"],
+     "cost":18,"available_day":1,"min_machines":2,"explanation":"缩小电台机箱，供步兵携带。","output":null,"bonus_bp":0}
+  ],
+  "technology.models": [
+    {"id":"sample.foundry:radio","name":"背负式电台","role":"通信","technology":"sample.foundry:relay",
+     "recipe":"sample.foundry:assemble","templates":["ns:line_v1"],"fire_bp":11200,
+     "defense_bp":10500,"reliability_bp":9000,"training_hours":16}
+  ],
+  "economy.recipes": [
+    {"id":"sample.foundry:assemble","inputs":{"ns:steel":3},"output":"sample.foundry:radio","quantity":8,"cost":2}
+  ],
+  "engineering.recipe_groups": [{"id":"sample.foundry:assemble","value":"kit"}],
+  "engineering.projects": [
+    {"id":"sample.foundry:workshop","region":"demo:west","work":2,"priority":2,"active":true,
+     "cash_centi_per_work":100,"materials_centi_per_work":{"ns:steel":100},
+     "effect":{"type":"build","machines":2,"jobs":4,"power":3}}
+  ],
+  "freight.fleets": [{"id":"sample.foundry:tugs","value":12}],
+  "freight.edges": [
+    {"id":"sample.foundry:return","from":"demo:haven","to":"demo:west","fleet":"sample.foundry:tugs",
+     "hours":8,"capacity":12,"fuel_per_load":1,"permits":["demo:a"]}
+  ],
+  "joint.shipping": [{"id":"sample.foundry:return","value":"demo:sound"}]
+}

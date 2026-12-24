@@ -1,0 +1,40 @@
+{
+  "locales": {
+    "zh": "zh.json",
+    "en": "en.json"
+  },
+  "images": {
+    "sample.bulletin:harbour": "port.png"
+  },
+  "icons": {
+    "sample.bulletin:seal": "seal.png"
+  },
+  "panels": {
+    "sample.bulletin:daily": {
+      "title": "sample.bulletin:title",
+      "icon": "sample.bulletin:seal",
+      "image": "sample.bulletin:harbour",
+      "body": "sample.bulletin:note",
+      "rows": [
+        {
+          "label": "sample.bulletin:hour",
+          "value": "hour",
+          "unit": "sample.bulletin:hours"
+        },
+        {
+          "label": "sample.bulletin:regions",
+          "value": "regions"
+        },
+        {
+          "label": "sample.bulletin:treasury",
+          "value": "treasury"
+        },
+        {
+          "label": "sample.bulletin:pending",
+          "value": "pending"
+        }
+      ],
+      "inbox": true
+    }
+  }
+}

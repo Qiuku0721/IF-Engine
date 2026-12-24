@@ -1,0 +1,5 @@
+format = 3
+id = "art.core"
+version = "0.27.0"
+api_version = 1
+resources = "resources.json"

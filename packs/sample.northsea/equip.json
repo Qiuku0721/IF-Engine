@@ -1,0 +1,8 @@
+{
+  "equip": {
+    "unit": "ns:alpha",
+    "origin": "ns:r_arras",
+    "model": "ns:field",
+    "quantity": 180
+  }
+}

@@ -1,0 +1,7 @@
+id = "sample.factory"
+version = "1.0.0"
+api_version = 1
+depends = ["base@^0.1"]
+optional = ["sample.harvest@^0.1"]
+definitions = "resources.json"
+extensions = "economy.json"

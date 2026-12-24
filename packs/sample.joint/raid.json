@@ -1,0 +1,13 @@
+{
+  "launch": {
+    "units": [
+      "demo:b_submarine"
+    ],
+    "mission": {
+      "intercept": "demo:sound"
+    },
+    "hours": 7,
+    "intensity_bp": 10000,
+    "reserve": 0
+  }
+}

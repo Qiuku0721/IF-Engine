@@ -1,0 +1,19 @@
+{
+  "launch": {
+    "units": [
+      "demo:a_transport",
+      "demo:a_destroyer",
+      "demo:a_support",
+      "demo:a_fighter"
+    ],
+    "mission": {
+      "landing": {
+        "unit": "demo:marines",
+        "target": "demo:beach"
+      }
+    },
+    "hours": 12,
+    "intensity_bp": 10000,
+    "reserve": 0
+  }
+}

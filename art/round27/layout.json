@@ -1,0 +1,21 @@
+{
+  "font": "sources/SourceHanSerifCN-SemiBold.otf",
+  "fallback": "U+HEX",
+  "slice": {"agenda_frame": 24, "action_button": 19, "flag_frame": 19},
+  "safeInset": {"agenda_frame": [20,20], "action_button": [16,8], "flag_frame": [18,14]},
+  "states": {
+    "normal":"action_button", "hover":"action_button_hover", "pressed":"action_button_pressed",
+    "selected":"action_button_selected", "disabled":"action_button_disabled", "focus":"action_button_focus"
+  },
+  "infantry": {"flag":[16,53,31,17],"rank":[51,50,90,22],"count":[97,9,50,38]},
+  "bindings": {
+    "official.channel:stores":"art.core:grain_depot",
+    "official.channel:dispatch":"art.core:grain_crate",
+    "official.channel:mill":"art.core:mill",
+    "ns:grain":"art.core:grain_crate",
+    "ember.isles:drought":"art.core:agenda_frame",
+    "ember.isles:condense":"art.core:action_button",
+    "ember.isles:unseal":"art.core:action_button",
+    "ember.isles:watch":"art.core:infantry"
+  }
+}

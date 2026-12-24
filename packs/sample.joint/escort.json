@@ -1,0 +1,13 @@
+{
+  "launch": {
+    "units": [
+      "demo:a_destroyer"
+    ],
+    "mission": {
+      "escort": "demo:passage"
+    },
+    "hours": 36,
+    "intensity_bp": 10000,
+    "reserve": 0
+  }
+}

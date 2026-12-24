@@ -1,0 +1,7 @@
+format = 2
+id = "sample.battle"
+version = "1.0.0"
+api_version = 1
+depends = ["sample.northsea@^1"]
+battle = "battle.json"
+replace_units = true

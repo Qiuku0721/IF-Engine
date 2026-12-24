@@ -1,0 +1,5 @@
+[build]
+# Limit peak memory while compiling the renderer on the development machine.
+jobs = 4
+
+

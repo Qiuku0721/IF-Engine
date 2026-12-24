@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+
+# Pack locks hash the original bytes, including mixed line endings.
+/packs/** -text !eol
+/crates/session/tests/fixtures/** -text !eol
+
+# Art package locks, source snapshots and attached licenses use exact bytes.
+/art/** -text !eol

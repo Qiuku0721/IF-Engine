@@ -1,0 +1,524 @@
+{
+  "version": "0.33.0",
+  "namespace": "art.core",
+  "size": [
+    40,
+    40
+  ],
+  "density": 2,
+  "disabledOpacity": 0.46,
+  "items": {
+    "industrial_methods": {
+      "tier": 1,
+      "batch": "A07-1",
+      "usage": "工业科技树／工业组织研究节点",
+      "design": "TEC-01",
+      "zh-CN": "工业组织",
+      "en-GB": "Industrial methods"
+    },
+    "rolling": {
+      "tier": 2,
+      "batch": "A07-1",
+      "usage": "工业研究／ns:process",
+      "design": "TEC-01",
+      "zh-CN": "材料工序",
+      "en-GB": "Rolling mills"
+    },
+    "assembly": {
+      "tier": 2,
+      "batch": "A07-1",
+      "usage": "工业民用研究／流水装配",
+      "design": "TEC-01",
+      "zh-CN": "流水装配",
+      "en-GB": "Assembly line"
+    },
+    "tooling": {
+      "tier": 3,
+      "batch": "A07-1",
+      "usage": "工业民用研究／精密机床",
+      "design": "TEC-01",
+      "zh-CN": "精密机床",
+      "en-GB": "Machine tools"
+    },
+    "standard_parts": {
+      "tier": 1,
+      "batch": "A07-1",
+      "usage": "工业民用研究／零件标准化",
+      "design": "TEC-01",
+      "zh-CN": "零件标准化",
+      "en-GB": "Standard parts"
+    },
+    "electric": {
+      "tier": 3,
+      "batch": "A07-1",
+      "usage": "工业民用研究／供电调度",
+      "design": "TEC-01",
+      "zh-CN": "供电调度",
+      "en-GB": "Grid control"
+    },
+    "fertilizer": {
+      "tier": 1,
+      "batch": "A07-1",
+      "usage": "工业民用研究／农用肥料",
+      "design": "TEC-01",
+      "zh-CN": "农用肥料",
+      "en-GB": "Fertiliser"
+    },
+    "preservation": {
+      "tier": 2,
+      "batch": "A07-1",
+      "usage": "工业民用研究／食品保藏",
+      "design": "TEC-01",
+      "zh-CN": "食品保藏",
+      "en-GB": "Food storage"
+    },
+    "sanitation": {
+      "tier": 1,
+      "batch": "A07-1",
+      "usage": "工业民用研究／公共卫生",
+      "design": "TEC-01",
+      "zh-CN": "公共卫生",
+      "en-GB": "Public health"
+    },
+    "filtration": {
+      "tier": 3,
+      "batch": "A07-1",
+      "usage": "工业民用研究／净水工艺",
+      "design": "TEC-01",
+      "zh-CN": "净水工艺",
+      "en-GB": "Water filters"
+    },
+    "infantry_drill": {
+      "tier": 1,
+      "batch": "A07-2",
+      "usage": "陆军研究／步兵协同",
+      "design": "TEC-01",
+      "zh-CN": "步兵协同",
+      "en-GB": "Infantry drill"
+    },
+    "field_gun": {
+      "tier": 1,
+      "batch": "A07-2",
+      "usage": "陆军研究／野炮改良",
+      "design": "TEC-01",
+      "zh-CN": "野炮改良",
+      "en-GB": "Field guns"
+    },
+    "barrage": {
+      "tier": 2,
+      "batch": "A07-2",
+      "usage": "陆军研究／炮兵观测",
+      "design": "TEC-01",
+      "zh-CN": "炮兵观测",
+      "en-GB": "Artillery spotting"
+    },
+    "anti_armor": {
+      "tier": 3,
+      "batch": "A07-2",
+      "usage": "陆军研究／反装甲战术",
+      "design": "TEC-01",
+      "zh-CN": "反装甲战术",
+      "en-GB": "Anti-armour"
+    },
+    "armor_layout": {
+      "tier": 2,
+      "batch": "A07-2",
+      "usage": "陆军研究／装甲布局",
+      "design": "TEC-01",
+      "zh-CN": "装甲布局",
+      "en-GB": "Armour layout"
+    },
+    "mobility": {
+      "tier": 3,
+      "batch": "A07-2",
+      "usage": "陆军研究／机械化编组",
+      "design": "TEC-01",
+      "zh-CN": "机械化编组",
+      "en-GB": "Mechanisation"
+    },
+    "trenches": {
+      "tier": 1,
+      "batch": "A07-2",
+      "usage": "陆军研究／工事构筑",
+      "design": "TEC-01",
+      "zh-CN": "工事构筑",
+      "en-GB": "Fortifications"
+    },
+    "field_care": {
+      "tier": 2,
+      "batch": "A07-2",
+      "usage": "陆军研究／战地救护",
+      "design": "TEC-01",
+      "zh-CN": "战地救护",
+      "en-GB": "Field care"
+    },
+    "hull": {
+      "tier": 1,
+      "batch": "A07-3",
+      "usage": "海军研究／舰体结构",
+      "design": "TEC-01",
+      "zh-CN": "舰体结构",
+      "en-GB": "Hull structure"
+    },
+    "turbine": {
+      "tier": 2,
+      "batch": "A07-3",
+      "usage": "海军研究／舰用动力",
+      "design": "TEC-01",
+      "zh-CN": "舰用动力",
+      "en-GB": "Ship turbines"
+    },
+    "fire_control": {
+      "tier": 3,
+      "batch": "A07-3",
+      "usage": "海军研究／舰炮火控",
+      "design": "TEC-01",
+      "zh-CN": "舰炮火控",
+      "en-GB": "Naval gunnery"
+    },
+    "sonar": {
+      "tier": 2,
+      "batch": "A07-3",
+      "usage": "海军研究／声呐探测",
+      "design": "TEC-01",
+      "zh-CN": "声呐探测",
+      "en-GB": "Sonar"
+    },
+    "convoy": {
+      "tier": 3,
+      "batch": "A07-3",
+      "usage": "海军研究／编队护航",
+      "design": "TEC-01",
+      "zh-CN": "编队护航",
+      "en-GB": "Convoy escort"
+    },
+    "drydock": {
+      "tier": 1,
+      "batch": "A07-3",
+      "usage": "海军研究／船坞检修",
+      "design": "TEC-01",
+      "zh-CN": "船坞检修",
+      "en-GB": "Drydocks"
+    },
+    "airframe": {
+      "tier": 1,
+      "batch": "A07-4",
+      "usage": "航空研究／机体结构",
+      "design": "TEC-01",
+      "zh-CN": "机体结构",
+      "en-GB": "Airframes"
+    },
+    "engines": {
+      "tier": 2,
+      "batch": "A07-4",
+      "usage": "航空研究／航空发动机",
+      "design": "TEC-01",
+      "zh-CN": "航空发动机",
+      "en-GB": "Aero engines"
+    },
+    "navigation": {
+      "tier": 1,
+      "batch": "A07-4",
+      "usage": "航空研究／空中导航",
+      "design": "TEC-01",
+      "zh-CN": "空中导航",
+      "en-GB": "Air navigation"
+    },
+    "interception": {
+      "tier": 3,
+      "batch": "A07-4",
+      "usage": "航空研究／截击引导",
+      "design": "TEC-01",
+      "zh-CN": "截击引导",
+      "en-GB": "Interception"
+    },
+    "bombing": {
+      "tier": 2,
+      "batch": "A07-4",
+      "usage": "航空研究／轰炸瞄准",
+      "design": "TEC-01",
+      "zh-CN": "轰炸瞄准",
+      "en-GB": "Bomb sights"
+    },
+    "air_support": {
+      "tier": 3,
+      "batch": "A07-4",
+      "usage": "航空研究／近距支援",
+      "design": "TEC-01",
+      "zh-CN": "近距支援",
+      "en-GB": "Close support"
+    },
+    "packing": {
+      "tier": 1,
+      "batch": "A07-5",
+      "usage": "装运标准／ns:packing",
+      "design": "TEC-01",
+      "zh-CN": "装运标准",
+      "en-GB": "Cargo standards"
+    },
+    "switching": {
+      "tier": 2,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／铁路联锁",
+      "design": "TEC-01",
+      "zh-CN": "铁路联锁",
+      "en-GB": "Rail interlocks"
+    },
+    "trucking": {
+      "tier": 2,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／车队编组",
+      "design": "TEC-01",
+      "zh-CN": "车队编组",
+      "en-GB": "Motor columns"
+    },
+    "cold_chain": {
+      "tier": 3,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／低温储运",
+      "design": "TEC-01",
+      "zh-CN": "低温储运",
+      "en-GB": "Cold chain"
+    },
+    "radio": {
+      "tier": 1,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／无线通信",
+      "design": "TEC-01",
+      "zh-CN": "无线通信",
+      "en-GB": "Radio"
+    },
+    "telephone": {
+      "tier": 1,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／野战电话",
+      "design": "TEC-01",
+      "zh-CN": "野战电话",
+      "en-GB": "Field telephones"
+    },
+    "relay": {
+      "tier": 3,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／通信中继",
+      "design": "TEC-01",
+      "zh-CN": "通信中继",
+      "en-GB": "Signal relays"
+    },
+    "registry": {
+      "tier": 1,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／户籍登记",
+      "design": "TEC-01",
+      "zh-CN": "户籍登记",
+      "en-GB": "Civil registry"
+    },
+    "accounts": {
+      "tier": 2,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／预算审计",
+      "design": "TEC-01",
+      "zh-CN": "预算审计",
+      "en-GB": "Budget audits"
+    },
+    "planning": {
+      "tier": 3,
+      "batch": "A07-5",
+      "usage": "运输通信与行政研究／行政排程",
+      "design": "TEC-01",
+      "zh-CN": "行政排程",
+      "en-GB": "Scheduling"
+    },
+    "coordination": {
+      "tier": 1,
+      "batch": "A14-1",
+      "usage": "国家目标／统筹调度路线",
+      "design": "POL-06",
+      "zh-CN": "统筹调度",
+      "en-GB": "Coordination"
+    },
+    "unity": {
+      "tier": 2,
+      "batch": "A14-1",
+      "usage": "国家路线／凝聚共识",
+      "design": "POL-06",
+      "zh-CN": "凝聚共识",
+      "en-GB": "Consensus"
+    },
+    "cabinet_stability": {
+      "tier": 2,
+      "batch": "A14-1",
+      "usage": "国家路线／稳定内阁",
+      "design": "POL-06",
+      "zh-CN": "稳定内阁",
+      "en-GB": "Stable cabinet"
+    },
+    "authority": {
+      "tier": 1,
+      "batch": "A14-1",
+      "usage": "国家路线／行政授权",
+      "design": "POL-06",
+      "zh-CN": "行政授权",
+      "en-GB": "Civil authority"
+    },
+    "emergency": {
+      "tier": 3,
+      "batch": "A14-1",
+      "usage": "国家路线／紧急体制",
+      "design": "POL-07",
+      "zh-CN": "紧急体制",
+      "en-GB": "Emergency rule"
+    },
+    "recovery": {
+      "tier": 3,
+      "batch": "A14-1",
+      "usage": "国家路线／战后重建",
+      "design": "POL-06",
+      "zh-CN": "战后重建",
+      "en-GB": "Reconstruction"
+    },
+    "balance": {
+      "tier": 1,
+      "batch": "A14-2",
+      "usage": "发展目标／平衡收支",
+      "design": "ECO-07",
+      "zh-CN": "平衡收支",
+      "en-GB": "Fiscal balance"
+    },
+    "employment": {
+      "tier": 1,
+      "batch": "A14-2",
+      "usage": "发展目标／扩大就业",
+      "design": "ECO-02",
+      "zh-CN": "扩大就业",
+      "en-GB": "More jobs"
+    },
+    "expand_industry": {
+      "tier": 2,
+      "batch": "A14-2",
+      "usage": "发展目标／扩充产能",
+      "design": "ECO-07",
+      "zh-CN": "扩充产能",
+      "en-GB": "Industrial growth"
+    },
+    "self_supply": {
+      "tier": 2,
+      "batch": "A14-2",
+      "usage": "发展目标／原料自给",
+      "design": "ECO-07",
+      "zh-CN": "原料自给",
+      "en-GB": "Self-sufficiency"
+    },
+    "labs": {
+      "tier": 2,
+      "batch": "A14-2",
+      "usage": "发展目标／扩建科研体系",
+      "design": "TEC-02",
+      "zh-CN": "扩建科研体系",
+      "en-GB": "Research labs"
+    },
+    "innovation": {
+      "tier": 3,
+      "batch": "A14-2",
+      "usage": "发展目标／技术普及",
+      "design": "TEC-03",
+      "zh-CN": "技术普及",
+      "en-GB": "Technology access"
+    },
+    "border_defense": {
+      "tier": 1,
+      "batch": "A14-3",
+      "usage": "国防目标／巩固边防",
+      "design": "MIL-06",
+      "zh-CN": "巩固边防",
+      "en-GB": "Border guards"
+    },
+    "readiness": {
+      "tier": 2,
+      "batch": "A14-3",
+      "usage": "国防目标／整军备战",
+      "design": "MIL-06",
+      "zh-CN": "整军备战",
+      "en-GB": "Mobilisation"
+    },
+    "sea_control": {
+      "tier": 3,
+      "batch": "A14-3",
+      "usage": "国防目标／海域控制",
+      "design": "MIL-06",
+      "zh-CN": "海域控制",
+      "en-GB": "Sea control"
+    },
+    "air_defense": {
+      "tier": 2,
+      "batch": "A14-3",
+      "usage": "国防目标／本土防空",
+      "design": "MIL-06",
+      "zh-CN": "本土防空",
+      "en-GB": "Air defence"
+    },
+    "combined": {
+      "tier": 3,
+      "batch": "A14-3",
+      "usage": "国防目标／联合演习",
+      "design": "MIL-09",
+      "zh-CN": "联合演习",
+      "en-GB": "Joint exercises"
+    },
+    "neutrality": {
+      "tier": 1,
+      "batch": "A14-4",
+      "usage": "外交目标／维持中立",
+      "design": "DIP-05",
+      "zh-CN": "维持中立",
+      "en-GB": "Neutrality"
+    },
+    "alliance": {
+      "tier": 2,
+      "batch": "A14-4",
+      "usage": "外交目标／缔结同盟",
+      "design": "DIP-04",
+      "zh-CN": "缔结同盟",
+      "en-GB": "Alliance"
+    },
+    "partnership": {
+      "tier": 3,
+      "batch": "A14-4",
+      "usage": "外交目标／共同建设",
+      "design": "DIP-04",
+      "zh-CN": "共同建设",
+      "en-GB": "Joint projects"
+    },
+    "reserve_goal": {
+      "tier": 1,
+      "batch": "A14-5",
+      "usage": "战役目标／充实储备",
+      "design": "LOG-04",
+      "zh-CN": "充实储备",
+      "en-GB": "Stockpiles"
+    },
+    "connect": {
+      "tier": 2,
+      "batch": "A14-5",
+      "usage": "战役目标／打通走廊",
+      "design": "LOG-04",
+      "zh-CN": "打通走廊",
+      "en-GB": "Open corridor"
+    },
+    "hold": {
+      "tier": 2,
+      "batch": "A14-5",
+      "usage": "战役目标／守住枢纽",
+      "design": "LOG-04",
+      "zh-CN": "守住枢纽",
+      "en-GB": "Hold the hub"
+    },
+    "secure": {
+      "tier": 3,
+      "batch": "A14-5",
+      "usage": "战役目标／保障全境供给",
+      "design": "LOG-04",
+      "zh-CN": "保障全境供给",
+      "en-GB": "Supply security"
+    }
+  }
+}

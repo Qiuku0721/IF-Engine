@@ -1,0 +1,13 @@
+{
+  "locales": {
+    "zh": "zh.json",
+    "en": "en.json"
+  },
+  "panels": {
+    "art.core:logistics": {
+      "title": "art.core:title",
+      "icon": "art.core:grain_crate",
+      "image": "art.core:grain_depot"
+    }
+  }
+}

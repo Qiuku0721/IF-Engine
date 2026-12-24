@@ -1,0 +1,13 @@
+{
+  "launch": {
+    "units": [
+      "demo:a_transport"
+    ],
+    "mission": {
+      "transport": "demo:passage"
+    },
+    "hours": 36,
+    "intensity_bp": 10000,
+    "reserve": 0
+  }
+}

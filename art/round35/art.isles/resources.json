@@ -1,0 +1,14 @@
+{
+  "locales": {
+    "zh": "zh.json",
+    "en": "en.json"
+  },
+  "panels": {
+    "art.core:agenda_isles": {
+      "title": "art.isles:title",
+      "icon": "art.core:coordination",
+      "inbox": true,
+      "image": "art.core:water_supply"
+    }
+  }
+}

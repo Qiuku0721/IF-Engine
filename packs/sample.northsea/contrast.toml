@@ -1,0 +1,6 @@
+format = 2
+id = "sample.contrast"
+version = "1.0.0"
+api_version = 1
+depends = ["sample.northsea@^1"]
+style = "contrast.json"

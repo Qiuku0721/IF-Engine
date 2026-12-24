@@ -1,0 +1,4 @@
+{
+  "countries": ["ember.isles:aurora", "ember.isles:coral"],
+  "settings": {"grace_ms": 30000, "caretaker": true, "shared_clock": false}
+}

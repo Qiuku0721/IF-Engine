@@ -1,0 +1,8770 @@
+{
+  "engine": "IF Engine",
+  "version": "0.28.0",
+  "groups": [
+    {
+      "name": "channel",
+      "scene": "key_visual",
+      "files": 34,
+      "bytes": 4540280,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "menu_scene",
+      "files": 34,
+      "bytes": 4684232,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "scenario_scene",
+      "files": 34,
+      "bytes": 4736898,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "country_scene",
+      "files": 34,
+      "bytes": 4955472,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "lobby_scene",
+      "files": 34,
+      "bytes": 4519024,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "loading_station",
+      "files": 34,
+      "bytes": 5274191,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "loading_port",
+      "files": 34,
+      "bytes": 4867369,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "loading_factory",
+      "files": 34,
+      "bytes": 4844627,
+      "rgba": 14272768
+    },
+    {
+      "name": "channel",
+      "scene": "loading_radio",
+      "files": 34,
+      "bytes": 4766937,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "key_visual",
+      "files": 34,
+      "bytes": 4540260,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "menu_scene",
+      "files": 34,
+      "bytes": 4684212,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "scenario_scene",
+      "files": 34,
+      "bytes": 4736878,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "country_scene",
+      "files": 34,
+      "bytes": 4955452,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "lobby_scene",
+      "files": 34,
+      "bytes": 4519004,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "loading_station",
+      "files": 34,
+      "bytes": 5274171,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "loading_port",
+      "files": 34,
+      "bytes": 4867349,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "loading_factory",
+      "files": 34,
+      "bytes": 4844607,
+      "rgba": 14272768
+    },
+    {
+      "name": "isles",
+      "scene": "loading_radio",
+      "files": 34,
+      "bytes": 4766917,
+      "rgba": 14272768
+    }
+  ],
+  "rejected": {
+    "backgrounds": 8,
+    "rgba": 72333568,
+    "reason": "art.scene.scenario_scene/resources.json: decoded image limit exceeded"
+  },
+  "font": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+  "frames": {
+    "key_visual-zh-CN-1280x720": {
+      "name": "key_visual-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "51d89355923293b77b1807cc5480c28ae07b2a2d400bc54b7891282e0300ce58"
+    },
+    "key_visual-zh-CN-1920x1080": {
+      "name": "key_visual-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "5af5afd103878cf62fad80698eeaacd2018f92e89d923c17f827a6d8f8262474"
+    },
+    "key_visual-zh-CN-2560x1440": {
+      "name": "key_visual-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "480a194ab36e1d0261448f0fde7b9c4d3e79b1617af55d58086a6bdc5d396677"
+    },
+    "key_visual-zh-CN-1152x720": {
+      "name": "key_visual-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "e0e0cd9a38f00a67fdc886c5fccbf6b4541dba7e8f4603fca42916131ec62744"
+    },
+    "key_visual-zh-CN-1680x720": {
+      "name": "key_visual-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "b210ce2cfde95dfce52752619705c01586afa1e99d18bd2f3224fbac230eaffa"
+    },
+    "key_visual-en-GB-1280x720": {
+      "name": "key_visual-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "a7333fed32b9ca25ef2754720ed65b1d842b47fcd329f11b69af04e2ded20cf2"
+    },
+    "key_visual-en-GB-1920x1080": {
+      "name": "key_visual-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "9ce8d0285ba5b7166981a1f5f1604d7a67b0f22d8b416debaea989dd3da88027"
+    },
+    "key_visual-en-GB-2560x1440": {
+      "name": "key_visual-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "f9dd8f4a514f970a3c636963e4835d83707d030d5fdfd945227c8ebf4218f7a6"
+    },
+    "key_visual-en-GB-1152x720": {
+      "name": "key_visual-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "3c60d2fd36ffdcbc3688606ba7d8ff7ee54a3310e230d807b60f00c3d5839bf5"
+    },
+    "key_visual-en-GB-1680x720": {
+      "name": "key_visual-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "ca51cd7dba509afafcb423ef825ae2f4d9eec1ee0192a7a9558e27e1e006e8ab"
+    },
+    "menu_scene-zh-CN-1280x720": {
+      "name": "menu_scene-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "558cc633e38c87bae226dac03baa743f696223b415f7363a3581587da881e629"
+    },
+    "menu_scene-zh-CN-1920x1080": {
+      "name": "menu_scene-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "cb7d59a0b8761c3f9976e1ead086774a85a85ae73d246d66bd05c9cc455eeb91"
+    },
+    "menu_scene-zh-CN-2560x1440": {
+      "name": "menu_scene-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "2e0a4608e9174c3852f049f7d1b6789612bbb39efe4040268318d58dcfd52317"
+    },
+    "menu_scene-zh-CN-1152x720": {
+      "name": "menu_scene-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "ed9ace7734b701d859c5c926c4c89c70f6a37ef26aec7e5acaa0e2c373b81d8f"
+    },
+    "menu_scene-zh-CN-1680x720": {
+      "name": "menu_scene-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "6d4cfe095f9a7018426cc0b98f979aaa39e80015ed242b189df7264c62fb5d57"
+    },
+    "menu_scene-en-GB-1280x720": {
+      "name": "menu_scene-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "New game",
+          "rows": [
+            "New game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Load game",
+          "rows": [
+            "Load game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Settings",
+          "rows": [
+            "Settings"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "8329501b70868b6b1d22e590a1771a9f3c978822254100886541a88855858854"
+    },
+    "menu_scene-en-GB-1920x1080": {
+      "name": "menu_scene-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "New game",
+          "rows": [
+            "New game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Load game",
+          "rows": [
+            "Load game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Settings",
+          "rows": [
+            "Settings"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "ed4b5b0574b1bfba23f5a614059689875bd583427b25ccdab021613f2fe3c75c"
+    },
+    "menu_scene-en-GB-2560x1440": {
+      "name": "menu_scene-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "New game",
+          "rows": [
+            "New game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Load game",
+          "rows": [
+            "Load game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Settings",
+          "rows": [
+            "Settings"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "bb81a511681ef547a2321b9e9479461f64ab8a9a03c1b46bc5ad2a59e062c880"
+    },
+    "menu_scene-en-GB-1152x720": {
+      "name": "menu_scene-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "New game",
+          "rows": [
+            "New game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Load game",
+          "rows": [
+            "Load game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Settings",
+          "rows": [
+            "Settings"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "68470368436bd39e0be595ee6257adfef66e728977ad94058b928f478be1713e"
+    },
+    "menu_scene-en-GB-1680x720": {
+      "name": "menu_scene-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "New game",
+          "rows": [
+            "New game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 344,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Load game",
+          "rows": [
+            "Load game"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 414,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 484,
+          "w": 230,
+          "h": 40
+        },
+        {
+          "text": "Settings",
+          "rows": [
+            "Settings"
+          ],
+          "size": 20,
+          "x": 104,
+          "y": 554,
+          "w": 230,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "4587bf718e7428e9a0636ade82f967e75858ef64bc080d3f3825c55c6d99621a"
+    },
+    "scenario_scene-zh-CN-1280x720": {
+      "name": "scenario_scene-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择剧本",
+          "rows": [
+            "选择剧本"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "0601d2fe15c8ab1ec74cd350443739286d1a10605e6887748abe05e1309ef694"
+    },
+    "scenario_scene-zh-CN-1920x1080": {
+      "name": "scenario_scene-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "选择剧本",
+          "rows": [
+            "选择剧本"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "c88cf465c2bcc8ba1275e4db3b9016af407966cf3e9cdea29e8bfc4712409455"
+    },
+    "scenario_scene-zh-CN-2560x1440": {
+      "name": "scenario_scene-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "选择剧本",
+          "rows": [
+            "选择剧本"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "58e916645f4ebfa0cc3d08705fc4635e1e4b73e0d769f1139f9d61c0be78ecaf"
+    },
+    "scenario_scene-zh-CN-1152x720": {
+      "name": "scenario_scene-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择剧本",
+          "rows": [
+            "选择剧本"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "77ff168d095251deda9a1d99032becba34a9b9dd5fabcdffbf9ac814cadd1ba5"
+    },
+    "scenario_scene-zh-CN-1680x720": {
+      "name": "scenario_scene-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择剧本",
+          "rows": [
+            "选择剧本"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "cf27a94f541b4b57011b53cae71d956267a0f3d9b37f085e04a5e7203913304a"
+    },
+    "scenario_scene-en-GB-1280x720": {
+      "name": "scenario_scene-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose scenario",
+          "rows": [
+            "Choose scenario"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "9fb84bf3ffb92db6f3880b3b4a483fcb3d970f2b15372503f55e56f8febf3ba1"
+    },
+    "scenario_scene-en-GB-1920x1080": {
+      "name": "scenario_scene-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Choose scenario",
+          "rows": [
+            "Choose scenario"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "67b9f3471f6f37d09713f7263c23fe73684a61ca2baa5f9211318dc862ee8f09"
+    },
+    "scenario_scene-en-GB-2560x1440": {
+      "name": "scenario_scene-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Choose scenario",
+          "rows": [
+            "Choose scenario"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "92d4a68ddb93770052746989fc929f939ef210a1ec6d3b2165467f5c07703589"
+    },
+    "scenario_scene-en-GB-1152x720": {
+      "name": "scenario_scene-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose scenario",
+          "rows": [
+            "Choose scenario"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "8f15390c713ce2aa2b3522cce6770692d02cb1ced99a7c181cbeb39ef94d234e"
+    },
+    "scenario_scene-en-GB-1680x720": {
+      "name": "scenario_scene-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose scenario",
+          "rows": [
+            "Choose scenario"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 263,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 303,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 80,
+          "y": 377,
+          "w": 278,
+          "h": 38
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 17,
+          "x": 80,
+          "y": 417,
+          "w": 278,
+          "h": 32
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "41313c1dca3e6e0460ee90d605c90c0fa55504fd1e19044c59d69b945715acb2"
+    },
+    "country_scene-channel-zh-CN-1280x720": {
+      "name": "country_scene-channel-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "c4beb8d2b0187bae8e2e9844d0be4f58063e47a29e2da03a8fae0463d782176f"
+    },
+    "country_scene-channel-zh-CN-1920x1080": {
+      "name": "country_scene-channel-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "d1ac5fb2deaf6506bc33dc16d6289397a265d4b5664b3f5cb8ba42add941bda7"
+    },
+    "country_scene-channel-zh-CN-2560x1440": {
+      "name": "country_scene-channel-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "c65d14a4e8997ac70ee5705287e09166c8a75f32c05eea5bd44a6a12585ce3b7"
+    },
+    "country_scene-channel-zh-CN-1152x720": {
+      "name": "country_scene-channel-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "9c97244949b376b89163ba8b8236ebb9880b4a9e7a40b6b8fbbcd00b6d747f59"
+    },
+    "country_scene-channel-zh-CN-1680x720": {
+      "name": "country_scene-channel-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "3d8a73fe2b486eb4edc7509fc622fbf68df3d80316cd8e409977ba1fac32955d"
+    },
+    "country_scene-channel-en-GB-1280x720": {
+      "name": "country_scene-channel-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "d7f00395d9a30e5b7fc38fc0ba49a61d47c153b0fc9d45763e517c2ff9bacd71"
+    },
+    "country_scene-channel-en-GB-1920x1080": {
+      "name": "country_scene-channel-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "df8081a8de84ad56e8be0a4103c486d2b3d45f9284c63a06cee941d2b8f06fb7"
+    },
+    "country_scene-channel-en-GB-2560x1440": {
+      "name": "country_scene-channel-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "1f357eb9439410a2a8444a2815a4a19d74d5fab282fd985b17bc942629c3ab0e"
+    },
+    "country_scene-channel-en-GB-1152x720": {
+      "name": "country_scene-channel-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "97e035a4ae9e8b30de3d71b60987fa4aaac1ce946c95f72f36f20102ead8cc1b"
+    },
+    "country_scene-channel-en-GB-1680x720": {
+      "name": "country_scene-channel-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "4e0cb527bc6d38ca3061e7f3a3794dc43455b078aaab9a7b66d7ae9b4d969c62"
+    },
+    "country_scene-isles-zh-CN-1280x720": {
+      "name": "country_scene-isles-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "7c1e9b03a1baf4d5893963aa6e02327ede2def7e33d9400b539fbe25b2ad4b91"
+    },
+    "country_scene-isles-zh-CN-1920x1080": {
+      "name": "country_scene-isles-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "4fbbb2994d328f51b6d324325a1b1a71c85d5cfb95323c097ba05d1492df97a5"
+    },
+    "country_scene-isles-zh-CN-2560x1440": {
+      "name": "country_scene-isles-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "a5d3eb9c8e148ef9bfae84ea2d63bb97ecf653f634e0eb531255662a515bb4be"
+    },
+    "country_scene-isles-zh-CN-1152x720": {
+      "name": "country_scene-isles-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "9547ab38b2f579f5107ad54adfbf9191e9cde7cd07edcb9a49b39056bb26fff7"
+    },
+    "country_scene-isles-zh-CN-1680x720": {
+      "name": "country_scene-isles-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "选择国家",
+          "rows": [
+            "选择国家"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已选择",
+          "rows": [
+            "已选择"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "可选",
+          "rows": [
+            "可选"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "继续",
+          "rows": [
+            "继续"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "f5385efac8829cf350f92ee62cf2d78c18c4923c380d172118b5df11a8855236"
+    },
+    "country_scene-isles-en-GB-1280x720": {
+      "name": "country_scene-isles-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "9793a4ea294e2127676d4f099de923fa36298e7c3bc9a421eea74d55564d5fbc"
+    },
+    "country_scene-isles-en-GB-1920x1080": {
+      "name": "country_scene-isles-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "805608a007f38a69f5eab61e158d8a59fcfbfc57de2ff0afc49960a91b7dd6eb"
+    },
+    "country_scene-isles-en-GB-2560x1440": {
+      "name": "country_scene-isles-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "548ad815727140225be1cae64b26075a93d5474a6a54d79ac59bd67f3a7856ab"
+    },
+    "country_scene-isles-en-GB-1152x720": {
+      "name": "country_scene-isles-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "3e855f1177bf6190a6acc7fa22dcc75c114a9032a341e95c908e0755ed084128"
+    },
+    "country_scene-isles-en-GB-1680x720": {
+      "name": "country_scene-isles-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Choose country",
+          "rows": [
+            "Choose country"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Selected",
+          "rows": [
+            "Selected"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Available",
+          "rows": [
+            "Available"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Continue",
+          "rows": [
+            "Continue"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "6f52586f09be32de9cfc930a6e40017fa69b0f014c42339a4c61aa213e84a34e"
+    },
+    "lobby_scene-channel-zh-CN-1280x720": {
+      "name": "lobby_scene-channel-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "87ce3165de16245e25a88eb1aef5e52eff856c901b0722b578ffc9297e6783a9"
+    },
+    "lobby_scene-channel-zh-CN-1920x1080": {
+      "name": "lobby_scene-channel-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "d5949e7ebbbad806d6735e90d1c4517049fb5f63d550c763ee284b4eb7c0a1ee"
+    },
+    "lobby_scene-channel-zh-CN-2560x1440": {
+      "name": "lobby_scene-channel-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "986d83b1ce905fce63f8db02e74883906575e7a8bf2970c7ebe5095755748690"
+    },
+    "lobby_scene-channel-zh-CN-1152x720": {
+      "name": "lobby_scene-channel-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "4a5c28df0d8757d2a07cad2103179b4f811b16ebaa43bf8f9a7ea81adc6657df"
+    },
+    "lobby_scene-channel-zh-CN-1680x720": {
+      "name": "lobby_scene-channel-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "北海沿岸",
+          "rows": [
+            "北海沿岸"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "比利时",
+          "rows": [
+            "比利时"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "d4cf50a0ae81f2f825939e32aae9f30be71e758eef3a46ed009bdc165207177e"
+    },
+    "lobby_scene-channel-en-GB-1280x720": {
+      "name": "lobby_scene-channel-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "39ab5114b291c782f97ad684c49b1a51c9bebc8de6196a356f18cc25f3531f70"
+    },
+    "lobby_scene-channel-en-GB-1920x1080": {
+      "name": "lobby_scene-channel-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "0aec519f2e07a6b80463ba1d5cf1eddb9a82caf54113a0e1e8c11c3fd4c70da2"
+    },
+    "lobby_scene-channel-en-GB-2560x1440": {
+      "name": "lobby_scene-channel-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "9706dfdf91d5a16811ab46a7479b4259cc0fc133d112ed205a3b927930420a69"
+    },
+    "lobby_scene-channel-en-GB-1152x720": {
+      "name": "lobby_scene-channel-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "719af397d5155c6dc8c1df46358e18a83555d49f2339f235df19e9146dedb16a"
+    },
+    "lobby_scene-channel-en-GB-1680x720": {
+      "name": "lobby_scene-channel-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "North Sea Coast",
+          "rows": [
+            "North Sea Coast"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Belgium",
+          "rows": [
+            "Belgium"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "8f699f90694471e29b8a3b06e1831eb53a09d277893edb1cd8ff5b16d16e3e16"
+    },
+    "lobby_scene-isles-zh-CN-1280x720": {
+      "name": "lobby_scene-isles-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "bfba6fc4c3c88cf1e99fee7051357bf2bf52a433f2e0c2bbeb61ab51714a0f3f"
+    },
+    "lobby_scene-isles-zh-CN-1920x1080": {
+      "name": "lobby_scene-isles-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "d4cbb9e03b357bfa1caca71bb9e66d653f2271c511eb73459baecd1ed5a41820"
+    },
+    "lobby_scene-isles-zh-CN-2560x1440": {
+      "name": "lobby_scene-isles-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "3aeec6274499f541f42edc478e38751865a72442700a4b486c5ced30559f1062"
+    },
+    "lobby_scene-isles-zh-CN-1152x720": {
+      "name": "lobby_scene-isles-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "d326e45edd4a591ef2b9e0dde2804446dc9834ad0e8cad440886eb45aa3c6c41"
+    },
+    "lobby_scene-isles-zh-CN-1680x720": {
+      "name": "lobby_scene-isles-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "余烬群岛",
+          "rows": [
+            "余烬群岛"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "已准备",
+          "rows": [
+            "已准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "珊瑚联邦",
+          "rows": [
+            "珊瑚联邦"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "等待准备",
+          "rows": [
+            "等待准备"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "开始游戏",
+          "rows": [
+            "开始游戏"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "57301d36b683431f97565cb98518e77f41bd40a598c2644e7a2aa20fcdac6196"
+    },
+    "lobby_scene-isles-en-GB-1280x720": {
+      "name": "lobby_scene-isles-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "02e68907ab62597c6d2baf97973597c338f0103fca988a14615d8ea5fe18dc33"
+    },
+    "lobby_scene-isles-en-GB-1920x1080": {
+      "name": "lobby_scene-isles-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "56b76f69b56ae1ad02dcc3419940a75cc0d8e8f52e63a7b539687d66502c32ca"
+    },
+    "lobby_scene-isles-en-GB-2560x1440": {
+      "name": "lobby_scene-isles-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "905b220b997df82f6ddaefa929f0d13d70c37bd0250ecfbb1fb9929b684229d6"
+    },
+    "lobby_scene-isles-en-GB-1152x720": {
+      "name": "lobby_scene-isles-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "9d266eca4e26077e0a42f9eebcafa8d684dff1b32f66423094cf42003c93c2a9"
+    },
+    "lobby_scene-isles-en-GB-1680x720": {
+      "name": "lobby_scene-isles-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Multiplayer",
+          "rows": [
+            "Multiplayer"
+          ],
+          "size": 29,
+          "x": 44,
+          "y": 164,
+          "w": 350,
+          "h": 51
+        },
+        {
+          "text": "Ember Isles",
+          "rows": [
+            "Ember Isles"
+          ],
+          "size": 22,
+          "x": 48,
+          "y": 247,
+          "w": 342,
+          "h": 39
+        },
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 310,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Ready",
+          "rows": [
+            "Ready"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 344,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Coral Federation",
+          "rows": [
+            "Coral Federation"
+          ],
+          "size": 19,
+          "x": 164,
+          "y": 392,
+          "w": 216,
+          "h": 33
+        },
+        {
+          "text": "Waiting",
+          "rows": [
+            "Waiting"
+          ],
+          "size": 16,
+          "x": 164,
+          "y": 426,
+          "w": 216,
+          "h": 26
+        },
+        {
+          "text": "Start game",
+          "rows": [
+            "Start game"
+          ],
+          "size": 20,
+          "x": 94,
+          "y": 537,
+          "w": 250,
+          "h": 40
+        }
+      ],
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "sha256": "66471ec0e24c136afbd83dc81b8ef4c21a03215d7f7d38aba96443fd83b0a569"
+    },
+    "loading_station-zh-CN-1280x720": {
+      "name": "loading_station-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "读取剧本",
+          "rows": [
+            "读取剧本"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "c567c3ac0a153c8f1aa441b8dc6d113454e3aaabd9d483466ced616ae578227b"
+    },
+    "loading_station-zh-CN-1920x1080": {
+      "name": "loading_station-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "读取剧本",
+          "rows": [
+            "读取剧本"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "7502c80a136c2720a320f4078dd2b176fe7a26f15286b253721d9c08ceebac96"
+    },
+    "loading_station-zh-CN-2560x1440": {
+      "name": "loading_station-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "读取剧本",
+          "rows": [
+            "读取剧本"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "6b5af096ffb2abf7469925ee7d38ff16efb311922ea7ea2b6b21e9bf6182b1ae"
+    },
+    "loading_station-zh-CN-1152x720": {
+      "name": "loading_station-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "读取剧本",
+          "rows": [
+            "读取剧本"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "1dd3cda0b3d1bdb25565bb71ea72205e9c670a7b9720fc7d6505608bb58cb868"
+    },
+    "loading_station-zh-CN-1680x720": {
+      "name": "loading_station-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "读取剧本",
+          "rows": [
+            "读取剧本"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "449f38db206013f34b0326612207ff4ce8dce491dc384a1501d0a748392bca3d"
+    },
+    "loading_station-en-GB-1280x720": {
+      "name": "loading_station-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Reading scenario",
+          "rows": [
+            "Reading scenario"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "b88a805d63f66d6e4bdd96b44e45afd59d6169fb9fc4343c41daac456708731d"
+    },
+    "loading_station-en-GB-1920x1080": {
+      "name": "loading_station-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Reading scenario",
+          "rows": [
+            "Reading scenario"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "db8abd1701c02cc2286a9a45a0348881f91b4d2086f612606afc99c829f5e0f9"
+    },
+    "loading_station-en-GB-2560x1440": {
+      "name": "loading_station-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Reading scenario",
+          "rows": [
+            "Reading scenario"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "a2545ba9acb61fff200d7c86535fc4c946da13ec52c175006a8ad7d7009ed3a4"
+    },
+    "loading_station-en-GB-1152x720": {
+      "name": "loading_station-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Reading scenario",
+          "rows": [
+            "Reading scenario"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "cc42f0801ed0b6834d7bc3effd875e60324924418e4db2129804c8526bee47cb"
+    },
+    "loading_station-en-GB-1680x720": {
+      "name": "loading_station-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Reading scenario",
+          "rows": [
+            "Reading scenario"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "0%",
+          "rows": [
+            "0%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "5a9db52349d68b4da1dde4cea94ab5612b060481494f2969899c3a9a4dcbd3e3"
+    },
+    "loading_port-zh-CN-1280x720": {
+      "name": "loading_port-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "载入地图",
+          "rows": [
+            "载入地图"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "c012cb07159ab53b8d765df40ad8d4bf412034a8f7ca251c3148c1539b50bdd6"
+    },
+    "loading_port-zh-CN-1920x1080": {
+      "name": "loading_port-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "载入地图",
+          "rows": [
+            "载入地图"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "efc734c2f32d4b47e896675c88b141dfe51f2f4aa2bec61cfd5da01393c98eed"
+    },
+    "loading_port-zh-CN-2560x1440": {
+      "name": "loading_port-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "载入地图",
+          "rows": [
+            "载入地图"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "102b6c76f2f31331a5a834f51f6bb8ea709b0da72f1cad5493cc62b06a9ef7bf"
+    },
+    "loading_port-zh-CN-1152x720": {
+      "name": "loading_port-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "载入地图",
+          "rows": [
+            "载入地图"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "489658c97c802fcf6b692a801db6027b6a0b53b9cfe7a922fbaab96d6552f146"
+    },
+    "loading_port-zh-CN-1680x720": {
+      "name": "loading_port-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "载入地图",
+          "rows": [
+            "载入地图"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "61864555bd04f1b2304c843bb6cf1648c273a17e298c696e6f0e123e8061689d"
+    },
+    "loading_port-en-GB-1280x720": {
+      "name": "loading_port-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Loading map",
+          "rows": [
+            "Loading map"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "c19e7ef855ff96db19d15e7f4d2ca5fcc8c41e01ae161542869f12b1b9fd9c20"
+    },
+    "loading_port-en-GB-1920x1080": {
+      "name": "loading_port-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Loading map",
+          "rows": [
+            "Loading map"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "624123eb76aeb121e63c2ddc615387ab746a86b344ead881409e477862a51a43"
+    },
+    "loading_port-en-GB-2560x1440": {
+      "name": "loading_port-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Loading map",
+          "rows": [
+            "Loading map"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "459af72048a1121255089af37128be53ab6d57df73fcfe36fbcd7d86330efa7e"
+    },
+    "loading_port-en-GB-1152x720": {
+      "name": "loading_port-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Loading map",
+          "rows": [
+            "Loading map"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "a5fa5d47a5c9c03da044875367b71f163ad768ca8597326c9cc9530e966b5a6e"
+    },
+    "loading_port-en-GB-1680x720": {
+      "name": "loading_port-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Loading map",
+          "rows": [
+            "Loading map"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "37%",
+          "rows": [
+            "37%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "9802569be155ca8b2622bbed1eecac3946d1945f85e4c9c42ce7dd0bb890e05d"
+    },
+    "loading_factory-zh-CN-1280x720": {
+      "name": "loading_factory-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "准备生产数据",
+          "rows": [
+            "准备生产数据"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "31f85a12d7ee39e15dcd846dc40cf0bde698e89800127e0dec466c1fe0761529"
+    },
+    "loading_factory-zh-CN-1920x1080": {
+      "name": "loading_factory-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "准备生产数据",
+          "rows": [
+            "准备生产数据"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "314c8260f0bf8b7c22f9a51259b03a74360b0679da46f71971192d9b94f6f695"
+    },
+    "loading_factory-zh-CN-2560x1440": {
+      "name": "loading_factory-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "准备生产数据",
+          "rows": [
+            "准备生产数据"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "352c4c19bab05068332a6ac5eb7c2e8a9c4026bb797e1afb223ac2fffbf8274b"
+    },
+    "loading_factory-zh-CN-1152x720": {
+      "name": "loading_factory-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "准备生产数据",
+          "rows": [
+            "准备生产数据"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "47d4d932a9b68396efa12c111b2b2c00c158391c8864627c76c22a78351e5bc3"
+    },
+    "loading_factory-zh-CN-1680x720": {
+      "name": "loading_factory-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "准备生产数据",
+          "rows": [
+            "准备生产数据"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "854aeddde70cbdc5d16f35bbb2ff458641a7a88c6a0cb8e871e014777cf0a2f6"
+    },
+    "loading_factory-en-GB-1280x720": {
+      "name": "loading_factory-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Preparing industry",
+          "rows": [
+            "Preparing industry"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "bd1f2503ae8598e195f363017ec74bfc21f60059e0838ea3c3ad8863663e33c6"
+    },
+    "loading_factory-en-GB-1920x1080": {
+      "name": "loading_factory-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Preparing industry",
+          "rows": [
+            "Preparing industry"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "9e51b49770213532eda9f6acbf0abfe3d0188ae30625191950ddf9ab92721ef6"
+    },
+    "loading_factory-en-GB-2560x1440": {
+      "name": "loading_factory-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Preparing industry",
+          "rows": [
+            "Preparing industry"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "ef95286611c3ea3eb4502c1abc483414cdeda2f6d85f44717ba21b071013b1f2"
+    },
+    "loading_factory-en-GB-1152x720": {
+      "name": "loading_factory-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Preparing industry",
+          "rows": [
+            "Preparing industry"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "30eaadfd953abe511110ed75f9b042c86862cc9dcd6033452d214f94a38641d5"
+    },
+    "loading_factory-en-GB-1680x720": {
+      "name": "loading_factory-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Preparing industry",
+          "rows": [
+            "Preparing industry"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "82%",
+          "rows": [
+            "82%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "6c98f21711775a9f63806d65f8fdffef9631593e42d89bc69e8b4a7d298877a5"
+    },
+    "loading_radio-zh-CN-1280x720": {
+      "name": "loading_radio-zh-CN-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "同步完成",
+          "rows": [
+            "同步完成"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "751202a64701746d8a660cf1e2dfba214fd29528e40b8d6e377211208e953235"
+    },
+    "loading_radio-zh-CN-1920x1080": {
+      "name": "loading_radio-zh-CN-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "同步完成",
+          "rows": [
+            "同步完成"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "383ca22a7936b3b8263186fdabe52bcab122a7757f6ef424b531384ad93baa22"
+    },
+    "loading_radio-zh-CN-2560x1440": {
+      "name": "loading_radio-zh-CN-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "同步完成",
+          "rows": [
+            "同步完成"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "db232f94662890303e431b4d88e182876b2b7a858a6e5f4a2bc63ba6d1eddc73"
+    },
+    "loading_radio-zh-CN-1152x720": {
+      "name": "loading_radio-zh-CN-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "同步完成",
+          "rows": [
+            "同步完成"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "4962d70317522cf045bddd8e99776afa15cd56a8aa93850a42df33071022a5a7"
+    },
+    "loading_radio-zh-CN-1680x720": {
+      "name": "loading_radio-zh-CN-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "同步完成",
+          "rows": [
+            "同步完成"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "9c2a72b9d1788cc2f1a8f6251e4d6329a7bccdefbc5fa43be35eb959fc8d4740"
+    },
+    "loading_radio-en-GB-1280x720": {
+      "name": "loading_radio-en-GB-1280x720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Synchronisation complete",
+          "rows": [
+            "Synchronisation complete"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "3ded585b52ae1a44a09d9a1459935cd1068e8578788a5318f24c866483e9e27f"
+    },
+    "loading_radio-en-GB-1920x1080": {
+      "name": "loading_radio-en-GB-1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Synchronisation complete",
+          "rows": [
+            "Synchronisation complete"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "97f8b24d2420fd0d46cd43d0c72879dd7edcad0ba514aa42be570382a066cb7e"
+    },
+    "loading_radio-en-GB-2560x1440": {
+      "name": "loading_radio-en-GB-2560x1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Synchronisation complete",
+          "rows": [
+            "Synchronisation complete"
+          ],
+          "size": 24,
+          "x": 216,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1030,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "b02faa8d54e1ec381b85b306a1ecc65db4b1bd247db1e4c793540179fee85d6a"
+    },
+    "loading_radio-en-GB-1152x720": {
+      "name": "loading_radio-en-GB-1152x720",
+      "width": 1152,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Synchronisation complete",
+          "rows": [
+            "Synchronisation complete"
+          ],
+          "size": 24,
+          "x": 152,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 966,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        56,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "63cde375214fdd3eabe74926fd4ec2f7abbbdb53cc041df367904a5e5f1d14a1"
+    },
+    "loading_radio-en-GB-1680x720": {
+      "name": "loading_radio-en-GB-1680x720",
+      "width": 1680,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Synchronisation complete",
+          "rows": [
+            "Synchronisation complete"
+          ],
+          "size": 24,
+          "x": 416,
+          "y": 604,
+          "w": 800,
+          "h": 42
+        },
+        {
+          "text": "100%",
+          "rows": [
+            "100%"
+          ],
+          "size": 24,
+          "x": 1230,
+          "y": 604,
+          "w": 112,
+          "h": 42
+        }
+      ],
+      "safe": [
+        320,
+        578,
+        1040,
+        118
+      ],
+      "sha256": "a5e476d90ce89979f8995e1302b52b4e5b6b487e41e692481779cd69280ebf7b"
+    },
+    "brand": {
+      "name": "brand",
+      "width": 1560,
+      "height": 1150,
+      "labels": [
+        {
+          "text": "第 28 轮    /    品牌与背景",
+          "rows": [
+            "第 28 轮    /    品牌与背景"
+          ],
+          "size": 27,
+          "x": 1000,
+          "y": 42,
+          "w": 504,
+          "h": 44
+        },
+        {
+          "text": "A01  +  A02      ·      12 项",
+          "rows": [
+            "A01  +  A02      ·      12 项"
+          ],
+          "size": 19,
+          "x": 1000,
+          "y": 93,
+          "w": 504,
+          "h": 34
+        },
+        {
+          "text": "通用宣传主视觉",
+          "rows": [
+            "通用宣传主视觉"
+          ],
+          "size": 18,
+          "x": 36,
+          "y": 472,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "军情室背景",
+          "rows": [
+            "军情室背景"
+          ],
+          "size": 18,
+          "x": 540,
+          "y": 472,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "剧本沙盘",
+          "rows": [
+            "剧本沙盘"
+          ],
+          "size": 18,
+          "x": 1044,
+          "y": 472,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "选国海图",
+          "rows": [
+            "选国海图"
+          ],
+          "size": 18,
+          "x": 36,
+          "y": 790,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "联机大厅长桌",
+          "rows": [
+            "联机大厅长桌"
+          ],
+          "size": 18,
+          "x": 540,
+          "y": 790,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "车站晨雾",
+          "rows": [
+            "车站晨雾"
+          ],
+          "size": 18,
+          "x": 1044,
+          "y": 790,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "港口吊装",
+          "rows": [
+            "港口吊装"
+          ],
+          "size": 18,
+          "x": 36,
+          "y": 1108,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "工厂夜班",
+          "rows": [
+            "工厂夜班"
+          ],
+          "size": 18,
+          "x": 540,
+          "y": 1108,
+          "w": 480,
+          "h": 30
+        },
+        {
+          "text": "电台值守",
+          "rows": [
+            "电台值守"
+          ],
+          "size": 18,
+          "x": 1044,
+          "y": 1108,
+          "w": 480,
+          "h": 30
+        }
+      ],
+      "sha256": "a92833d63e75577247333240604a57875111444f980fb315e3557bbbea9a7ef9"
+    },
+    "channel-zh-CN-720": {
+      "name": "channel-zh-CN-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "里尔粮站申请调拨",
+          "rows": [
+            "里尔粮站申请调拨"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "从后方调入 12 箱粮食",
+          "rows": [
+            "从后方调入 12 箱粮食"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "磨坊增开夜班，两天内产量翻倍",
+          "rows": [
+            "磨坊增开夜班，",
+            "两天内产量翻倍"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "里尔",
+          "rows": [
+            "里尔"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "989cc41c2d1a0eebb5a3668780e3353569722c5918c6435782c5528ac7d0587c"
+    },
+    "channel-zh-CN-1080": {
+      "name": "channel-zh-CN-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "里尔粮站申请调拨",
+          "rows": [
+            "里尔粮站申请调拨"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "从后方调入 12 箱粮食",
+          "rows": [
+            "从后方调入 12 箱粮食"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "磨坊增开夜班，两天内产量翻倍",
+          "rows": [
+            "磨坊增开夜班，",
+            "两天内产量翻倍"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "里尔",
+          "rows": [
+            "里尔"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "67ef6ff326c06871b3234f1c10dc34d6d5528de2d92b0e73fc2e45949ba6a60b"
+    },
+    "channel-zh-CN-1440": {
+      "name": "channel-zh-CN-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "里尔粮站申请调拨",
+          "rows": [
+            "里尔粮站申请调拨"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "从后方调入 12 箱粮食",
+          "rows": [
+            "从后方调入 12 箱粮食"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "磨坊增开夜班，两天内产量翻倍",
+          "rows": [
+            "磨坊增开夜班，",
+            "两天内产量翻倍"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "里尔",
+          "rows": [
+            "里尔"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "b0669b2cb533ac8bbfb4643fc9193d775caf3621d397d07db9e741723750b788"
+    },
+    "channel-en-GB-720": {
+      "name": "channel-en-GB-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "Supply request from Lille grain depot",
+          "rows": [
+            "Supply request from Lille",
+            "grain depot"
+          ],
+          "size": 25,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Send 12 crates of grain from the rear",
+          "rows": [
+            "Send 12 crates of grain",
+            "from the rear"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "Add a night shift at the mill to double output for two days",
+          "rows": [
+            "Add a night shift at the mill to",
+            "double output for two days"
+          ],
+          "size": 18,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Lille",
+          "rows": [
+            "Lille"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "0f01a1b3f3e652238476c3fa97fcbac11a3e7c1a2f3188986e39a7111193352e"
+    },
+    "channel-en-GB-1080": {
+      "name": "channel-en-GB-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "Supply request from Lille grain depot",
+          "rows": [
+            "Supply request from Lille",
+            "grain depot"
+          ],
+          "size": 25,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Send 12 crates of grain from the rear",
+          "rows": [
+            "Send 12 crates of grain",
+            "from the rear"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "Add a night shift at the mill to double output for two days",
+          "rows": [
+            "Add a night shift at the mill to",
+            "double output for two days"
+          ],
+          "size": 18,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Lille",
+          "rows": [
+            "Lille"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "9fcbd56dc51b968301d5d73e4a8f36c961d2e742b6bdb6e5791ddca39234fcc3"
+    },
+    "channel-en-GB-1440": {
+      "name": "channel-en-GB-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "Supply request from Lille grain depot",
+          "rows": [
+            "Supply request from Lille",
+            "grain depot"
+          ],
+          "size": 25,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Send 12 crates of grain from the rear",
+          "rows": [
+            "Send 12 crates of grain",
+            "from the rear"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "Add a night shift at the mill to double output for two days",
+          "rows": [
+            "Add a night shift at the mill to",
+            "double output for two days"
+          ],
+          "size": 18,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Lille",
+          "rows": [
+            "Lille"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "ea9a98c912157184e16321fbf204451060ca3bc897ce1f98de95f113b8704d1d"
+    },
+    "isles-zh-CN-720": {
+      "name": "isles-zh-CN-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "雾港旱季将至，如何供水？",
+          "rows": [
+            "雾港旱季将至，如何供水？"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "消耗 4 份水清洗凝露网，接下来 6 天集水量翻倍",
+          "rows": [
+            "消耗 4 份水清洗凝露网，",
+            "接下来 6 天集水量翻倍"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "开封应急水窖，立即补充 10 份水",
+          "rows": [
+            "开封应急水窖，立即补充 10 份水"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "雾港",
+          "rows": [
+            "雾港"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "8582c4409e52bebf5beba29fbc79146f6fca2fa0976fea888609371fe501234a"
+    },
+    "isles-zh-CN-1080": {
+      "name": "isles-zh-CN-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "雾港旱季将至，如何供水？",
+          "rows": [
+            "雾港旱季将至，如何供水？"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "消耗 4 份水清洗凝露网，接下来 6 天集水量翻倍",
+          "rows": [
+            "消耗 4 份水清洗凝露网，",
+            "接下来 6 天集水量翻倍"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "开封应急水窖，立即补充 10 份水",
+          "rows": [
+            "开封应急水窖，立即补充 10 份水"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "雾港",
+          "rows": [
+            "雾港"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "465735402d715b2812bdd250c41644d133e2020babe29a3d3cbca0cee2f2c050"
+    },
+    "isles-zh-CN-1440": {
+      "name": "isles-zh-CN-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "雾港旱季将至，如何供水？",
+          "rows": [
+            "雾港旱季将至，如何供水？"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "消耗 4 份水清洗凝露网，接下来 6 天集水量翻倍",
+          "rows": [
+            "消耗 4 份水清洗凝露网，",
+            "接下来 6 天集水量翻倍"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "开封应急水窖，立即补充 10 份水",
+          "rows": [
+            "开封应急水窖，立即补充 10 份水"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "雾港",
+          "rows": [
+            "雾港"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "a2a245f36e8c5be2d631cbff11b7d6d13899f442bae08e3559903fd965d1feb9"
+    },
+    "isles-en-GB-720": {
+      "name": "isles-en-GB-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "How will Mist Harbor get water through the dry season?",
+          "rows": [
+            "How will Mist Harbor get",
+            "water through the dry season?"
+          ],
+          "size": 23,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Spend 4 units of water cleaning the nets to double collection for 6 days",
+          "rows": [
+            "Spend 4 units of water cleaning the",
+            "nets to double collection for 6 days"
+          ],
+          "size": 18,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "Open the emergency cistern for 10 units of water now",
+          "rows": [
+            "Open the emergency cistern for",
+            "10 units of water now"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Mist Harbor",
+          "rows": [
+            "Mist Harbor"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "68331bebca513869689915d8e6490c0e7dc119976436ee052ed744a9fe573927"
+    },
+    "isles-en-GB-1080": {
+      "name": "isles-en-GB-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "How will Mist Harbor get water through the dry season?",
+          "rows": [
+            "How will Mist Harbor get",
+            "water through the dry season?"
+          ],
+          "size": 23,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Spend 4 units of water cleaning the nets to double collection for 6 days",
+          "rows": [
+            "Spend 4 units of water cleaning the",
+            "nets to double collection for 6 days"
+          ],
+          "size": 18,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "Open the emergency cistern for 10 units of water now",
+          "rows": [
+            "Open the emergency cistern for",
+            "10 units of water now"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Mist Harbor",
+          "rows": [
+            "Mist Harbor"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "a9614e6bf7ed2065a42406ae023929b4dfe0395adc793a337fa26fe5825ab9fd"
+    },
+    "isles-en-GB-1440": {
+      "name": "isles-en-GB-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "How will Mist Harbor get water through the dry season?",
+          "rows": [
+            "How will Mist Harbor get",
+            "water through the dry season?"
+          ],
+          "size": 23,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Spend 4 units of water cleaning the nets to double collection for 6 days",
+          "rows": [
+            "Spend 4 units of water cleaning the",
+            "nets to double collection for 6 days"
+          ],
+          "size": 18,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "Open the emergency cistern for 10 units of water now",
+          "rows": [
+            "Open the emergency cistern for",
+            "10 units of water now"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Mist Harbor",
+          "rows": [
+            "Mist Harbor"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "6f2418b141c8ee9fa3fa91041dd03bd4eb3520a5f21b56249c0901c1266bf5e9"
+    },
+    "contact": {
+      "name": "contact",
+      "width": 1440,
+      "height": 920,
+      "labels": [
+        {
+          "text": "军情室   /   通用美术首件",
+          "rows": [
+            "军情室   /   通用美术首件"
+          ],
+          "size": 32,
+          "x": 140,
+          "y": 25,
+          "w": 600,
+          "h": 52
+        },
+        {
+          "text": "27    ·    15 件试装",
+          "rows": [
+            "27    ·    15 件试装"
+          ],
+          "size": 22,
+          "x": 1030,
+          "y": 28,
+          "w": 350,
+          "h": 48
+        },
+        {
+          "text": "放大",
+          "rows": [
+            "放大"
+          ],
+          "size": 18,
+          "x": 48,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "粮箱",
+          "rows": [
+            "粮箱"
+          ],
+          "size": 18,
+          "x": 226,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "磨坊",
+          "rows": [
+            "磨坊"
+          ],
+          "size": 18,
+          "x": 404,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "工业组织",
+          "rows": [
+            "工业组织"
+          ],
+          "size": 18,
+          "x": 582,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "统筹调度",
+          "rows": [
+            "统筹调度"
+          ],
+          "size": 18,
+          "x": 760,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "★★★",
+          "rows": [
+            "★★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "99",
+          "rows": [
+            "99"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "步兵牌    /    国别、数量与星级",
+          "rows": [
+            "步兵牌    /    国别、数量与星级"
+          ],
+          "size": 18,
+          "x": 971,
+          "y": 215,
+          "w": 400,
+          "h": 34
+        },
+        {
+          "text": "默认",
+          "rows": [
+            "默认"
+          ],
+          "size": 20,
+          "x": 64,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "悬停",
+          "rows": [
+            "悬停"
+          ],
+          "size": 20,
+          "x": 291,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "按下",
+          "rows": [
+            "按下"
+          ],
+          "size": 20,
+          "x": 518,
+          "y": 286,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "选中",
+          "rows": [
+            "选中"
+          ],
+          "size": 20,
+          "x": 745,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "禁用",
+          "rows": [
+            "禁用"
+          ],
+          "size": 20,
+          "x": 972,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "键盘焦点",
+          "rows": [
+            "键盘焦点"
+          ],
+          "size": 20,
+          "x": 1199,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "临时委员",
+          "rows": [
+            "临时委员"
+          ],
+          "size": 23,
+          "x": 66,
+          "y": 644,
+          "w": 286,
+          "h": 45
+        },
+        {
+          "text": "物资调度处  /  值班主任",
+          "rows": [
+            "物资调度处  /  值班主任"
+          ],
+          "size": 18,
+          "x": 57,
+          "y": 691,
+          "w": 306,
+          "h": 38
+        },
+        {
+          "text": "粮站调拨    /    288 × 120",
+          "rows": [
+            "粮站调拨    /    288 × 120"
+          ],
+          "size": 18,
+          "x": 413,
+          "y": 503,
+          "w": 298,
+          "h": 46
+        },
+        {
+          "text": "通用运输车    /    288 × 120",
+          "rows": [
+            "通用运输车    /    288 × 120"
+          ],
+          "size": 18,
+          "x": 728,
+          "y": 503,
+          "w": 302,
+          "h": 46
+        },
+        {
+          "text": "军情室背景",
+          "rows": [
+            "军情室背景"
+          ],
+          "size": 19,
+          "x": 418,
+          "y": 754,
+          "w": 316,
+          "h": 40
+        },
+        {
+          "text": "田野  /  远",
+          "rows": [
+            "田野  /  远"
+          ],
+          "size": 18,
+          "x": 780,
+          "y": 754,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "text": "田野  /  中",
+          "rows": [
+            "田野  /  中"
+          ],
+          "size": 18,
+          "x": 992,
+          "y": 754,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "text": "田野  /  近",
+          "rows": [
+            "田野  /  近"
+          ],
+          "size": 18,
+          "x": 1204,
+          "y": 754,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "text": "浅色底透明边缘",
+          "rows": [
+            "浅色底透明边缘"
+          ],
+          "size": 18,
+          "x": 1056,
+          "y": 503,
+          "w": 321,
+          "h": 46
+        },
+        {
+          "text": "0    /    18,446,744,073,709,551,615    /    −9,223,372,036,854,775,808",
+          "rows": [
+            "0    /    18,446,744,073,709,551,615    /    −9,223,372,036,854,775,808"
+          ],
+          "size": 21,
+          "x": 416,
+          "y": 810,
+          "w": 990,
+          "h": 42
+        },
+        {
+          "text": "北岸补给调度与沿海联合运输管理局    /    North Coast    /    字形回退  U+10FFFF",
+          "rows": [
+            "北岸补给调度与沿海联合运输管理局    /    North Coast    /    字形回退  U+10FFFF"
+          ],
+          "size": 18,
+          "x": 416,
+          "y": 861,
+          "w": 990,
+          "h": 34
+        }
+      ],
+      "sha256": "a4caae243fa15a427dbca0fd2f60dc06354aa8b762495552ce11391f86e8b813"
+    },
+    "tile": {
+      "name": "tile",
+      "width": 1024,
+      "height": 1024,
+      "labels": [],
+      "sha256": "cc26aa18cf846588c71cfae68bf6210b8437b403c9b5e5c5dd29536f22e259be"
+    }
+  },
+  "scenarios": {
+    "channel": {
+      "event": "official.channel:stores",
+      "stocks": [
+        84,
+        96,
+        92,
+        84,
+        88
+      ],
+      "lock": "82fdfd78d14431c99e6118a0851ce897898c6f5be7c3b09ecdfaa5110d3593e4"
+    },
+    "isles": {
+      "event": "ember.isles:drought",
+      "stocks": [
+        22,
+        18,
+        34,
+        32,
+        40
+      ],
+      "lock": "95ad893ad233ebcb0ec0857d310f5e76339ee55f225e170191fb78b201d0790f"
+    }
+  },
+  "fallback": [
+    "U+10FFFF"
+  ]
+}

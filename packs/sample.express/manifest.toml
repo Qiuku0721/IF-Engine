@@ -1,0 +1,6 @@
+format = 3
+id = "sample.express"
+version = "1.0.0"
+api_version = 1
+depends = ["base@^0.1"]
+patches = "patches.json"

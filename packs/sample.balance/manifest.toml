@@ -1,0 +1,7 @@
+format = 3
+id = "sample.balance"
+version = "1.0.0"
+api_version = 1
+depends = ["sample.foundry@^1"]
+definitions = "council.json"
+patches = "patches.json"

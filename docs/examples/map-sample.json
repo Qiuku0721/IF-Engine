@@ -1,0 +1,261 @@
+{
+  "format": 1,
+  "version": "bay-1",
+  "projection": "pixel",
+  "size": [
+    12,
+    6
+  ],
+  "wrap_x": true,
+  "timezone": "UTC",
+  "dates": [
+    "1939-09-01",
+    "1940-07-01"
+  ],
+  "features": [
+    {
+      "id": "demo:bay",
+      "rgb": 69872,
+      "kind": "sea",
+      "terrain": "test",
+      "multipart": true
+    },
+    {
+      "id": "demo:west",
+      "rgb": 11010313,
+      "kind": "land",
+      "terrain": "test",
+      "multipart": false
+    },
+    {
+      "id": "demo:central",
+      "rgb": 1575840,
+      "kind": "land",
+      "terrain": "test",
+      "multipart": false
+    },
+    {
+      "id": "demo:east",
+      "rgb": 49420,
+      "kind": "land",
+      "terrain": "test",
+      "multipart": false
+    },
+    {
+      "id": "demo:south",
+      "rgb": 527709,
+      "kind": "land",
+      "terrain": "test",
+      "multipart": false
+    },
+    {
+      "id": "demo:island",
+      "rgb": 8257791,
+      "kind": "land",
+      "terrain": "test",
+      "multipart": false
+    }
+  ],
+  "geometry": {
+    "type": "rgb",
+    "file": "map-case.png"
+  },
+  "exclude": [],
+  "crossings": [
+    {
+      "id": "demo:crossing",
+      "bidirectional": true,
+      "condition": "scenario",
+      "source": "sample",
+      "to": "demo:island",
+      "from": "demo:central"
+    }
+  ],
+  "countries": [
+    "demo:a",
+    "demo:b"
+  ],
+  "admins": [
+    "demo:district"
+  ],
+  "history": {
+    "demo:west": [
+      {
+        "until": "1940-07-01",
+        "source": "sample",
+        "from": "1939-09-01",
+        "owner": "demo:a",
+        "controller": "demo:a",
+        "administration": "demo:district",
+        "claims": []
+      },
+      {
+        "until": "1941-01-01",
+        "source": "sample",
+        "from": "1940-07-01",
+        "owner": "demo:a",
+        "controller": "demo:a",
+        "administration": "demo:district",
+        "claims": []
+      }
+    ],
+    "demo:central": [
+      {
+        "until": "1940-07-01",
+        "source": "sample",
+        "from": "1939-09-01",
+        "owner": "demo:a",
+        "controller": "demo:a",
+        "administration": "demo:district",
+        "claims": []
+      },
+      {
+        "until": "1941-01-01",
+        "source": "sample",
+        "from": "1940-07-01",
+        "owner": "demo:a",
+        "controller": "demo:b",
+        "administration": "demo:district",
+        "claims": []
+      }
+    ],
+    "demo:east": [
+      {
+        "until": "1940-07-01",
+        "source": "sample",
+        "from": "1939-09-01",
+        "owner": "demo:b",
+        "controller": "demo:b",
+        "administration": "demo:district",
+        "claims": []
+      },
+      {
+        "until": "1941-01-01",
+        "source": "sample",
+        "from": "1940-07-01",
+        "owner": "demo:b",
+        "controller": "demo:b",
+        "administration": "demo:district",
+        "claims": []
+      }
+    ],
+    "demo:south": [
+      {
+        "until": "1940-07-01",
+        "source": "sample",
+        "from": "1939-09-01",
+        "owner": "demo:b",
+        "controller": "demo:b",
+        "administration": "demo:district",
+        "claims": []
+      },
+      {
+        "until": "1941-01-01",
+        "source": "sample",
+        "from": "1940-07-01",
+        "owner": "demo:b",
+        "controller": "demo:b",
+        "administration": "demo:district",
+        "claims": []
+      }
+    ],
+    "demo:island": [
+      {
+        "until": "1940-07-01",
+        "source": "sample",
+        "from": "1939-09-01",
+        "owner": "demo:a",
+        "controller": "demo:a",
+        "administration": "demo:district",
+        "claims": []
+      },
+      {
+        "until": "1941-01-01",
+        "source": "sample",
+        "from": "1940-07-01",
+        "owner": "demo:a",
+        "controller": "demo:a",
+        "administration": "demo:district",
+        "claims": []
+      }
+    ]
+  },
+  "places": [
+    {
+      "id": "demo:port",
+      "region": "demo:central",
+      "anchor": [
+        4,
+        1
+      ],
+      "port": "demo:bay",
+      "base": "中湾",
+      "priority": 2,
+      "source": "sample",
+      "aliases": [
+        "Bay"
+      ],
+      "names": [
+        {
+          "until": "1940-07-01",
+          "source": "sample",
+          "from": "1939-09-01",
+          "language": "local",
+          "text": "中湾"
+        },
+        {
+          "until": "1941-01-01",
+          "source": "sample",
+          "from": "1940-07-01",
+          "language": "local",
+          "text": "中湾港"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "sample": {
+      "reference": "map-case.json",
+      "locator": "palette, states, transport",
+      "license": "project",
+      "precision": "day",
+      "confidence": "synthetic",
+      "review": "checked"
+    }
+  },
+  "cartographic_notes": [
+    "合成拓扑测试。仅用于像素与逻辑关系校验，不对应真实地点或历史边界。"
+  ],
+  "style": {
+    "labels": {
+      "demo:a": "甲国",
+      "demo:b": "乙国",
+      "demo:district": "湾区",
+      "demo:west": "西岸",
+      "demo:central": "中湾",
+      "demo:east": "东岸",
+      "demo:south": "南岸",
+      "demo:island": "离岛",
+      "demo:bay": "海湾"
+    },
+    "colors": {
+      "demo:a": 15782147,
+      "demo:b": 5681630
+    }
+  },
+  "days": 8,
+  "resources": [
+    "demo:grain"
+  ],
+  "cells": [],
+  "lanes": [
+    {
+      "to": "demo:island",
+      "resource": "demo:grain",
+      "capacity": 10,
+      "max_capacity": 20,
+      "travel_days": 1,
+      "from": "demo:central"
+    }
+  ]
+}

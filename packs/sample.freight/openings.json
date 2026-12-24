@@ -1,0 +1,20 @@
+[
+  {
+    "table": "cells",
+    "id": "base:mill@sample.factory:equipment",
+    "field": "opening",
+    "value": 4
+  },
+  {
+    "table": "cells",
+    "id": "base:mill@sample.factory:food",
+    "field": "opening",
+    "value": 12
+  },
+  {
+    "table": "cells",
+    "id": "base:mill@sample.factory:fuel",
+    "field": "opening",
+    "value": 22
+  }
+]

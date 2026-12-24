@@ -1,0 +1,42 @@
+{
+  "locales": {
+    "zh": "zh.json",
+    "en": "en.json"
+  },
+  "images": {
+    "art.core:agenda_frame": "agenda_frame.png",
+    "art.core:flag_frame": "flag_frame.png",
+    "art.core:infantry": "infantry.png",
+    "art.core:person_silhouette": "person_silhouette.png",
+    "art.core:farmland": "farmland.png",
+    "art.core:action_button": "action_button.png",
+    "art.core:action_button_hover": "action_button_hover.png",
+    "art.core:action_button_pressed": "action_button_pressed.png",
+    "art.core:action_button_selected": "action_button_selected.png",
+    "art.core:action_button_disabled": "action_button_disabled.png",
+    "art.core:action_button_focus": "action_button_focus.png",
+    "art.core:truck": "truck.png",
+    "art.core:grain_depot": "grain_depot.png",
+    "art.core:menu_scene": "menu_scene.png"
+  },
+  "icons": {
+    "art.core:crest": "crest.png",
+    "art.core:zoom_in": "zoom_in.png",
+    "art.core:grain_crate": "grain_crate.png",
+    "art.core:mill": "mill.png",
+    "art.core:industrial_methods": "industrial_methods.png",
+    "art.core:coordination": "coordination.png"
+  },
+  "panels": {
+    "art.core:logistics": {
+      "title": "art.core:title",
+      "icon": "art.core:grain_crate",
+      "image": "art.core:grain_depot"
+    },
+    "art.core:vehicle": {
+      "title": "art.core:vehicle_title",
+      "icon": "art.core:industrial_methods",
+      "image": "art.core:truck"
+    }
+  }
+}

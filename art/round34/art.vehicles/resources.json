@@ -1,0 +1,11 @@
+{
+  "icons": {},
+  "images": {
+    "art.core:truck": "truck.png",
+    "art.core:armored_car": "armored_car.png",
+    "art.core:halftrack": "halftrack.png",
+    "art.core:light_tank": "light_tank.png",
+    "art.core:medium_tank": "medium_tank.png",
+    "art.core:tractor": "tractor.png"
+  }
+}

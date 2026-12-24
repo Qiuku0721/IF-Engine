@@ -1,0 +1,11 @@
+{
+  "icons": {},
+  "images": {
+    "art.core:fighter": "fighter.png",
+    "art.core:strike_plane": "strike_plane.png",
+    "art.core:bomber": "bomber.png",
+    "art.core:scout_plane": "scout_plane.png",
+    "art.core:transport_plane": "transport_plane.png",
+    "art.core:flying_boat": "flying_boat.png"
+  }
+}

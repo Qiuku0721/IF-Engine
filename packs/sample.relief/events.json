@@ -1,0 +1,61 @@
+{
+  "rules": {
+    "narrative_limit": 5, "narrative_gap_days": 10, "variables": {},
+    "library": {
+      "region_state": {
+        "sample.relief:route": {"demo:west": 0, "demo:east": 0},
+        "sample.relief:reviews": {"demo:west": 0}
+      },
+      "conditions": {
+        "sample.relief:funded": {"type":"compare","query":{"type":"cash","region":"demo:west"},"op":"ge","value":40},
+        "sample.relief:eligible": {"type":"all","terms":[
+          {"type":"named","key":"sample.relief:funded"},
+          {"type":"compare","query":{"type":"law_level","group":"economic_management"},"op":"ge","value":1},
+          {"type":"compare","query":{"type":"population","region":"demo:west","age":1},"op":"ge","value":1000},
+          {"type":"compare","query":{"type":"region_state","key":"sample.relief:route","region":"demo:west"},"op":"eq","value":0}
+        ]}
+      },
+      "effects": {
+        "sample.relief:review": [
+          {"type":"schedule","event":"sample.relief:inspection","hours":24}
+        ],
+        "sample.relief:extra_shift": [
+          {"type":"cash","region":"demo:west","delta":-40},
+          {"type":"production","region":"demo:west","resource":"demo:food","basis_points":10000,"days":2,"cap":10},
+          {"type":"set_state","key":"sample.relief:route","region":"demo:west","value":1},
+          {"type":"invoke","key":"sample.relief:review"}
+        ],
+        "sample.relief:reserve": [
+          {"type":"set_state","key":"sample.relief:route","region":"demo:west","value":2},
+          {"type":"invoke","key":"sample.relief:review"}
+        ]
+      }
+    },
+    "events": [
+      {
+        "id":"sample.relief:policy","root":"sample.relief:policy","title":"西港粮食应急预算",
+        "region":"demo:west","hook":"day_start","kind":"agenda","days":[1,3],
+        "every_days":1,"cooldown_days":0,"max_fires":1,"priority":10,"lifetime_days":3,
+        "when":{"type":"named","key":"sample.relief:eligible"},
+        "options":[
+          {"id":"sample.relief:boost","title":"拨款 40 加班两日，日产翻倍，最多 10 箱",
+           "when":{"type":"named","key":"sample.relief:funded"},
+           "effects":[{"type":"invoke","key":"sample.relief:extra_shift"}]},
+          {"id":"sample.relief:save","title":"保留资金，按原计划生产",
+           "when":{"type":"always"},"effects":[{"type":"invoke","key":"sample.relief:reserve"}]}
+        ]
+      },
+      {
+        "id":"sample.relief:inspection","root":"sample.relief:inspection","title":"复核西港粮食产量",
+        "region":"demo:west","hook":"day_end","kind":"automatic","days":[1,7],
+        "every_days":1,"cooldown_days":0,"max_fires":1,"priority":5,"lifetime_days":1,"scheduled_only":true,
+        "when":{"type":"all","terms":[
+          {"type":"compare","query":{"type":"region_state","key":"sample.relief:route","region":"demo:west"},"op":"gt","value":0},
+          {"type":"compare","query":{"type":"produced","region":"demo:west","resource":"demo:food"},"op":"ge","value":1},
+          {"type":"compare","query":{"type":"production_bp","region":"demo:west","resource":"demo:food"},"op":"ge","value":0}
+        ]},
+        "effects":[{"type":"add_state","key":"sample.relief:reviews","region":"demo:west","delta":1}]
+      }
+    ]
+  }
+}

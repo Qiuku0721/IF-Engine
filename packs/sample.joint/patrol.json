@@ -1,0 +1,13 @@
+{
+  "launch": {
+    "units": [
+      "demo:b_fighter"
+    ],
+    "mission": {
+      "superiority": "demo:gulf_air"
+    },
+    "hours": 20,
+    "intensity_bp": 10000,
+    "reserve": 0
+  }
+}

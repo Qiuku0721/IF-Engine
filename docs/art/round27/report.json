@@ -1,0 +1,2091 @@
+{
+  "batches": 59,
+  "items": 624,
+  "samples": 15,
+  "png": 20,
+  "files": 24,
+  "bytes": 4550652,
+  "rgba": 11968768,
+  "scenes": {
+    "channel": {
+      "files": 28,
+      "bytes": 4551399,
+      "rgba": 11968768
+    },
+    "isles": {
+      "files": 28,
+      "bytes": 4551378,
+      "rgba": 11968768
+    }
+  },
+  "font": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+  "frames": {
+    "menu-720": {
+      "name": "menu-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 313,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 385,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 457,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 529,
+          "w": 224,
+          "h": 40
+        }
+      ],
+      "sha256": "2fea5f02dd106965ef553a0d70eb459b5f205b8364852b42a94f9f04bc6fda35"
+    },
+    "menu-1080": {
+      "name": "menu-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 313,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 385,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 457,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 529,
+          "w": 224,
+          "h": 40
+        }
+      ],
+      "sha256": "96ccefd9158354adcdccbe773dd7b0d495f0639450a318716952e331d8c23483"
+    },
+    "menu-1440": {
+      "name": "menu-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "新游戏",
+          "rows": [
+            "新游戏"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 313,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "读取存档",
+          "rows": [
+            "读取存档"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 385,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "多人大厅",
+          "rows": [
+            "多人大厅"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 457,
+          "w": 224,
+          "h": 40
+        },
+        {
+          "text": "设置",
+          "rows": [
+            "设置"
+          ],
+          "size": 20,
+          "x": 103,
+          "y": 529,
+          "w": 224,
+          "h": 40
+        }
+      ],
+      "sha256": "a80644d83dfcfe7203980ba8d66f3a639cbf1c72a7a3485b68f285b147fb27a2"
+    },
+    "channel-zh-CN-720": {
+      "name": "channel-zh-CN-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "里尔粮站申请调拨",
+          "rows": [
+            "里尔粮站申请调拨"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "从后方调入 12 箱粮食",
+          "rows": [
+            "从后方调入 12 箱粮食"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "磨坊增开夜班，两天内产量翻倍",
+          "rows": [
+            "磨坊增开夜班，",
+            "两天内产量翻倍"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "里尔",
+          "rows": [
+            "里尔"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "2ee62af1d6110d03a41747d2fc354cddd04390197a07198ef5aa63e79cc603e5"
+    },
+    "channel-zh-CN-1080": {
+      "name": "channel-zh-CN-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "里尔粮站申请调拨",
+          "rows": [
+            "里尔粮站申请调拨"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "从后方调入 12 箱粮食",
+          "rows": [
+            "从后方调入 12 箱粮食"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "磨坊增开夜班，两天内产量翻倍",
+          "rows": [
+            "磨坊增开夜班，",
+            "两天内产量翻倍"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "里尔",
+          "rows": [
+            "里尔"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "573a6dd0af3bf8818331066cf6bc1cf2deb69bccab0a40369445008ad289a161"
+    },
+    "channel-zh-CN-1440": {
+      "name": "channel-zh-CN-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "法国",
+          "rows": [
+            "法国"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "里尔粮站申请调拨",
+          "rows": [
+            "里尔粮站申请调拨"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "粮食库存  84 箱",
+          "rows": [
+            "粮食库存  84 箱"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "从后方调入 12 箱粮食",
+          "rows": [
+            "从后方调入 12 箱粮食"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "磨坊增开夜班，两天内产量翻倍",
+          "rows": [
+            "磨坊增开夜班，",
+            "两天内产量翻倍"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "里尔",
+          "rows": [
+            "里尔"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "e86e1923f7d04b08dd8192e7206edd82e471fc5fbef1096c22dd6ca6c4602173"
+    },
+    "channel-en-GB-720": {
+      "name": "channel-en-GB-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "Supply request from Lille grain depot",
+          "rows": [
+            "Supply request from Lille",
+            "grain depot"
+          ],
+          "size": 25,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Send 12 crates of grain from the rear",
+          "rows": [
+            "Send 12 crates of grain",
+            "from the rear"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "Add a night shift at the mill to double output for two days",
+          "rows": [
+            "Add a night shift at the mill to",
+            "double output for two days"
+          ],
+          "size": 18,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Lille",
+          "rows": [
+            "Lille"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "4ab75ca7fb3edd5f62be26d384189bc089786211b4cfde3e0774d31fb1c4ae54"
+    },
+    "channel-en-GB-1080": {
+      "name": "channel-en-GB-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "Supply request from Lille grain depot",
+          "rows": [
+            "Supply request from Lille",
+            "grain depot"
+          ],
+          "size": 25,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Send 12 crates of grain from the rear",
+          "rows": [
+            "Send 12 crates of grain",
+            "from the rear"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "Add a night shift at the mill to double output for two days",
+          "rows": [
+            "Add a night shift at the mill to",
+            "double output for two days"
+          ],
+          "size": 18,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Lille",
+          "rows": [
+            "Lille"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "571c0f4ac927e1d174eef5d7a89b65788a6890a71a6c95231169365e485f851f"
+    },
+    "channel-en-GB-1440": {
+      "name": "channel-en-GB-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "France",
+          "rows": [
+            "France"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1939.09.01",
+          "rows": [
+            "1939.09.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "Supply request from Lille grain depot",
+          "rows": [
+            "Supply request from Lille",
+            "grain depot"
+          ],
+          "size": 25,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Grain   84",
+          "rows": [
+            "Grain   84"
+          ],
+          "size": 22,
+          "x": 65,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Send 12 crates of grain from the rear",
+          "rows": [
+            "Send 12 crates of grain",
+            "from the rear"
+          ],
+          "size": 20,
+          "x": 127,
+          "y": 455,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "Add a night shift at the mill to double output for two days",
+          "rows": [
+            "Add a night shift at the mill to",
+            "double output for two days"
+          ],
+          "size": 18,
+          "x": 127,
+          "y": 540,
+          "w": 277,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "3",
+          "rows": [
+            "3"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Lille",
+          "rows": [
+            "Lille"
+          ],
+          "size": 25,
+          "x": 853,
+          "y": 311,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "589abd78d2168dcc6332498ad74663f5a1d99dee0ee49b5b7605f8dfaa3653cf"
+    },
+    "isles-zh-CN-720": {
+      "name": "isles-zh-CN-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "雾港旱季将至，如何供水？",
+          "rows": [
+            "雾港旱季将至，如何供水？"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "消耗 4 份水清洗凝露网，接下来 6 天集水量翻倍",
+          "rows": [
+            "消耗 4 份水清洗凝露网，",
+            "接下来 6 天集水量翻倍"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "开封应急水窖，立即补充 10 份水",
+          "rows": [
+            "开封应急水窖，立即补充 10 份水"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "雾港",
+          "rows": [
+            "雾港"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "fc9d1c2de7626f72471726bf240d43e4416c064d6216f51ed580644fee558521"
+    },
+    "isles-zh-CN-1080": {
+      "name": "isles-zh-CN-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "雾港旱季将至，如何供水？",
+          "rows": [
+            "雾港旱季将至，如何供水？"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "消耗 4 份水清洗凝露网，接下来 6 天集水量翻倍",
+          "rows": [
+            "消耗 4 份水清洗凝露网，",
+            "接下来 6 天集水量翻倍"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "开封应急水窖，立即补充 10 份水",
+          "rows": [
+            "开封应急水窖，立即补充 10 份水"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "雾港",
+          "rows": [
+            "雾港"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "d1f3a57e7efad117228b1fa1fce04cd8df623e34b5abe955aa52e5a05a50e4c5"
+    },
+    "isles-zh-CN-1440": {
+      "name": "isles-zh-CN-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "极光同盟",
+          "rows": [
+            "极光同盟"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "国家议案",
+          "rows": [
+            "国家议案"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "雾港旱季将至，如何供水？",
+          "rows": [
+            "雾港旱季将至，如何供水？"
+          ],
+          "size": 27,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "淡水库存  22 份",
+          "rows": [
+            "淡水库存  22 份"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "消耗 4 份水清洗凝露网，接下来 6 天集水量翻倍",
+          "rows": [
+            "消耗 4 份水清洗凝露网，",
+            "接下来 6 天集水量翻倍"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "开封应急水窖，立即补充 10 份水",
+          "rows": [
+            "开封应急水窖，立即补充 10 份水"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "雾港",
+          "rows": [
+            "雾港"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "5be9f59cb9b9d4ed5c241d9f42f13301117d996e794ed085af43b055cf316bf0"
+    },
+    "isles-en-GB-720": {
+      "name": "isles-en-GB-720",
+      "width": 1280,
+      "height": 720,
+      "labels": [
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "How will Mist Harbor get water through the dry season?",
+          "rows": [
+            "How will Mist Harbor get",
+            "water through the dry season?"
+          ],
+          "size": 23,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Spend 4 units of water cleaning the nets to double collection for 6 days",
+          "rows": [
+            "Spend 4 units of water cleaning the",
+            "nets to double collection for 6 days"
+          ],
+          "size": 18,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "Open the emergency cistern for 10 units of water now",
+          "rows": [
+            "Open the emergency cistern for",
+            "10 units of water now"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Mist Harbor",
+          "rows": [
+            "Mist Harbor"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "ee2c90469504c1e79d41dc31e76a4be3e78af8d15c7556e4c4d71f7d8c9644b3"
+    },
+    "isles-en-GB-1080": {
+      "name": "isles-en-GB-1080",
+      "width": 1920,
+      "height": 1080,
+      "labels": [
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "How will Mist Harbor get water through the dry season?",
+          "rows": [
+            "How will Mist Harbor get",
+            "water through the dry season?"
+          ],
+          "size": 23,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Spend 4 units of water cleaning the nets to double collection for 6 days",
+          "rows": [
+            "Spend 4 units of water cleaning the",
+            "nets to double collection for 6 days"
+          ],
+          "size": 18,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "Open the emergency cistern for 10 units of water now",
+          "rows": [
+            "Open the emergency cistern for",
+            "10 units of water now"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Mist Harbor",
+          "rows": [
+            "Mist Harbor"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "92d1f98a5347a69c52abd4312342bf09e4ca9008c9431b0e53292b0575bed33c"
+    },
+    "isles-en-GB-1440": {
+      "name": "isles-en-GB-1440",
+      "width": 2560,
+      "height": 1440,
+      "labels": [
+        {
+          "text": "Aurora League",
+          "rows": [
+            "Aurora League"
+          ],
+          "size": 25,
+          "x": 174,
+          "y": 4,
+          "w": 264,
+          "h": 46
+        },
+        {
+          "text": "National agenda",
+          "rows": [
+            "National agenda"
+          ],
+          "size": 20,
+          "x": 531,
+          "y": 4,
+          "w": 237,
+          "h": 44
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 20,
+          "x": 815,
+          "y": 5,
+          "w": 190,
+          "h": 41
+        },
+        {
+          "text": "1887.04.01",
+          "rows": [
+            "1887.04.01"
+          ],
+          "size": 23,
+          "x": 1048,
+          "y": 4,
+          "w": 200,
+          "h": 44
+        },
+        {
+          "text": "How will Mist Harbor get water through the dry season?",
+          "rows": [
+            "How will Mist Harbor get",
+            "water through the dry season?"
+          ],
+          "size": 23,
+          "x": 63,
+          "y": 159,
+          "w": 358,
+          "h": 65
+        },
+        {
+          "text": "Water   22",
+          "rows": [
+            "Water   22"
+          ],
+          "size": 22,
+          "x": 43,
+          "y": 390,
+          "w": 398,
+          "h": 44
+        },
+        {
+          "text": "Spend 4 units of water cleaning the nets to double collection for 6 days",
+          "rows": [
+            "Spend 4 units of water cleaning the",
+            "nets to double collection for 6 days"
+          ],
+          "size": 18,
+          "x": 80,
+          "y": 455,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "Open the emergency cistern for 10 units of water now",
+          "rows": [
+            "Open the emergency cistern for",
+            "10 units of water now"
+          ],
+          "size": 20,
+          "x": 80,
+          "y": 540,
+          "w": 324,
+          "h": 64
+        },
+        {
+          "text": "★★",
+          "rows": [
+            "★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "1",
+          "rows": [
+            "1"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "Mist Harbor",
+          "rows": [
+            "Mist Harbor"
+          ],
+          "size": 25,
+          "x": 927,
+          "y": 365,
+          "w": 158,
+          "h": 40
+        }
+      ],
+      "sha256": "c15c0139588e932c54070c95e82ecd8521afc44737e00702f53d4103dc0a89f2"
+    },
+    "contact": {
+      "name": "contact",
+      "width": 1440,
+      "height": 920,
+      "labels": [
+        {
+          "text": "军情室   /   通用美术首件",
+          "rows": [
+            "军情室   /   通用美术首件"
+          ],
+          "size": 32,
+          "x": 140,
+          "y": 25,
+          "w": 600,
+          "h": 52
+        },
+        {
+          "text": "27    ·    15 件试装",
+          "rows": [
+            "27    ·    15 件试装"
+          ],
+          "size": 22,
+          "x": 1030,
+          "y": 28,
+          "w": 350,
+          "h": 48
+        },
+        {
+          "text": "放大",
+          "rows": [
+            "放大"
+          ],
+          "size": 18,
+          "x": 48,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "粮箱",
+          "rows": [
+            "粮箱"
+          ],
+          "size": 18,
+          "x": 226,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "磨坊",
+          "rows": [
+            "磨坊"
+          ],
+          "size": 18,
+          "x": 404,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "工业组织",
+          "rows": [
+            "工业组织"
+          ],
+          "size": 18,
+          "x": 582,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "统筹调度",
+          "rows": [
+            "统筹调度"
+          ],
+          "size": 18,
+          "x": 760,
+          "y": 216,
+          "w": 135,
+          "h": 32
+        },
+        {
+          "text": "★★★",
+          "rows": [
+            "★★★"
+          ],
+          "size": 16,
+          "x": 51,
+          "y": 50,
+          "w": 90,
+          "h": 22
+        },
+        {
+          "text": "99",
+          "rows": [
+            "99"
+          ],
+          "size": 24,
+          "x": 97,
+          "y": 9,
+          "w": 50,
+          "h": 38
+        },
+        {
+          "text": "步兵牌    /    国别、数量与星级",
+          "rows": [
+            "步兵牌    /    国别、数量与星级"
+          ],
+          "size": 18,
+          "x": 971,
+          "y": 215,
+          "w": 400,
+          "h": 34
+        },
+        {
+          "text": "默认",
+          "rows": [
+            "默认"
+          ],
+          "size": 20,
+          "x": 64,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "悬停",
+          "rows": [
+            "悬停"
+          ],
+          "size": 20,
+          "x": 291,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "按下",
+          "rows": [
+            "按下"
+          ],
+          "size": 20,
+          "x": 518,
+          "y": 286,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "选中",
+          "rows": [
+            "选中"
+          ],
+          "size": 20,
+          "x": 745,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "禁用",
+          "rows": [
+            "禁用"
+          ],
+          "size": 20,
+          "x": 972,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "键盘焦点",
+          "rows": [
+            "键盘焦点"
+          ],
+          "size": 20,
+          "x": 1199,
+          "y": 284,
+          "w": 177,
+          "h": 48
+        },
+        {
+          "text": "临时委员",
+          "rows": [
+            "临时委员"
+          ],
+          "size": 23,
+          "x": 66,
+          "y": 644,
+          "w": 286,
+          "h": 45
+        },
+        {
+          "text": "物资调度处  /  值班主任",
+          "rows": [
+            "物资调度处  /  值班主任"
+          ],
+          "size": 18,
+          "x": 57,
+          "y": 691,
+          "w": 306,
+          "h": 38
+        },
+        {
+          "text": "粮站调拨    /    288 × 120",
+          "rows": [
+            "粮站调拨    /    288 × 120"
+          ],
+          "size": 18,
+          "x": 413,
+          "y": 503,
+          "w": 298,
+          "h": 46
+        },
+        {
+          "text": "通用运输车    /    288 × 120",
+          "rows": [
+            "通用运输车    /    288 × 120"
+          ],
+          "size": 18,
+          "x": 728,
+          "y": 503,
+          "w": 302,
+          "h": 46
+        },
+        {
+          "text": "军情室背景",
+          "rows": [
+            "军情室背景"
+          ],
+          "size": 19,
+          "x": 418,
+          "y": 754,
+          "w": 316,
+          "h": 40
+        },
+        {
+          "text": "田野  /  远",
+          "rows": [
+            "田野  /  远"
+          ],
+          "size": 18,
+          "x": 780,
+          "y": 754,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "text": "田野  /  中",
+          "rows": [
+            "田野  /  中"
+          ],
+          "size": 18,
+          "x": 992,
+          "y": 754,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "text": "田野  /  近",
+          "rows": [
+            "田野  /  近"
+          ],
+          "size": 18,
+          "x": 1204,
+          "y": 754,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "text": "浅色底透明边缘",
+          "rows": [
+            "浅色底透明边缘"
+          ],
+          "size": 18,
+          "x": 1056,
+          "y": 503,
+          "w": 321,
+          "h": 46
+        },
+        {
+          "text": "0    /    18,446,744,073,709,551,615    /    −9,223,372,036,854,775,808",
+          "rows": [
+            "0    /    18,446,744,073,709,551,615    /    −9,223,372,036,854,775,808"
+          ],
+          "size": 21,
+          "x": 416,
+          "y": 810,
+          "w": 990,
+          "h": 42
+        },
+        {
+          "text": "北岸补给调度与沿海联合运输管理局    /    North Coast    /    字形回退  U+10FFFF",
+          "rows": [
+            "北岸补给调度与沿海联合运输管理局    /    North Coast    /    字形回退  U+10FFFF"
+          ],
+          "size": 18,
+          "x": 416,
+          "y": 861,
+          "w": 990,
+          "h": 34
+        }
+      ],
+      "sha256": "aa34161c84da5a764dd7e47e8423eb9706202b1a93df9f60ff87658be462020a"
+    },
+    "tile": {
+      "name": "tile",
+      "width": 1024,
+      "height": 1024,
+      "labels": [],
+      "sha256": "cc26aa18cf846588c71cfae68bf6210b8437b403c9b5e5c5dd29536f22e259be"
+    }
+  },
+  "scenarios": {
+    "channel": {
+      "event": "official.channel:stores",
+      "stocks": [
+        84,
+        96,
+        92,
+        84,
+        88
+      ],
+      "lock": "82fdfd78d14431c99e6118a0851ce897898c6f5be7c3b09ecdfaa5110d3593e4"
+    },
+    "isles": {
+      "event": "ember.isles:drought",
+      "stocks": [
+        22,
+        18,
+        34,
+        32,
+        40
+      ],
+      "lock": "95ad893ad233ebcb0ec0857d310f5e76339ee55f225e170191fb78b201d0790f"
+    }
+  },
+  "fallback": [
+    "U+10FFFF"
+  ]
+}

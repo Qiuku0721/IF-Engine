@@ -1,0 +1,11 @@
+{
+  "icons": {},
+  "images": {
+    "art.core:escort_ship": "escort_ship.png",
+    "art.core:cruiser_ship": "cruiser_ship.png",
+    "art.core:capital_ship": "capital_ship.png",
+    "art.core:sub_boat": "sub_boat.png",
+    "art.core:cargo_ship": "cargo_ship.png",
+    "art.core:landing_craft": "landing_craft.png"
+  }
+}

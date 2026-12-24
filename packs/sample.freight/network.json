@@ -1,0 +1,76 @@
+{
+  "funds": {
+    "base:cedar": 60
+  },
+  "freight": {
+    "fuel": "sample.factory:fuel",
+    "ports": {
+      "base:port": {
+        "loading": 10,
+        "unloading": 16
+      }
+    },
+    "fleets": {
+      "sample.freight:rail": 16,
+      "sample.freight:ships": 10
+    },
+    "edges": [
+      {
+        "id": "sample.freight:rail_in",
+        "from": "base:mill",
+        "to": "base:port",
+        "hours": 24,
+        "capacity": 16,
+        "fleet": "sample.freight:rail",
+        "fuel_per_load": 1,
+        "permits": [
+          "base:alder"
+        ]
+      },
+      {
+        "id": "sample.freight:sea_out",
+        "from": "base:port",
+        "to": "base:vale",
+        "hours": 24,
+        "capacity": 10,
+        "fleet": "sample.freight:ships",
+        "fuel_per_load": 1,
+        "permits": [
+          "base:alder"
+        ]
+      },
+      {
+        "id": "sample.freight:return_sea",
+        "from": "base:vale",
+        "to": "base:port",
+        "hours": 24,
+        "capacity": 10,
+        "fleet": "sample.freight:ships",
+        "fuel_per_load": 0,
+        "permits": [
+          "base:alder"
+        ]
+      },
+      {
+        "id": "sample.freight:return_rail",
+        "from": "base:port",
+        "to": "base:mill",
+        "hours": 24,
+        "capacity": 16,
+        "fleet": "sample.freight:rail",
+        "fuel_per_load": 0,
+        "permits": [
+          "base:alder"
+        ]
+      }
+    ],
+    "terms": {
+      "sample.freight:a_food": {
+        "unit_price": 2
+      },
+      "sample.freight:b_tools": {
+        "unit_price": 5
+      }
+    }
+  }
+}

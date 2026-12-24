@@ -1,0 +1,11 @@
+{
+  "icons": {},
+  "images": {
+    "art.core:rifle": "rifle.png",
+    "art.core:machine_gun": "machine_gun.png",
+    "art.core:mortar": "mortar.png",
+    "art.core:howitzer": "howitzer.png",
+    "art.core:at_gun": "at_gun.png",
+    "art.core:aa_gun": "aa_gun.png"
+  }
+}

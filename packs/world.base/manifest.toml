@@ -1,0 +1,11 @@
+format = 3
+id = "world.base"
+version = "1.1.0"
+api_version = 1
+depends = []
+
+[map]
+source = "earth-v1"
+date = "2020-01-01"
+seed = 42
+opening = "opening.json"

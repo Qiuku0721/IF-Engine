@@ -1,0 +1,8 @@
+{
+  "sample.dusk:brief": "Westport grain report",
+  "sample.dusk:note": "Westport can fund two extra shifts. Check available funds and the daily cap.",
+  "sample.relief:policy": "Emergency grain budget",
+  "sample.relief:boost": "Spend 40 for 2 days, up to 10 crates/day",
+  "sample.relief:save": "Keep funds and current output",
+  "sample.relief:inspection": "Review Westport grain output"
+}

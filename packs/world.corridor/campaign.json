@@ -1,0 +1,68 @@
+{
+  "campaign": {
+    "messages": "recommended",
+    "opponents": {
+      "tide:west": {
+        "stock_target": 400,
+        "repair_max_bp": 4000
+      }
+    },
+    "goals": [
+      {
+        "id": "world.corridor:north",
+        "title": "灯塔岛储粮",
+        "country": "tide:north",
+        "region": "earth:r_gbr",
+        "metric": {
+          "stock": 2500
+        },
+        "required_days": 5,
+        "deadline": 30
+      },
+      {
+        "id": "world.corridor:south",
+        "title": "南岸粮仓",
+        "country": "tide:south",
+        "region": "earth:r_esp",
+        "metric": {
+          "stock": 2000
+        },
+        "required_days": 6,
+        "deadline": 30
+      },
+      {
+        "id": "world.corridor:west",
+        "title": "西岬港整修",
+        "country": "tide:west",
+        "region": "earth:r_irl",
+        "metric": {
+          "repair_points": 18000
+        },
+        "required_days": 12,
+        "deadline": 30
+      },
+      {
+        "id": "world.corridor:strait",
+        "title": "保卫白帆湾",
+        "country": null,
+        "region": "earth:r_fra",
+        "metric": {
+          "control": "tide:north"
+        },
+        "required_days": 30,
+        "deadline": 30
+      },
+      {
+        "id": "world.corridor:harbor",
+        "title": "西岬港恢复通行",
+        "country": null,
+        "region": "earth:r_irl",
+        "metric": {
+          "repair_points": 12000
+        },
+        "required_days": 5,
+        "deadline": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,2014 @@
+{
+  "days": 30,
+  "countries": [
+    "tide:north",
+    "tide:south",
+    "tide:west"
+  ],
+  "admins": [
+    "tide:coast",
+    "tide:inland"
+  ],
+  "resources": [
+    "earth:grain"
+  ],
+  "style": {
+    "labels": {
+      "tide:north": "北湾联盟",
+      "tide:south": "南岸联邦",
+      "earth:r_fra": "白帆湾",
+      "earth:r_gbr": "灯塔岛",
+      "tide:coast": "沿海区",
+      "tide:inland": "内陆区",
+      "earth:grain": "粮食",
+      "earth:ocean": "海洋",
+      "earth:r_abw": "阿鲁巴",
+      "earth:r_afg": "阿富汗",
+      "earth:r_ago": "安哥拉",
+      "earth:r_aia": "安圭拉",
+      "earth:r_alb": "阿尔巴尼亚",
+      "earth:r_ald": "奥兰",
+      "earth:r_and": "安道尔",
+      "earth:r_are": "阿拉伯联合酋长国",
+      "earth:r_arg": "阿根廷",
+      "earth:r_arm": "亚美尼亚",
+      "earth:r_asm": "美属萨摩亚",
+      "earth:r_ata": "南极洲",
+      "earth:r_atc": "阿什莫尔和卡捷群岛",
+      "earth:r_atf": "法属南部和南极领地",
+      "earth:r_atg": "安提瓜和巴布达",
+      "earth:r_aus": "澳大利亚",
+      "earth:r_aut": "奥地利",
+      "earth:r_aze": "阿塞拜疆",
+      "earth:r_bdi": "布隆迪",
+      "earth:r_bel": "比利时",
+      "earth:r_ben": "贝宁",
+      "earth:r_bfa": "布基纳法索",
+      "earth:r_bgd": "孟加拉国",
+      "earth:r_bgr": "保加利亚",
+      "earth:r_bhr": "巴林",
+      "earth:r_bhs": "巴哈马",
+      "earth:r_bih": "波斯尼亚和黑塞哥维那",
+      "earth:r_blm": "圣巴泰勒米",
+      "earth:r_blr": "白俄罗斯",
+      "earth:r_blz": "伯利兹",
+      "earth:r_bmu": "百慕大",
+      "earth:r_bol": "玻利维亚",
+      "earth:r_bra": "巴西",
+      "earth:r_brb": "巴巴多斯",
+      "earth:r_brn": "文莱",
+      "earth:r_btn": "不丹",
+      "earth:r_bwa": "博茨瓦纳",
+      "earth:r_caf": "中非共和国",
+      "earth:r_can": "加拿大",
+      "earth:r_che": "瑞士",
+      "earth:r_chl": "智利",
+      "earth:r_chn": "中华人民共和国",
+      "earth:r_civ": "科特迪瓦",
+      "earth:r_cmr": "喀麦隆",
+      "earth:r_cod": "刚果民主共和国",
+      "earth:r_cog": "刚果共和国",
+      "earth:r_cok": "库克群岛",
+      "earth:r_col": "哥伦比亚",
+      "earth:r_com": "科摩罗",
+      "earth:r_cpv": "佛得角",
+      "earth:r_cri": "哥斯达黎加",
+      "earth:r_cub": "古巴",
+      "earth:r_cuw": "库拉索",
+      "earth:r_cym": "开曼群岛",
+      "earth:r_cyn": "北塞浦路斯土耳其共和国",
+      "earth:r_cyp": "塞浦路斯",
+      "earth:r_cze": "捷克",
+      "earth:r_deu": "德国",
+      "earth:r_dji": "吉布提",
+      "earth:r_dma": "多米尼克",
+      "earth:r_dnk": "丹麦",
+      "earth:r_dom": "多米尼加",
+      "earth:r_dza": "阿尔及利亚",
+      "earth:r_ecu": "厄瓜多尔",
+      "earth:r_egy": "埃及",
+      "earth:r_eri": "厄立特里亚",
+      "earth:r_esp": "西班牙",
+      "earth:r_est": "爱沙尼亚",
+      "earth:r_eth": "埃塞俄比亚",
+      "earth:r_fin": "芬兰",
+      "earth:r_fji": "斐济",
+      "earth:r_flk": "福克兰群岛",
+      "earth:r_fro": "法罗群岛",
+      "earth:r_fsm": "密克罗尼西亚联邦",
+      "earth:r_gab": "加蓬",
+      "earth:r_geo": "格鲁吉亚",
+      "earth:r_ggy": "根西",
+      "earth:r_gha": "加纳",
+      "earth:r_gin": "几内亚",
+      "earth:r_gmb": "冈比亚",
+      "earth:r_gnb": "几内亚比绍",
+      "earth:r_gnq": "赤道几内亚",
+      "earth:r_grc": "希腊",
+      "earth:r_grd": "格林纳达",
+      "earth:r_grl": "格陵兰",
+      "earth:r_gtm": "危地马拉",
+      "earth:r_gum": "关岛",
+      "earth:r_guy": "圭亚那",
+      "earth:r_hkg": "香港",
+      "earth:r_hmd": "赫德岛和麦克唐纳群岛",
+      "earth:r_hnd": "洪都拉斯",
+      "earth:r_hrv": "克罗地亚",
+      "earth:r_hti": "海地",
+      "earth:r_hun": "匈牙利",
+      "earth:r_idn": "印度尼西亚",
+      "earth:r_imn": "马恩岛",
+      "earth:r_ind": "印度",
+      "earth:r_ioa": "澳屬印度洋領地",
+      "earth:r_iot": "英属印度洋领地",
+      "earth:r_irl": "西岬港",
+      "earth:r_irn": "伊朗",
+      "earth:r_irq": "伊拉克",
+      "earth:r_isl": "冰岛",
+      "earth:r_isr": "以色列",
+      "earth:r_ita": "意大利",
+      "earth:r_jam": "牙买加",
+      "earth:r_jey": "泽西",
+      "earth:r_jor": "约旦",
+      "earth:r_jpn": "日本",
+      "earth:r_kas": "锡亚琴冰川",
+      "earth:r_kaz": "哈萨克斯坦",
+      "earth:r_ken": "肯尼亚",
+      "earth:r_kgz": "吉尔吉斯斯坦",
+      "earth:r_khm": "柬埔寨",
+      "earth:r_kir": "基里巴斯",
+      "earth:r_kna": "圣基茨和尼维斯",
+      "earth:r_kor": "大韩民国",
+      "earth:r_kos": "科索沃",
+      "earth:r_kwt": "科威特",
+      "earth:r_lao": "老挝",
+      "earth:r_lbn": "黎巴嫩",
+      "earth:r_lbr": "利比里亚",
+      "earth:r_lby": "利比亚",
+      "earth:r_lca": "圣卢西亚",
+      "earth:r_lie": "列支敦士登",
+      "earth:r_lka": "斯里兰卡",
+      "earth:r_lso": "莱索托",
+      "earth:r_ltu": "立陶宛",
+      "earth:r_lux": "卢森堡",
+      "earth:r_lva": "拉脱维亚",
+      "earth:r_mac": "澳门",
+      "earth:r_maf": "法属圣马丁",
+      "earth:r_mar": "摩洛哥",
+      "earth:r_mco": "摩纳哥",
+      "earth:r_mda": "摩尔多瓦",
+      "earth:r_mdg": "马达加斯加",
+      "earth:r_mdv": "马尔代夫",
+      "earth:r_mex": "墨西哥",
+      "earth:r_mhl": "马绍尔群岛",
+      "earth:r_mkd": "北马其顿",
+      "earth:r_mli": "马里",
+      "earth:r_mlt": "马耳他",
+      "earth:r_mmr": "缅甸",
+      "earth:r_mne": "黑山",
+      "earth:r_mng": "蒙古国",
+      "earth:r_mnp": "北马里亚纳群岛",
+      "earth:r_moz": "莫桑比克",
+      "earth:r_mrt": "毛里塔尼亚",
+      "earth:r_msr": "蒙特塞拉特",
+      "earth:r_mus": "毛里求斯",
+      "earth:r_mwi": "马拉维",
+      "earth:r_mys": "马来西亚",
+      "earth:r_nam": "纳米比亚",
+      "earth:r_ncl": "新喀里多尼亚",
+      "earth:r_ner": "尼日尔",
+      "earth:r_nfk": "诺福克岛",
+      "earth:r_nga": "尼日利亚",
+      "earth:r_nic": "尼加拉瓜",
+      "earth:r_niu": "纽埃",
+      "earth:r_nld": "荷兰",
+      "earth:r_nor": "挪威",
+      "earth:r_npl": "尼泊尔",
+      "earth:r_nru": "瑙鲁",
+      "earth:r_nzl": "新西兰",
+      "earth:r_omn": "阿曼",
+      "earth:r_pak": "巴基斯坦",
+      "earth:r_pan": "巴拿马",
+      "earth:r_pcn": "皮特凯恩群岛",
+      "earth:r_per": "秘鲁",
+      "earth:r_phl": "菲律宾",
+      "earth:r_plw": "帕劳",
+      "earth:r_png": "巴布亚新几内亚",
+      "earth:r_pol": "波兰",
+      "earth:r_pri": "波多黎各",
+      "earth:r_prk": "朝鲜民主主义人民共和国",
+      "earth:r_prt": "葡萄牙",
+      "earth:r_pry": "巴拉圭",
+      "earth:r_psx": "巴勒斯坦",
+      "earth:r_pyf": "法属波利尼西亚",
+      "earth:r_qat": "卡塔尔",
+      "earth:r_rou": "罗马尼亚",
+      "earth:r_rus": "俄罗斯",
+      "earth:r_rwa": "卢旺达",
+      "earth:r_sah": "西撒哈拉",
+      "earth:r_sau": "沙特阿拉伯",
+      "earth:r_sdn": "苏丹",
+      "earth:r_sds": "南苏丹",
+      "earth:r_sen": "塞内加尔",
+      "earth:r_sgp": "新加坡",
+      "earth:r_sgs": "南乔治亚和南桑威奇群岛",
+      "earth:r_shn": "圣赫勒拿",
+      "earth:r_slb": "所罗门群岛",
+      "earth:r_sle": "塞拉利昂",
+      "earth:r_slv": "萨尔瓦多",
+      "earth:r_smr": "圣马力诺",
+      "earth:r_sol": "索马里兰",
+      "earth:r_som": "索马里",
+      "earth:r_spm": "圣皮埃尔和密克隆",
+      "earth:r_srb": "塞尔维亚",
+      "earth:r_stp": "圣多美和普林西比",
+      "earth:r_sur": "苏里南",
+      "earth:r_svk": "斯洛伐克",
+      "earth:r_svn": "斯洛文尼亚",
+      "earth:r_swe": "瑞典",
+      "earth:r_swz": "斯威士兰",
+      "earth:r_sxm": "荷属圣马丁",
+      "earth:r_syc": "塞舌尔",
+      "earth:r_syr": "叙利亚",
+      "earth:r_tca": "特克斯和凯科斯群岛",
+      "earth:r_tcd": "乍得",
+      "earth:r_tgo": "多哥",
+      "earth:r_tha": "泰国",
+      "earth:r_tjk": "塔吉克斯坦",
+      "earth:r_tkm": "土库曼斯坦",
+      "earth:r_tls": "东帝汶",
+      "earth:r_ton": "汤加",
+      "earth:r_tto": "特立尼达和多巴哥",
+      "earth:r_tun": "突尼斯",
+      "earth:r_tur": "土耳其",
+      "earth:r_tuv": "图瓦卢",
+      "earth:r_twn": "中华民国",
+      "earth:r_tza": "坦桑尼亚",
+      "earth:r_uga": "乌干达",
+      "earth:r_ukr": "乌克兰",
+      "earth:r_ury": "乌拉圭",
+      "earth:r_usa": "美国",
+      "earth:r_uzb": "乌兹别克斯坦",
+      "earth:r_vat": "梵蒂冈",
+      "earth:r_vct": "圣文森特和格林纳丁斯",
+      "earth:r_ven": "委内瑞拉",
+      "earth:r_vgb": "英属维尔京群岛",
+      "earth:r_vir": "美属维尔京群岛",
+      "earth:r_vnm": "越南",
+      "earth:r_vut": "瓦努阿图",
+      "earth:r_wlf": "瓦利斯和富图纳",
+      "earth:r_wsm": "萨摩亚",
+      "earth:r_yem": "也门",
+      "earth:r_zaf": "南非",
+      "earth:r_zmb": "赞比亚",
+      "earth:r_zwe": "津巴布韦",
+      "tide:west": "西岬共和国"
+    },
+    "colors": {
+      "tide:north": 3175830,
+      "tide:south": 12938052,
+      "tide:west": 7837517
+    },
+    "flags": {
+      "tide:north": [
+        2314360,
+        16777215,
+        3249561
+      ],
+      "tide:south": [
+        13522996,
+        16767600,
+        6307904
+      ],
+      "tide:west": [
+        2442285,
+        16764006,
+        7705927
+      ]
+    }
+  },
+  "fallback": {
+    "owner": "tide:south",
+    "administration": "tide:inland"
+  },
+  "zones": [
+    {
+      "regions": [
+        "earth:r_gbr"
+      ],
+      "owner": "tide:north",
+      "administration": "tide:coast"
+    },
+    {
+      "regions": [
+        "earth:r_fra"
+      ],
+      "owner": "tide:south",
+      "controller": "tide:north",
+      "administration": "tide:coast"
+    },
+    {
+      "regions": [
+        "earth:r_irl"
+      ],
+      "owner": "tide:west",
+      "administration": "tide:coast"
+    }
+  ],
+  "cells": [
+    {
+      "region": "earth:r_abw",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_afg",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ago",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_aia",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_alb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ald",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_and",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_are",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_arg",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_arm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_asm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ata",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_atc",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_atf",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_atg",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_aus",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_aut",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_aze",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bdi",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bel",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ben",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bfa",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bgd",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bgr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bhr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bhs",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bih",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_blm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_blr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_blz",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bmu",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bol",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bra",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_brb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_brn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_btn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_bwa",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_caf",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_can",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_che",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_chl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_chn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_civ",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cmr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cod",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cog",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cok",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_col",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_com",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cpv",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cri",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cub",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cuw",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cym",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cyn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cyp",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_cze",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_deu",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_dji",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_dma",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_dnk",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_dom",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_dza",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ecu",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_egy",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_eri",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_esp",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_est",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_eth",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_fin",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_fji",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_flk",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_fra",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_fro",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_fsm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gab",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gbr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_geo",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ggy",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gha",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gin",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gmb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gnb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gnq",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_grc",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_grd",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_grl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gtm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_gum",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_guy",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_hkg",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_hmd",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_hnd",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_hrv",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_hti",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_hun",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_idn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_imn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ind",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ioa",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_iot",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_irl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_irn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_irq",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_isl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_isr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ita",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_jam",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_jey",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_jor",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_jpn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kas",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kaz",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ken",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kgz",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_khm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kir",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kna",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kor",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kos",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_kwt",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lao",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lbn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lbr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lby",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lca",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lie",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lka",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lso",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ltu",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lux",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_lva",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mac",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_maf",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mar",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mco",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mda",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mdg",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mdv",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mex",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mhl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mkd",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mli",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mlt",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mmr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mne",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mng",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mnp",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_moz",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mrt",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_msr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mus",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mwi",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_mys",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nam",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ncl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ner",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nfk",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nga",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nic",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_niu",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nld",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nor",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_npl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nru",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_nzl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_omn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_pak",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_pan",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_pcn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_per",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_phl",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_plw",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_png",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_pol",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_pri",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_prk",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_prt",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_pry",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_psx",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_pyf",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_qat",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_rou",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_rus",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_rwa",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sah",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sau",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sdn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sds",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sen",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sgp",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sgs",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_shn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_slb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sle",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_slv",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_smr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sol",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_som",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_spm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_srb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_stp",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sur",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_svk",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_svn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_swe",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_swz",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_sxm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_syc",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_syr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tca",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tcd",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tgo",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tha",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tjk",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tkm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tls",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ton",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tto",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tun",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tur",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tuv",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_twn",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_tza",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_uga",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ukr",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ury",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_usa",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_uzb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_vat",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_vct",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_ven",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_vgb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_vir",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_vnm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_vut",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_wlf",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_wsm",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_yem",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_zaf",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_zmb",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    },
+    {
+      "region": "earth:r_zwe",
+      "resource": "earth:grain",
+      "opening": 101,
+      "base_output": 100,
+      "daily_need": 100
+    }
+  ]
+}

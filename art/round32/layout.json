@@ -1,0 +1,824 @@
+{
+  "version": "0.32.0",
+  "namespace": "art.core",
+  "size": [
+    40,
+    40
+  ],
+  "density": 2,
+  "disabledOpacity": 0.46,
+  "items": {
+    "grain_crate": {
+      "batch": "A05-1",
+      "usage": "库存与调拨／ns:grain、base:grain、official.channel:dispatch",
+      "design": "ECO-03",
+      "zh-CN": "粮箱",
+      "en-GB": "Grain crate"
+    },
+    "water": {
+      "batch": "A05-1",
+      "usage": "库存与供水／ember.isles:water",
+      "design": "ECO-03",
+      "zh-CN": "淡水",
+      "en-GB": "Fresh water"
+    },
+    "flour": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／面粉",
+      "design": "ECO-03",
+      "zh-CN": "面粉",
+      "en-GB": "Flour"
+    },
+    "bread": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／面包",
+      "design": "ECO-03",
+      "zh-CN": "面包",
+      "en-GB": "Bread"
+    },
+    "canned": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／罐头",
+      "design": "ECO-03",
+      "zh-CN": "罐头",
+      "en-GB": "Canned food"
+    },
+    "meat": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／鲜肉",
+      "design": "ECO-03",
+      "zh-CN": "鲜肉",
+      "en-GB": "Meat"
+    },
+    "fish": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／水产",
+      "design": "ECO-03",
+      "zh-CN": "水产",
+      "en-GB": "Fish"
+    },
+    "vegetables": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／蔬菜",
+      "design": "ECO-03",
+      "zh-CN": "蔬菜",
+      "en-GB": "Vegetables"
+    },
+    "sugar": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／食糖",
+      "design": "ECO-03",
+      "zh-CN": "食糖",
+      "en-GB": "Sugar"
+    },
+    "salt": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／食盐",
+      "design": "ECO-03",
+      "zh-CN": "食盐",
+      "en-GB": "Salt"
+    },
+    "cloth": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／布匹",
+      "design": "ECO-03",
+      "zh-CN": "布匹",
+      "en-GB": "Fabric"
+    },
+    "clothing": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／衣物",
+      "design": "ECO-03",
+      "zh-CN": "衣物",
+      "en-GB": "Clothing"
+    },
+    "soap": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／肥皂",
+      "design": "ECO-03",
+      "zh-CN": "肥皂",
+      "en-GB": "Soap"
+    },
+    "medicine": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／药品",
+      "design": "ECO-03",
+      "zh-CN": "药品",
+      "en-GB": "Medicine"
+    },
+    "tools": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／日用工具",
+      "design": "ECO-03",
+      "zh-CN": "日用工具",
+      "en-GB": "Hand tools"
+    },
+    "goods": {
+      "batch": "A05-1",
+      "usage": "民生库存与调拨／日用品",
+      "design": "ECO-03",
+      "zh-CN": "日用品",
+      "en-GB": "Household goods"
+    },
+    "coal": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／煤炭",
+      "design": "IND-01",
+      "zh-CN": "煤炭",
+      "en-GB": "Coal"
+    },
+    "ore": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／铁矿石",
+      "design": "IND-01",
+      "zh-CN": "铁矿石",
+      "en-GB": "Iron ore"
+    },
+    "crude": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／原油",
+      "design": "IND-01",
+      "zh-CN": "原油",
+      "en-GB": "Crude oil"
+    },
+    "fuel": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／燃料",
+      "design": "IND-01",
+      "zh-CN": "燃料",
+      "en-GB": "Fuel"
+    },
+    "rubber": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／橡胶",
+      "design": "IND-01",
+      "zh-CN": "橡胶",
+      "en-GB": "Rubber"
+    },
+    "wood": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／木材",
+      "design": "IND-01",
+      "zh-CN": "木材",
+      "en-GB": "Logs"
+    },
+    "bauxite": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／铝土矿",
+      "design": "IND-01",
+      "zh-CN": "铝土矿",
+      "en-GB": "Bauxite"
+    },
+    "copper": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／铜材",
+      "design": "IND-01",
+      "zh-CN": "铜材",
+      "en-GB": "Copper"
+    },
+    "steel": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／钢锭",
+      "design": "IND-01",
+      "zh-CN": "钢锭",
+      "en-GB": "Steel"
+    },
+    "aluminum": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／铝锭",
+      "design": "IND-01",
+      "zh-CN": "铝锭",
+      "en-GB": "Aluminium"
+    },
+    "cement": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／水泥",
+      "design": "IND-01",
+      "zh-CN": "水泥",
+      "en-GB": "Cement"
+    },
+    "timber": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／板材",
+      "design": "IND-01",
+      "zh-CN": "板材",
+      "en-GB": "Planks"
+    },
+    "parts": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／通用部件",
+      "design": "IND-01",
+      "zh-CN": "通用部件",
+      "en-GB": "Parts"
+    },
+    "machines": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／通用设备",
+      "design": "IND-01",
+      "zh-CN": "通用设备",
+      "en-GB": "Machinery"
+    },
+    "explosives": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／炸药",
+      "design": "IND-01",
+      "zh-CN": "炸药",
+      "en-GB": "Explosives"
+    },
+    "power": {
+      "batch": "A05-2",
+      "usage": "工业配方与能源／电力容量",
+      "design": "IND-01",
+      "zh-CN": "电力容量",
+      "en-GB": "Power capacity"
+    },
+    "stock": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／现存量",
+      "design": "LOG-01",
+      "zh-CN": "现存量",
+      "en-GB": "On hand"
+    },
+    "inbound": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／到货量",
+      "design": "LOG-03",
+      "zh-CN": "到货量",
+      "en-GB": "Arrivals"
+    },
+    "outbound": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／发出量",
+      "design": "LOG-03",
+      "zh-CN": "发出量",
+      "en-GB": "Departures"
+    },
+    "transit": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／在途货物",
+      "design": "LOG-03",
+      "zh-CN": "在途货物",
+      "en-GB": "In transit"
+    },
+    "loss": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／途中损耗",
+      "design": "LOG-06",
+      "zh-CN": "途中损耗",
+      "en-GB": "Transit loss"
+    },
+    "demand": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／需求量",
+      "design": "LOG-03",
+      "zh-CN": "需求量",
+      "en-GB": "Demand"
+    },
+    "supply": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／可供量",
+      "design": "LOG-03",
+      "zh-CN": "可供量",
+      "en-GB": "Available"
+    },
+    "safety_stock": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／安全库存",
+      "design": "LOG-03",
+      "zh-CN": "安全库存",
+      "en-GB": "Reserve"
+    },
+    "load_weight": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／货物载荷",
+      "design": "LOG-03",
+      "zh-CN": "货物载荷",
+      "en-GB": "Payload"
+    },
+    "rail_capacity": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／铁路运力",
+      "design": "LOG-03",
+      "zh-CN": "铁路运力",
+      "en-GB": "Rail capacity"
+    },
+    "road_capacity": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／公路运力",
+      "design": "LOG-03",
+      "zh-CN": "公路运力",
+      "en-GB": "Road capacity"
+    },
+    "shipping": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／海运运力",
+      "design": "LOG-03",
+      "zh-CN": "海运运力",
+      "en-GB": "Sea capacity"
+    },
+    "import": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／进口量",
+      "design": "ECO-06",
+      "zh-CN": "进口量",
+      "en-GB": "Imports"
+    },
+    "export": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／出口量",
+      "design": "ECO-06",
+      "zh-CN": "出口量",
+      "en-GB": "Exports"
+    },
+    "price": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／成交单价",
+      "design": "ECO-06",
+      "zh-CN": "成交单价",
+      "en-GB": "Unit price"
+    },
+    "aid": {
+      "batch": "A05-3",
+      "usage": "库存运输与贸易／外援物资",
+      "design": "ECO-06",
+      "zh-CN": "外援物资",
+      "en-GB": "Foreign aid"
+    },
+    "treasury": {
+      "batch": "A05-4",
+      "usage": "财政与人口／国库余额",
+      "design": "ECO-04",
+      "zh-CN": "国库余额",
+      "en-GB": "Treasury"
+    },
+    "revenue": {
+      "batch": "A05-4",
+      "usage": "财政与人口／国内收入",
+      "design": "ECO-04",
+      "zh-CN": "国内收入",
+      "en-GB": "Revenue"
+    },
+    "expense": {
+      "batch": "A05-4",
+      "usage": "财政与人口／部门支出",
+      "design": "ECO-04",
+      "zh-CN": "部门支出",
+      "en-GB": "Spending"
+    },
+    "net": {
+      "batch": "A05-4",
+      "usage": "财政与人口／日净收支",
+      "design": "ECO-04",
+      "zh-CN": "日净收支",
+      "en-GB": "Daily balance"
+    },
+    "runway": {
+      "batch": "A05-4",
+      "usage": "财政与人口／资金可用天数",
+      "design": "ECO-04",
+      "zh-CN": "资金可用天数",
+      "en-GB": "Days funded"
+    },
+    "debt": {
+      "batch": "A05-4",
+      "usage": "财政与人口／应付款",
+      "design": "ECO-04",
+      "zh-CN": "应付款",
+      "en-GB": "Payables"
+    },
+    "residents": {
+      "batch": "A05-4",
+      "usage": "财政与人口／常住人口",
+      "design": "ECO-01",
+      "zh-CN": "常住人口",
+      "en-GB": "Residents"
+    },
+    "children": {
+      "batch": "A05-4",
+      "usage": "财政与人口／未成年人口",
+      "design": "ECO-01",
+      "zh-CN": "未成年人口",
+      "en-GB": "Children"
+    },
+    "working": {
+      "batch": "A05-4",
+      "usage": "财政与人口／适龄人口",
+      "design": "ECO-01",
+      "zh-CN": "适龄人口",
+      "en-GB": "Working age"
+    },
+    "elderly": {
+      "batch": "A05-4",
+      "usage": "财政与人口／老年人口",
+      "design": "ECO-01",
+      "zh-CN": "老年人口",
+      "en-GB": "Seniors"
+    },
+    "workers": {
+      "batch": "A05-4",
+      "usage": "财政与人口／就业人口",
+      "design": "ECO-02",
+      "zh-CN": "就业人口",
+      "en-GB": "Employed"
+    },
+    "unemployed": {
+      "batch": "A05-4",
+      "usage": "财政与人口／待业人口",
+      "design": "ECO-02",
+      "zh-CN": "待业人口",
+      "en-GB": "Unemployed"
+    },
+    "jobs": {
+      "batch": "A05-4",
+      "usage": "财政与人口／空缺岗位",
+      "design": "ECO-02",
+      "zh-CN": "空缺岗位",
+      "en-GB": "Vacancies"
+    },
+    "manpower": {
+      "batch": "A05-4",
+      "usage": "财政与人口／可征人力",
+      "design": "MIL-03",
+      "zh-CN": "可征人力",
+      "en-GB": "Recruits"
+    },
+    "enlisted": {
+      "batch": "A05-4",
+      "usage": "财政与人口／现役人力",
+      "design": "MIL-03",
+      "zh-CN": "现役人力",
+      "en-GB": "Active duty"
+    },
+    "displaced": {
+      "batch": "A05-4",
+      "usage": "财政与人口／流离人口",
+      "design": "ECO-01",
+      "zh-CN": "流离人口",
+      "en-GB": "Displaced"
+    },
+    "farm": {
+      "batch": "A06-1",
+      "usage": "民生设施／农田",
+      "design": "IND-02",
+      "zh-CN": "农田",
+      "en-GB": "Farm"
+    },
+    "mill": {
+      "batch": "A06-1",
+      "usage": "建筑与增产选项／official.channel:mill",
+      "design": "IND-02",
+      "zh-CN": "磨坊",
+      "en-GB": "Mill"
+    },
+    "granary": {
+      "batch": "A06-1",
+      "usage": "民生设施／粮仓",
+      "design": "LOG-01",
+      "zh-CN": "粮仓",
+      "en-GB": "Granary"
+    },
+    "warehouse": {
+      "batch": "A06-1",
+      "usage": "民生设施／综合仓库",
+      "design": "LOG-01",
+      "zh-CN": "综合仓库",
+      "en-GB": "Warehouse"
+    },
+    "fishery": {
+      "batch": "A06-1",
+      "usage": "民生设施／渔场",
+      "design": "IND-02",
+      "zh-CN": "渔场",
+      "en-GB": "Fishery"
+    },
+    "bakery": {
+      "batch": "A06-1",
+      "usage": "民生设施／面包房",
+      "design": "IND-02",
+      "zh-CN": "面包房",
+      "en-GB": "Bakery"
+    },
+    "cannery": {
+      "batch": "A06-1",
+      "usage": "民生设施／罐头厂",
+      "design": "IND-02",
+      "zh-CN": "罐头厂",
+      "en-GB": "Cannery"
+    },
+    "textile": {
+      "batch": "A06-1",
+      "usage": "民生设施／纺织厂",
+      "design": "IND-02",
+      "zh-CN": "纺织厂",
+      "en-GB": "Textile mill"
+    },
+    "cistern": {
+      "batch": "A06-1",
+      "usage": "应急供水设施／ember.isles:unseal",
+      "design": "IND-02",
+      "zh-CN": "应急水窖",
+      "en-GB": "Cistern"
+    },
+    "nets": {
+      "batch": "A06-1",
+      "usage": "雾港集水设施／ember.isles:condense",
+      "design": "IND-02",
+      "zh-CN": "凝露网",
+      "en-GB": "Dew nets"
+    },
+    "well": {
+      "batch": "A06-1",
+      "usage": "民生设施／水井",
+      "design": "IND-02",
+      "zh-CN": "水井",
+      "en-GB": "Well"
+    },
+    "pump": {
+      "batch": "A06-1",
+      "usage": "民生设施／抽水站",
+      "design": "IND-02",
+      "zh-CN": "抽水站",
+      "en-GB": "Pump house"
+    },
+    "coal_mine": {
+      "batch": "A06-2",
+      "usage": "工业设施／煤矿",
+      "design": "IND-02",
+      "zh-CN": "煤矿",
+      "en-GB": "Coal mine"
+    },
+    "iron_mine": {
+      "batch": "A06-2",
+      "usage": "工业设施／铁矿",
+      "design": "IND-02",
+      "zh-CN": "铁矿",
+      "en-GB": "Iron mine"
+    },
+    "oil_well": {
+      "batch": "A06-2",
+      "usage": "工业设施／油井",
+      "design": "IND-02",
+      "zh-CN": "油井",
+      "en-GB": "Oil well"
+    },
+    "quarry": {
+      "batch": "A06-2",
+      "usage": "工业设施／采石场",
+      "design": "IND-02",
+      "zh-CN": "采石场",
+      "en-GB": "Quarry"
+    },
+    "sawmill": {
+      "batch": "A06-2",
+      "usage": "工业设施／锯木厂",
+      "design": "IND-02",
+      "zh-CN": "锯木厂",
+      "en-GB": "Sawmill"
+    },
+    "refinery": {
+      "batch": "A06-2",
+      "usage": "工业设施／炼油厂",
+      "design": "IND-02",
+      "zh-CN": "炼油厂",
+      "en-GB": "Refinery"
+    },
+    "steelworks": {
+      "batch": "A06-2",
+      "usage": "工业设施／炼钢厂",
+      "design": "IND-02",
+      "zh-CN": "炼钢厂",
+      "en-GB": "Steelworks"
+    },
+    "smelter": {
+      "batch": "A06-2",
+      "usage": "工业设施／铝冶炼厂",
+      "design": "IND-02",
+      "zh-CN": "铝冶炼厂",
+      "en-GB": "Aluminium works"
+    },
+    "cement_plant": {
+      "batch": "A06-2",
+      "usage": "工业设施／水泥厂",
+      "design": "IND-02",
+      "zh-CN": "水泥厂",
+      "en-GB": "Cement works"
+    },
+    "power_plant": {
+      "batch": "A06-2",
+      "usage": "工业设施／发电站",
+      "design": "IND-02",
+      "zh-CN": "发电站",
+      "en-GB": "Power station"
+    },
+    "machine_shop": {
+      "batch": "A06-2",
+      "usage": "工业设施／机械厂",
+      "design": "IND-02",
+      "zh-CN": "机械厂",
+      "en-GB": "Machine shop"
+    },
+    "chemical": {
+      "batch": "A06-2",
+      "usage": "工业设施／化工厂",
+      "design": "IND-02",
+      "zh-CN": "化工厂",
+      "en-GB": "Chemical plant"
+    },
+    "parts_factory": {
+      "batch": "A06-2",
+      "usage": "工业设施／零件厂",
+      "design": "IND-02",
+      "zh-CN": "零件厂",
+      "en-GB": "Parts factory"
+    },
+    "arsenal": {
+      "batch": "A06-2",
+      "usage": "工业设施／兵工厂",
+      "design": "IND-02",
+      "zh-CN": "兵工厂",
+      "en-GB": "Arsenal"
+    },
+    "vehicle_plant": {
+      "batch": "A06-2",
+      "usage": "工业设施／车辆厂",
+      "design": "IND-02",
+      "zh-CN": "车辆厂",
+      "en-GB": "Vehicle works"
+    },
+    "aircraft_plant": {
+      "batch": "A06-2",
+      "usage": "工业设施／飞机厂",
+      "design": "IND-02",
+      "zh-CN": "飞机厂",
+      "en-GB": "Aircraft works"
+    },
+    "bridge": {
+      "batch": "A06-3",
+      "usage": "运输设施／公路桥",
+      "design": "LOG-02",
+      "zh-CN": "公路桥",
+      "en-GB": "Road bridge"
+    },
+    "rail_bridge": {
+      "batch": "A06-3",
+      "usage": "运输设施／铁路桥",
+      "design": "LOG-02",
+      "zh-CN": "铁路桥",
+      "en-GB": "Rail bridge"
+    },
+    "station": {
+      "batch": "A06-3",
+      "usage": "运输设施／火车站",
+      "design": "LOG-02",
+      "zh-CN": "火车站",
+      "en-GB": "Station"
+    },
+    "yard": {
+      "batch": "A06-3",
+      "usage": "运输设施／编组场",
+      "design": "LOG-02",
+      "zh-CN": "编组场",
+      "en-GB": "Rail yard"
+    },
+    "rail_track": {
+      "batch": "A06-3",
+      "usage": "运输设施／铁路线",
+      "design": "LOG-02",
+      "zh-CN": "铁路线",
+      "en-GB": "Railway"
+    },
+    "highway": {
+      "batch": "A06-3",
+      "usage": "运输设施／主干公路",
+      "design": "LOG-02",
+      "zh-CN": "主干公路",
+      "en-GB": "Highway"
+    },
+    "tunnel": {
+      "batch": "A06-3",
+      "usage": "运输设施／隧道",
+      "design": "LOG-02",
+      "zh-CN": "隧道",
+      "en-GB": "Tunnel"
+    },
+    "dock": {
+      "batch": "A06-3",
+      "usage": "运输设施／码头",
+      "design": "LOG-02",
+      "zh-CN": "码头",
+      "en-GB": "Pier"
+    },
+    "port": {
+      "batch": "A06-3",
+      "usage": "运输设施／商港",
+      "design": "LOG-02",
+      "zh-CN": "商港",
+      "en-GB": "Trade port"
+    },
+    "shipyard": {
+      "batch": "A06-3",
+      "usage": "运输设施／船坞",
+      "design": "LOG-02",
+      "zh-CN": "船坞",
+      "en-GB": "Shipyard"
+    },
+    "depot": {
+      "batch": "A06-3",
+      "usage": "运输设施／物流枢纽",
+      "design": "LOG-02",
+      "zh-CN": "物流枢纽",
+      "en-GB": "Freight hub"
+    },
+    "repair_yard": {
+      "batch": "A06-3",
+      "usage": "运输设施／检修场",
+      "design": "LOG-02",
+      "zh-CN": "检修场",
+      "en-GB": "Repair yard"
+    },
+    "barracks": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／兵营",
+      "design": "MIL-02",
+      "zh-CN": "兵营",
+      "en-GB": "Barracks"
+    },
+    "range": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／训练场",
+      "design": "MIL-02",
+      "zh-CN": "训练场",
+      "en-GB": "Training range"
+    },
+    "fort": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／要塞",
+      "design": "MIL-02",
+      "zh-CN": "要塞",
+      "en-GB": "Fortress"
+    },
+    "bunker": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／掩体",
+      "design": "MIL-02",
+      "zh-CN": "掩体",
+      "en-GB": "Bunker"
+    },
+    "airfield": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／机场",
+      "design": "MIL-02",
+      "zh-CN": "机场",
+      "en-GB": "Airfield"
+    },
+    "hangar": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／机库",
+      "design": "MIL-02",
+      "zh-CN": "机库",
+      "en-GB": "Hangar"
+    },
+    "naval_base": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／海军基地",
+      "design": "MIL-02",
+      "zh-CN": "海军基地",
+      "en-GB": "Naval base"
+    },
+    "radar_station": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／雷达站",
+      "design": "MIL-02",
+      "zh-CN": "雷达站",
+      "en-GB": "Radar station"
+    },
+    "ammo_dump": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／弹药库",
+      "design": "MIL-02",
+      "zh-CN": "弹药库",
+      "en-GB": "Ammo depot"
+    },
+    "field_hospital": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／野战医院",
+      "design": "MIL-02",
+      "zh-CN": "野战医院",
+      "en-GB": "Field hospital"
+    },
+    "institute": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／研究所",
+      "design": "MIL-02",
+      "zh-CN": "研究所",
+      "en-GB": "Institute"
+    },
+    "proving_ground": {
+      "batch": "A06-4",
+      "usage": "军事与科研设施／试验场",
+      "design": "MIL-02",
+      "zh-CN": "试验场",
+      "en-GB": "Test range"
+    }
+  }
+}

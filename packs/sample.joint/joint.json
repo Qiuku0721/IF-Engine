@@ -1,0 +1,1404 @@
+{
+  "battle": {
+    "roster": {
+      "units": [
+        {
+          "id": "demo:marines",
+          "region": "demo:west",
+          "personnel": 1000,
+          "equipment": 50
+        },
+        {
+          "id": "demo:guard",
+          "region": "demo:beach",
+          "personnel": 600,
+          "equipment": 30
+        },
+        {
+          "id": "demo:reserve",
+          "region": "demo:east",
+          "personnel": 900,
+          "equipment": 45
+        }
+      ],
+      "army": {
+        "templates": {
+          "ns:line_v1": {
+            "name": "步兵师",
+            "formation": "division",
+            "branch": "infantry",
+            "components": [
+              {
+                "role": "主力",
+                "personnel": 3240,
+                "equipment": 162
+              },
+              {
+                "role": "支援",
+                "personnel": 360,
+                "equipment": 18
+              }
+            ],
+            "speed_kmh": 4,
+            "countries": [],
+            "until": "1946-01-01",
+            "from": "1939-01-01"
+          },
+          "ns:mobile_v1": {
+            "name": "机动旅",
+            "formation": "brigade",
+            "branch": "motorized",
+            "components": [
+              {
+                "role": "主力",
+                "personnel": 5400,
+                "equipment": 540
+              },
+              {
+                "role": "支援",
+                "personnel": 600,
+                "equipment": 60
+              }
+            ],
+            "speed_kmh": 8,
+            "countries": [],
+            "until": "1946-01-01",
+            "from": "1939-01-01"
+          },
+          "ns:armor_v1": {
+            "name": "装甲纵队",
+            "formation": "column",
+            "branch": "armor",
+            "components": [
+              {
+                "role": "主力",
+                "personnel": 10800,
+                "equipment": 1080
+              },
+              {
+                "role": "支援",
+                "personnel": 1200,
+                "equipment": 120
+              }
+            ],
+            "speed_kmh": 6,
+            "countries": [],
+            "until": "1946-01-01",
+            "from": "1939-01-01"
+          },
+          "ns:guard_v1": {
+            "name": "守备旅",
+            "formation": "brigade",
+            "branch": "garrison",
+            "components": [
+              {
+                "role": "主力",
+                "personnel": 1980,
+                "equipment": 99
+              },
+              {
+                "role": "支援",
+                "personnel": 220,
+                "equipment": 11
+              }
+            ],
+            "speed_kmh": 3,
+            "countries": [],
+            "until": "1946-01-01",
+            "from": "1939-01-01"
+          }
+        },
+        "postings": {
+          "demo:marines": {
+            "name": "demo:marines",
+            "template": "ns:line_v1",
+            "hq": null,
+            "reserve": false,
+            "organization_bp": 9000,
+            "experience_bp": 4000
+          },
+          "demo:guard": {
+            "name": "demo:guard",
+            "template": "ns:line_v1",
+            "hq": null,
+            "reserve": false,
+            "organization_bp": 9000,
+            "experience_bp": 4000
+          },
+          "demo:reserve": {
+            "name": "demo:reserve",
+            "template": "ns:line_v1",
+            "hq": null,
+            "reserve": false,
+            "organization_bp": 9000,
+            "experience_bp": 4000
+          }
+        },
+        "commands": {
+          "ns:west": {
+            "name": "西线指挥部",
+            "parent": null
+          },
+          "ns:east": {
+            "name": "东线指挥部",
+            "parent": null
+          }
+        },
+        "default_km": 16,
+        "roads": [],
+        "open_crossings": {}
+      }
+    },
+    "rules": {
+      "date": "1939-09-01",
+      "sides": [
+        "demo:a",
+        "demo:b"
+      ],
+      "start_tick": 0,
+      "end_tick": 2160,
+      "profiles": {
+        "ns:line_v1": {
+          "fire": 520,
+          "defense": 160,
+          "idle": [
+            12,
+            0,
+            0
+          ],
+          "travel": [
+            24,
+            0,
+            0
+          ],
+          "fight": [
+            24,
+            72,
+            0
+          ],
+          "carry": [
+            48,
+            120,
+            0
+          ]
+        },
+        "ns:guard_v1": {
+          "fire": 240,
+          "defense": 115,
+          "idle": [
+            12,
+            0,
+            0
+          ],
+          "travel": [
+            24,
+            0,
+            0
+          ],
+          "fight": [
+            24,
+            72,
+            0
+          ],
+          "carry": [
+            48,
+            120,
+            0
+          ]
+        },
+        "ns:mobile_v1": {
+          "fire": 690,
+          "defense": 180,
+          "idle": [
+            12,
+            0,
+            0
+          ],
+          "travel": [
+            24,
+            0,
+            24
+          ],
+          "fight": [
+            24,
+            72,
+            24
+          ],
+          "carry": [
+            48,
+            120,
+            48
+          ]
+        },
+        "ns:armor_v1": {
+          "fire": 1260,
+          "defense": 260,
+          "idle": [
+            12,
+            0,
+            0
+          ],
+          "travel": [
+            24,
+            0,
+            48
+          ],
+          "fight": [
+            24,
+            72,
+            48
+          ],
+          "carry": [
+            48,
+            120,
+            96
+          ]
+        }
+      },
+      "ground": {
+        "generic": {
+          "capacity": 20000,
+          "fire_bp": 10000,
+          "defense_bp": 10000
+        }
+      },
+      "depots": {
+        "demo:west": [
+          500,
+          500
+        ],
+        "demo:east": [
+          500,
+          500
+        ]
+      },
+      "delivery_limit": 160,
+      "occupation_output_bp": 5000
+    }
+  },
+  "industry": {
+    "book": {
+      "projects": [
+        {
+          "id": "ns:process",
+          "name": "材料工序",
+          "field": "industry",
+          "requires": [],
+          "cost": 30,
+          "available_day": 1,
+          "min_machines": 4,
+          "explanation": "现有轧制工序使用改良排程，次日增加材料产出。",
+          "output": "ns:steel",
+          "bonus_bp": 2000
+        },
+        {
+          "id": "ns:packing",
+          "name": "装运标准",
+          "field": "logistics",
+          "requires": [],
+          "cost": 30,
+          "available_day": 1,
+          "min_machines": 4,
+          "explanation": "仓储标准统一后减少备件包装损耗。",
+          "output": "ns:parts",
+          "bonus_bp": 1000
+        },
+        {
+          "id": "ns:signals",
+          "name": "班组通信",
+          "field": "land",
+          "requires": [],
+          "cost": 20,
+          "available_day": 1,
+          "min_machines": 4,
+          "explanation": "解锁后续野战装备研究。",
+          "output": null,
+          "bonus_bp": 0
+        },
+        {
+          "id": "ns:fieldwork",
+          "name": "野战装备",
+          "field": "land",
+          "requires": [
+            "ns:signals"
+          ],
+          "cost": 30,
+          "available_day": 1,
+          "min_machines": 4,
+          "explanation": "解锁两种装备方案，仍需现场试点与产线改造。",
+          "output": null,
+          "bonus_bp": 0
+        },
+        {
+          "id": "ns:marine",
+          "name": "船舶维护",
+          "field": "naval",
+          "requires": [],
+          "cost": 30,
+          "available_day": 1,
+          "min_machines": 4,
+          "explanation": "共享零件规范，提升通用备件生产。",
+          "output": "ns:parts",
+          "bonus_bp": 1000
+        },
+        {
+          "id": "ns:optics",
+          "name": "光学检验",
+          "field": "aviation",
+          "requires": [
+            "ns:process"
+          ],
+          "cost": 40,
+          "available_day": 20,
+          "min_machines": 4,
+          "explanation": "无损检验方法可用于材料验收。",
+          "output": "ns:steel",
+          "bonus_bp": 1000
+        },
+        {
+          "id": "ns:storage",
+          "name": "粮储管理",
+          "field": "civil",
+          "requires": [],
+          "cost": 25,
+          "available_day": 1,
+          "min_machines": 4,
+          "explanation": "改善仓储交接，减少新粮损耗。",
+          "output": "demo:food",
+          "bonus_bp": 1000
+        }
+      ],
+      "institutes": [
+        {
+          "region": "demo:west",
+          "staff": 12,
+          "capacity": 10
+        },
+        {
+          "region": "demo:east",
+          "staff": 12,
+          "capacity": 10
+        }
+      ],
+      "presets": {
+        "balanced": {
+          "shares": [
+            2000,
+            2000,
+            2000,
+            1000,
+            1000,
+            2000
+          ],
+          "budget": 10,
+          "ahead_days": 0,
+          "fallback": "civil"
+        },
+        "army": {
+          "shares": [
+            0,
+            0,
+            10000,
+            0,
+            0,
+            0
+          ],
+          "budget": 10,
+          "ahead_days": 0,
+          "fallback": "industry"
+        },
+        "factory": {
+          "shares": [
+            10000,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "budget": 10,
+          "ahead_days": 0,
+          "fallback": "civil"
+        }
+      },
+      "starting_plans": {
+        "demo:a": "balanced",
+        "demo:b": "balanced"
+      },
+      "ahead_bp_per_day": 250,
+      "models": {
+        "ns:kit": {
+          "name": "通用甲型",
+          "role": "通用",
+          "technology": null,
+          "recipe": "ns:build_kit",
+          "templates": [
+            "ns:line_v1",
+            "ns:mobile_v1",
+            "ns:armor_v1",
+            "ns:guard_v1"
+          ],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 24
+        },
+        "ns:field": {
+          "name": "野战乙型",
+          "role": "机动",
+          "technology": "ns:fieldwork",
+          "recipe": "ns:build_field",
+          "templates": [
+            "ns:line_v1",
+            "ns:mobile_v1",
+            "ns:armor_v1",
+            "ns:guard_v1"
+          ],
+          "fire_bp": 13500,
+          "defense_bp": 11000,
+          "reliability_bp": 9000,
+          "training_hours": 24
+        },
+        "ns:shield": {
+          "name": "加固丙型",
+          "role": "守备",
+          "technology": "ns:fieldwork",
+          "recipe": "ns:build_shield",
+          "templates": [
+            "ns:line_v1",
+            "ns:mobile_v1",
+            "ns:armor_v1",
+            "ns:guard_v1"
+          ],
+          "fire_bp": 10500,
+          "defense_bp": 15000,
+          "reliability_bp": 8000,
+          "training_hours": 24
+        },
+        "demo:capital": {
+          "name": "capital",
+          "role": "capital",
+          "technology": null,
+          "recipe": "demo:capital_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:cruiser": {
+          "name": "cruiser",
+          "role": "cruiser",
+          "technology": null,
+          "recipe": "demo:cruiser_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:destroyer": {
+          "name": "destroyer",
+          "role": "destroyer",
+          "technology": null,
+          "recipe": "demo:destroyer_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:submarine": {
+          "name": "submarine",
+          "role": "submarine",
+          "technology": null,
+          "recipe": "demo:submarine_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:transport": {
+          "name": "transport",
+          "role": "transport",
+          "technology": null,
+          "recipe": "demo:transport_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:fighter": {
+          "name": "fighter",
+          "role": "fighter",
+          "technology": null,
+          "recipe": "demo:fighter_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:support": {
+          "name": "support",
+          "role": "support",
+          "technology": null,
+          "recipe": "demo:support_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:bomber": {
+          "name": "bomber",
+          "role": "bomber",
+          "technology": null,
+          "recipe": "demo:bomber_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:recon": {
+          "name": "recon",
+          "role": "recon",
+          "technology": null,
+          "recipe": "demo:recon_build",
+          "templates": [],
+          "fire_bp": 10000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:fighter_ii": {
+          "name": "fighter II",
+          "role": "fighter",
+          "technology": "ns:optics",
+          "recipe": "demo:fighter_ii_build",
+          "templates": [],
+          "fire_bp": 12000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        },
+        "demo:destroyer_ii": {
+          "name": "destroyer II",
+          "role": "destroyer",
+          "technology": "ns:marine",
+          "recipe": "demo:destroyer_ii_build",
+          "templates": [],
+          "fire_bp": 12000,
+          "defense_bp": 10000,
+          "reliability_bp": 10000,
+          "training_hours": 8
+        }
+      },
+      "issue": {
+        "demo:marines": "ns:kit",
+        "demo:guard": "ns:kit",
+        "demo:reserve": "ns:kit"
+      },
+      "agreements": [],
+      "pilot_days": 2,
+      "conversion_days": 2,
+      "tooling_cost": 3,
+      "tooling_spares": 2,
+      "delivery_kmh": 8,
+      "delivery_capacity": 90
+    },
+    "economy": {
+      "primary": "demo:food",
+      "equipment": "ns:parts",
+      "load": {
+        "ns:steel": 1,
+        "ns:parts": 2,
+        "ns:kit": 2,
+        "ns:field": 2,
+        "ns:shield": 2,
+        "demo:food": 1,
+        "demo:fuel": 1,
+        "demo:crates": 1,
+        "demo:capital": 2,
+        "demo:cruiser": 2,
+        "demo:destroyer": 2,
+        "demo:submarine": 2,
+        "demo:transport": 2,
+        "demo:fighter": 2,
+        "demo:support": 2,
+        "demo:bomber": 2,
+        "demo:recon": 2,
+        "demo:fighter_ii": 2,
+        "demo:destroyer_ii": 2
+      },
+      "sites": {},
+      "recipes": [
+        {
+          "id": "ns:build_kit",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "ns:kit",
+          "quantity": 30,
+          "cost": 2
+        },
+        {
+          "id": "ns:build_field",
+          "inputs": {
+            "ns:steel": 10
+          },
+          "output": "ns:field",
+          "quantity": 60,
+          "cost": 5
+        },
+        {
+          "id": "ns:build_shield",
+          "inputs": {
+            "ns:steel": 14
+          },
+          "output": "ns:shield",
+          "quantity": 45,
+          "cost": 7
+        },
+        {
+          "id": "demo:capital_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:capital",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:cruiser_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:cruiser",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:destroyer_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:destroyer",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:submarine_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:submarine",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:transport_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:transport",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:fighter_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:fighter",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:support_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:support",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:bomber_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:bomber",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:recon_build",
+          "inputs": {
+            "ns:steel": 4
+          },
+          "output": "demo:recon",
+          "quantity": 1,
+          "cost": 4
+        },
+        {
+          "id": "demo:fighter_ii_build",
+          "inputs": {
+            "ns:steel": 6
+          },
+          "output": "demo:fighter_ii",
+          "quantity": 2,
+          "cost": 6
+        },
+        {
+          "id": "demo:destroyer_ii_build",
+          "inputs": {
+            "ns:steel": 6
+          },
+          "output": "demo:destroyer_ii",
+          "quantity": 2,
+          "cost": 6
+        }
+      ],
+      "lines": [
+        {
+          "id": "demo:west_line",
+          "region": "demo:west",
+          "recipe": "ns:build_kit",
+          "batches": 3,
+          "priority": 10
+        },
+        {
+          "id": "demo:east_line",
+          "region": "demo:east",
+          "recipe": "ns:build_kit",
+          "batches": 3,
+          "priority": 10
+        }
+      ],
+      "budgets": {
+        "demo:a": {
+          "income_per_thousand": 20,
+          "production_limit": 100,
+          "research_days": 0,
+          "research_first": true
+        },
+        "demo:b": {
+          "income_per_thousand": 20,
+          "production_limit": 100,
+          "research_days": 0,
+          "research_first": true
+        }
+      }
+    },
+    "default_site": {
+      "jobs": 1000,
+      "population": 1000,
+      "machines": 8,
+      "power": 40
+    },
+    "funds": {
+      "demo:a": 10000,
+      "demo:b": 10000
+    },
+    "cells": [
+      {
+        "region": "demo:west",
+        "resource": "ns:parts",
+        "opening": 200,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:west",
+        "resource": "ns:steel",
+        "opening": 500,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:west",
+        "resource": "demo:fuel",
+        "opening": 20000,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:west",
+        "resource": "demo:crates",
+        "opening": 100,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:haven",
+        "resource": "ns:parts",
+        "opening": 200,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:haven",
+        "resource": "ns:steel",
+        "opening": 500,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:haven",
+        "resource": "demo:fuel",
+        "opening": 20000,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:haven",
+        "resource": "demo:crates",
+        "opening": 0,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:east",
+        "resource": "ns:parts",
+        "opening": 200,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:east",
+        "resource": "ns:steel",
+        "opening": 500,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:east",
+        "resource": "demo:fuel",
+        "opening": 20000,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:east",
+        "resource": "demo:crates",
+        "opening": 0,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:beach",
+        "resource": "ns:parts",
+        "opening": 200,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:beach",
+        "resource": "ns:steel",
+        "opening": 500,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:beach",
+        "resource": "demo:fuel",
+        "opening": 20000,
+        "base_output": 0,
+        "daily_need": 0
+      },
+      {
+        "region": "demo:beach",
+        "resource": "demo:crates",
+        "opening": 0,
+        "base_output": 0,
+        "daily_need": 0
+      }
+    ]
+  },
+  "engineering": {
+    "projects": [
+      {
+        "id": "demo:west_repair",
+        "region": "demo:west",
+        "work": 1,
+        "cash_centi_per_work": 100,
+        "materials_centi_per_work": {
+          "ns:parts": 100
+        },
+        "priority": 1,
+        "effect": {
+          "type": "repair",
+          "machines": 1,
+          "cause": "combat"
+        }
+      },
+      {
+        "id": "demo:haven_repair",
+        "region": "demo:haven",
+        "work": 1,
+        "cash_centi_per_work": 100,
+        "materials_centi_per_work": {
+          "ns:parts": 100
+        },
+        "priority": 1,
+        "effect": {
+          "type": "repair",
+          "machines": 1,
+          "cause": "combat"
+        }
+      },
+      {
+        "id": "demo:east_repair",
+        "region": "demo:east",
+        "work": 1,
+        "cash_centi_per_work": 100,
+        "materials_centi_per_work": {
+          "ns:parts": 100
+        },
+        "priority": 1,
+        "effect": {
+          "type": "repair",
+          "machines": 1,
+          "cause": "combat"
+        }
+      },
+      {
+        "id": "demo:beach_repair",
+        "region": "demo:beach",
+        "work": 1,
+        "cash_centi_per_work": 100,
+        "materials_centi_per_work": {
+          "ns:parts": 100
+        },
+        "priority": 1,
+        "effect": {
+          "type": "repair",
+          "machines": 1,
+          "cause": "combat"
+        }
+      }
+    ],
+    "budgets": {
+      "demo:a": {
+        "limit": 100,
+        "first": true
+      },
+      "demo:b": {
+        "limit": 100,
+        "first": true
+      }
+    },
+    "builders": {
+      "demo:a": 2,
+      "demo:b": 2
+    },
+    "recipe_groups": {
+      "ns:build_kit": "kit",
+      "ns:build_field": "kit",
+      "ns:build_shield": "kit",
+      "demo:capital_build": "kit",
+      "demo:cruiser_build": "kit",
+      "demo:destroyer_build": "kit",
+      "demo:submarine_build": "kit",
+      "demo:transport_build": "kit",
+      "demo:fighter_build": "kit",
+      "demo:support_build": "kit",
+      "demo:bomber_build": "kit",
+      "demo:recon_build": "kit",
+      "demo:fighter_ii_build": "kit",
+      "demo:destroyer_ii_build": "kit"
+    },
+    "refit_days": [
+      2,
+      4
+    ],
+    "retained_bp": [
+      8000,
+      5000
+    ],
+    "dismantle_days": 2,
+    "install_days": 2,
+    "proficiency_start": 10000,
+    "proficiency_gain": 0,
+    "maintenance": {
+      "cash_centi": 0,
+      "materials_centi": {},
+      "grace_days": 2
+    }
+  },
+  "freight": {
+    "fuel": "demo:fuel",
+    "ports": {
+      "demo:west": {
+        "loading": 60,
+        "unloading": 60
+      },
+      "demo:haven": {
+        "loading": 60,
+        "unloading": 60
+      },
+      "demo:east": {
+        "loading": 60,
+        "unloading": 60
+      },
+      "demo:beach": {
+        "loading": 60,
+        "unloading": 60
+      }
+    },
+    "fleets": {
+      "demo:ships": 60
+    },
+    "edges": [
+      {
+        "id": "demo:passage",
+        "to": "demo:haven",
+        "hours": 8,
+        "capacity": 60,
+        "fleet": "demo:ships",
+        "fuel_per_load": 0,
+        "from": "demo:west"
+      }
+    ],
+    "terms": {
+      "demo:ferry": {
+        "unit_price": 2
+      }
+    }
+  },
+  "contracts": [
+    {
+      "id": "demo:ferry",
+      "supplier": "demo:a",
+      "recipient": "demo:a",
+      "resource": "demo:crates",
+      "quantity": 60,
+      "priority": 1,
+      "due_day": 5,
+      "to": "demo:haven",
+      "from": "demo:west"
+    }
+  ],
+  "rules": {
+    "sectors": {
+      "demo:bay": {
+        "airspace": "demo:bay_air",
+        "weather": []
+      },
+      "demo:sound": {
+        "airspace": "demo:sound_air",
+        "weather": []
+      },
+      "demo:gulf": {
+        "airspace": "demo:gulf_air",
+        "weather": []
+      }
+    },
+    "bases": {
+      "demo:west": {
+        "sea": "demo:bay",
+        "berths": 20,
+        "stands": 32,
+        "runway": 20,
+        "ground_crew": 20,
+        "dockyard": true
+      },
+      "demo:haven": {
+        "sea": "demo:sound",
+        "berths": 20,
+        "stands": 32,
+        "runway": 20,
+        "ground_crew": 20,
+        "dockyard": true
+      },
+      "demo:east": {
+        "sea": "demo:gulf",
+        "berths": 20,
+        "stands": 32,
+        "runway": 20,
+        "ground_crew": 20,
+        "dockyard": true
+      }
+    },
+    "beaches": {
+      "demo:beach": "demo:gulf"
+    },
+    "platforms": {
+      "demo:capital": {
+        "class": "capital",
+        "crew": 70,
+        "durability": 240,
+        "rescue_bp": 5000,
+        "fire": 60,
+        "defense": 80,
+        "detection": 50,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      },
+      "demo:cruiser": {
+        "class": "cruiser",
+        "crew": 30,
+        "durability": 100,
+        "rescue_bp": 5000,
+        "fire": 24,
+        "defense": 35,
+        "detection": 80,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      },
+      "demo:destroyer": {
+        "class": "destroyer",
+        "crew": 12,
+        "durability": 40,
+        "rescue_bp": 5000,
+        "fire": 12,
+        "defense": 15,
+        "detection": 100,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      },
+      "demo:submarine": {
+        "class": "submarine",
+        "crew": 8,
+        "durability": 50,
+        "rescue_bp": 5000,
+        "fire": 23,
+        "defense": 12,
+        "detection": 90,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      },
+      "demo:transport": {
+        "class": "transport",
+        "crew": 6,
+        "durability": 32,
+        "rescue_bp": 5000,
+        "fire": 0,
+        "defense": 3,
+        "detection": 15,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 600,
+        "strike": 0
+      },
+      "demo:fighter": {
+        "class": "fighter",
+        "crew": 1,
+        "durability": 9,
+        "rescue_bp": 5000,
+        "fire": 6,
+        "defense": 4,
+        "detection": 80,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      },
+      "demo:support": {
+        "class": "support",
+        "crew": 2,
+        "durability": 10,
+        "rescue_bp": 5000,
+        "fire": 12,
+        "defense": 2,
+        "detection": 80,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 1
+      },
+      "demo:bomber": {
+        "class": "bomber",
+        "crew": 3,
+        "durability": 10,
+        "rescue_bp": 5000,
+        "fire": 5,
+        "defense": 2,
+        "detection": 60,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 3
+      },
+      "demo:recon": {
+        "class": "recon",
+        "crew": 2,
+        "durability": 12,
+        "rescue_bp": 5000,
+        "fire": 0,
+        "defense": 2,
+        "detection": 100,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      },
+      "demo:fighter_ii": {
+        "class": "fighter",
+        "crew": 1,
+        "durability": 9,
+        "rescue_bp": 5000,
+        "fire": 8,
+        "defense": 4,
+        "detection": 80,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      },
+      "demo:destroyer_ii": {
+        "class": "destroyer",
+        "crew": 12,
+        "durability": 40,
+        "rescue_bp": 5000,
+        "fire": 14,
+        "defense": 15,
+        "detection": 100,
+        "concealment": 100,
+        "range": 80,
+        "fuel": 1,
+        "lift": 0,
+        "strike": 0
+      }
+    },
+    "forces": {
+      "demo:a_capital": {
+        "base": "demo:west",
+        "model": "demo:capital",
+        "count": 1,
+        "experience_bp": 4000
+      },
+      "demo:b_capital": {
+        "base": "demo:east",
+        "model": "demo:capital",
+        "count": 1,
+        "experience_bp": 4000
+      },
+      "demo:a_cruiser": {
+        "base": "demo:west",
+        "model": "demo:cruiser",
+        "count": 1,
+        "experience_bp": 4000
+      },
+      "demo:b_cruiser": {
+        "base": "demo:east",
+        "model": "demo:cruiser",
+        "count": 1,
+        "experience_bp": 4000
+      },
+      "demo:a_destroyer": {
+        "base": "demo:west",
+        "model": "demo:destroyer",
+        "count": 2,
+        "experience_bp": 4000
+      },
+      "demo:b_destroyer": {
+        "base": "demo:east",
+        "model": "demo:destroyer",
+        "count": 2,
+        "experience_bp": 4000
+      },
+      "demo:a_submarine": {
+        "base": "demo:west",
+        "model": "demo:submarine",
+        "count": 2,
+        "experience_bp": 4000
+      },
+      "demo:b_submarine": {
+        "base": "demo:east",
+        "model": "demo:submarine",
+        "count": 2,
+        "experience_bp": 4000
+      },
+      "demo:a_transport": {
+        "base": "demo:west",
+        "model": "demo:transport",
+        "count": 3,
+        "experience_bp": 4000
+      },
+      "demo:b_transport": {
+        "base": "demo:east",
+        "model": "demo:transport",
+        "count": 3,
+        "experience_bp": 4000
+      },
+      "demo:a_fighter": {
+        "base": "demo:west",
+        "model": "demo:fighter",
+        "count": 8,
+        "experience_bp": 4000
+      },
+      "demo:b_fighter": {
+        "base": "demo:east",
+        "model": "demo:fighter",
+        "count": 8,
+        "experience_bp": 4000
+      },
+      "demo:a_support": {
+        "base": "demo:west",
+        "model": "demo:support",
+        "count": 6,
+        "experience_bp": 4000
+      },
+      "demo:b_support": {
+        "base": "demo:east",
+        "model": "demo:support",
+        "count": 6,
+        "experience_bp": 4000
+      },
+      "demo:a_bomber": {
+        "base": "demo:west",
+        "model": "demo:bomber",
+        "count": 6,
+        "experience_bp": 4000
+      },
+      "demo:b_bomber": {
+        "base": "demo:east",
+        "model": "demo:bomber",
+        "count": 6,
+        "experience_bp": 4000
+      },
+      "demo:a_recon": {
+        "base": "demo:west",
+        "model": "demo:recon",
+        "count": 2,
+        "experience_bp": 4000
+      },
+      "demo:b_recon": {
+        "base": "demo:east",
+        "model": "demo:recon",
+        "count": 2,
+        "experience_bp": 4000
+      }
+    },
+    "shipping": {
+      "demo:passage": "demo:sound"
+    },
+    "preparation": 3,
+    "repair_points": 40,
+    "repair_cost": 2,
+    "repair_spares": 1
+  }
+}

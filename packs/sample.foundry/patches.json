@@ -1,0 +1,7 @@
+[
+  {"table":"economy.lines","id":"demo:west_line","field":"priority","value":12},
+  {"table":"population.regions","id":"demo:west","field":"jobs","value":[100,810,100,100]},
+  {"table":"army.postings","id":"demo:reserve","field":"experience_bp","value":4200},
+  {"table":"diplomacy.settings","id":"opening","field":"require_licenses","value":false},
+  {"table":"freight.ports","id":"demo:haven","field":"loading","value":72}
+]

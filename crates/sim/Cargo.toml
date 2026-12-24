@@ -1,0 +1,14 @@
+[package]
+name = "game-sim"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+game-content.workspace = true
+serde = { workspace = true, features = ["rc"] }
+serde_json.workspace = true
+rayon.workspace = true
+blake3.workspace = true
+

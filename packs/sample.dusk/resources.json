@@ -1,0 +1,41 @@
+{
+  "locales": {
+    "zh": "zh.json",
+    "en": "en.json"
+  },
+  "images": {
+    "sample.bulletin:harbour": "port.png"
+  },
+  "icons": {
+    "sample.bulletin:seal": "seal.png"
+  },
+  "panels": {
+    "sample.bulletin:daily": {
+      "title": "sample.dusk:brief",
+      "icon": "sample.bulletin:seal",
+      "image": "sample.bulletin:harbour",
+      "body": "sample.dusk:note",
+      "rows": [
+        {
+          "label": "sample.bulletin:treasury",
+          "value": "treasury"
+        },
+        {
+          "label": "sample.bulletin:pending",
+          "value": "pending"
+        },
+        {
+          "label": "sample.bulletin:hour",
+          "value": "hour",
+          "unit": "sample.bulletin:hours"
+        }
+      ],
+      "inbox": true
+    }
+  },
+  "replaces": {
+    "images/sample.bulletin:harbour": "sample.bulletin",
+    "icons/sample.bulletin:seal": "sample.bulletin",
+    "panels/sample.bulletin:daily": "sample.bulletin"
+  }
+}

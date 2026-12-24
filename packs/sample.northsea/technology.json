@@ -1,0 +1,375 @@
+{
+  "book": {
+    "projects": [
+      {
+        "id": "ns:process",
+        "name": "材料工序",
+        "field": "industry",
+        "requires": [],
+        "cost": 30,
+        "available_day": 1,
+        "min_machines": 4,
+        "explanation": "现有轧制工序使用改良排程，次日增加材料产出。",
+        "output": "ns:steel",
+        "bonus_bp": 2000
+      },
+      {
+        "id": "ns:packing",
+        "name": "装运标准",
+        "field": "logistics",
+        "requires": [],
+        "cost": 30,
+        "available_day": 1,
+        "min_machines": 4,
+        "explanation": "仓储标准统一后减少备件包装损耗。",
+        "output": "ns:parts",
+        "bonus_bp": 1000
+      },
+      {
+        "id": "ns:signals",
+        "name": "班组通信",
+        "field": "land",
+        "requires": [],
+        "cost": 20,
+        "available_day": 1,
+        "min_machines": 4,
+        "explanation": "解锁后续野战装备研究。",
+        "output": null,
+        "bonus_bp": 0
+      },
+      {
+        "id": "ns:fieldwork",
+        "name": "野战装备",
+        "field": "land",
+        "requires": [
+          "ns:signals"
+        ],
+        "cost": 30,
+        "available_day": 1,
+        "min_machines": 4,
+        "explanation": "解锁两种装备方案，仍需现场试点与产线改造。",
+        "output": null,
+        "bonus_bp": 0
+      },
+      {
+        "id": "ns:marine",
+        "name": "船舶维护",
+        "field": "naval",
+        "requires": [],
+        "cost": 30,
+        "available_day": 1,
+        "min_machines": 4,
+        "explanation": "共享零件规范，提升通用备件生产。",
+        "output": "ns:parts",
+        "bonus_bp": 1000
+      },
+      {
+        "id": "ns:optics",
+        "name": "光学检验",
+        "field": "aviation",
+        "requires": [
+          "ns:process"
+        ],
+        "cost": 40,
+        "available_day": 20,
+        "min_machines": 4,
+        "explanation": "无损检验方法可用于材料验收。",
+        "output": "ns:steel",
+        "bonus_bp": 1000
+      },
+      {
+        "id": "ns:storage",
+        "name": "粮储管理",
+        "field": "civil",
+        "requires": [],
+        "cost": 25,
+        "available_day": 1,
+        "min_machines": 4,
+        "explanation": "改善仓储交接，减少新粮损耗。",
+        "output": "ns:grain",
+        "bonus_bp": 1000
+      }
+    ],
+    "institutes": [
+      {
+        "region": "ns:r_arras",
+        "staff": 12,
+        "capacity": 10
+      },
+      {
+        "region": "ns:r_gent",
+        "staff": 12,
+        "capacity": 10
+      }
+    ],
+    "presets": {
+      "balanced": {
+        "shares": [
+          2000,
+          2000,
+          2000,
+          1000,
+          1000,
+          2000
+        ],
+        "budget": 10,
+        "ahead_days": 0,
+        "fallback": "civil"
+      },
+      "army": {
+        "shares": [
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0
+        ],
+        "budget": 10,
+        "ahead_days": 0,
+        "fallback": "industry"
+      },
+      "factory": {
+        "shares": [
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "budget": 10,
+        "ahead_days": 0,
+        "fallback": "civil"
+      }
+    },
+    "starting_plans": {
+      "ns:fra": "army",
+      "ns:bel": "factory"
+    },
+    "ahead_bp_per_day": 250,
+    "models": {
+      "ns:kit": {
+        "name": "通用甲型",
+        "role": "通用",
+        "technology": null,
+        "recipe": "ns:build_kit",
+        "templates": [
+          "ns:line_v1",
+          "ns:mobile_v1",
+          "ns:armor_v1",
+          "ns:guard_v1"
+        ],
+        "fire_bp": 10000,
+        "defense_bp": 10000,
+        "reliability_bp": 10000,
+        "training_hours": 24
+      },
+      "ns:field": {
+        "name": "野战乙型",
+        "role": "机动",
+        "technology": "ns:fieldwork",
+        "recipe": "ns:build_field",
+        "templates": [
+          "ns:line_v1",
+          "ns:mobile_v1",
+          "ns:armor_v1",
+          "ns:guard_v1"
+        ],
+        "fire_bp": 13500,
+        "defense_bp": 11000,
+        "reliability_bp": 9000,
+        "training_hours": 24
+      },
+      "ns:shield": {
+        "name": "加固丙型",
+        "role": "守备",
+        "technology": "ns:fieldwork",
+        "recipe": "ns:build_shield",
+        "templates": [
+          "ns:line_v1",
+          "ns:mobile_v1",
+          "ns:armor_v1",
+          "ns:guard_v1"
+        ],
+        "fire_bp": 10500,
+        "defense_bp": 15000,
+        "reliability_bp": 8000,
+        "training_hours": 24
+      }
+    },
+    "issue": {
+      "ns:alpha": "ns:kit",
+      "ns:bravo": "ns:kit",
+      "ns:charlie": "ns:kit",
+      "ns:delta": "ns:kit",
+      "ns:echo": "ns:kit",
+      "ns:foxtrot": "ns:kit",
+      "ns:golf": "ns:kit",
+      "ns:hotel": "ns:kit"
+    },
+    "agreements": [
+      {
+        "id": "ns:license",
+        "provider": "ns:fra",
+        "recipient": "ns:bel",
+        "project": "ns:fieldwork",
+        "first_day": 6,
+        "until_day": 12,
+        "fee": 5,
+        "joint": false,
+        "continue_production": false
+      },
+      {
+        "id": "ns:joint",
+        "provider": "ns:bel",
+        "recipient": "ns:fra",
+        "project": "ns:process",
+        "first_day": 4,
+        "until_day": 10,
+        "fee": 0,
+        "joint": true,
+        "continue_production": false
+      }
+    ],
+    "pilot_days": 2,
+    "conversion_days": 2,
+    "tooling_cost": 3,
+    "tooling_spares": 2,
+    "delivery_kmh": 8,
+    "delivery_capacity": 90
+  },
+  "economy": {
+    "primary": "ns:grain",
+    "equipment": "ns:parts",
+    "load": {
+      "ns:grain": 1,
+      "ns:steel": 1,
+      "ns:parts": 2,
+      "ns:kit": 2,
+      "ns:field": 2,
+      "ns:shield": 2
+    },
+    "sites": {},
+    "recipes": [
+      {
+        "id": "ns:build_kit",
+        "inputs": {
+          "ns:steel": 4
+        },
+        "output": "ns:kit",
+        "quantity": 30,
+        "cost": 2
+      },
+      {
+        "id": "ns:build_field",
+        "inputs": {
+          "ns:steel": 10
+        },
+        "output": "ns:field",
+        "quantity": 60,
+        "cost": 5
+      },
+      {
+        "id": "ns:build_shield",
+        "inputs": {
+          "ns:steel": 14
+        },
+        "output": "ns:shield",
+        "quantity": 45,
+        "cost": 7
+      }
+    ],
+    "lines": [
+      {
+        "id": "ns:shop_arras",
+        "region": "ns:r_arras",
+        "recipe": "ns:build_kit",
+        "batches": 3,
+        "priority": 10
+      },
+      {
+        "id": "ns:shop_gent",
+        "region": "ns:r_gent",
+        "recipe": "ns:build_kit",
+        "batches": 3,
+        "priority": 10
+      }
+    ],
+    "budgets": {
+      "ns:fra": {
+        "income_per_thousand": 20,
+        "production_limit": 100,
+        "research_days": 0,
+        "research_first": true
+      },
+      "ns:bel": {
+        "income_per_thousand": 20,
+        "production_limit": 100,
+        "research_days": 0,
+        "research_first": true
+      },
+      "ns:gbr": {
+        "income_per_thousand": 20,
+        "production_limit": 100,
+        "research_days": 0,
+        "research_first": true
+      },
+      "ns:deu": {
+        "income_per_thousand": 20,
+        "production_limit": 100,
+        "research_days": 0,
+        "research_first": true
+      },
+      "ns:nld": {
+        "income_per_thousand": 20,
+        "production_limit": 100,
+        "research_days": 0,
+        "research_first": true
+      }
+    }
+  },
+  "default_site": {
+    "jobs": 1000,
+    "population": 1000,
+    "machines": 8,
+    "power": 40
+  },
+  "funds": {
+    "ns:fra": 1000,
+    "ns:bel": 1000,
+    "ns:gbr": 1000,
+    "ns:deu": 1000,
+    "ns:nld": 1000
+  },
+  "cells": [
+    {
+      "region": "ns:r_arras",
+      "resource": "ns:steel",
+      "opening": 200,
+      "base_output": 30,
+      "daily_need": 0
+    },
+    {
+      "region": "ns:r_arras",
+      "resource": "ns:parts",
+      "opening": 40,
+      "base_output": 10,
+      "daily_need": 0
+    },
+    {
+      "region": "ns:r_gent",
+      "resource": "ns:steel",
+      "opening": 200,
+      "base_output": 30,
+      "daily_need": 0
+    },
+    {
+      "region": "ns:r_gent",
+      "resource": "ns:parts",
+      "opening": 40,
+      "base_output": 10,
+      "daily_need": 0
+    }
+  ]
+}

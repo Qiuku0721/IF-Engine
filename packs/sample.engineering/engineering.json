@@ -1,0 +1,406 @@
+{
+  "funds": {
+    "base:alder": 1000,
+    "base:cedar": 100
+  },
+  "adults": {
+    "base:mill": 2000
+  },
+  "economy": {
+    "primary": "base:grain",
+    "equipment": "sample.engineering:equipment",
+    "load": {
+      "base:grain": 1,
+      "sample.engineering:food": 1,
+      "sample.engineering:ore": 1,
+      "sample.engineering:metal": 1,
+      "sample.engineering:fuel": 1,
+      "sample.engineering:materials": 1,
+      "sample.engineering:equipment": 2
+    },
+    "sites": {
+      "base:mill": {
+        "population": 3000,
+        "jobs": 2000,
+        "machines": 8,
+        "power": 40
+      },
+      "base:port": {
+        "population": 1000,
+        "jobs": 900,
+        "machines": 0,
+        "power": 40
+      },
+      "base:vale": {
+        "population": 1000,
+        "jobs": 900,
+        "machines": 0,
+        "power": 40
+      }
+    },
+    "budgets": {
+      "base:alder": {
+        "income_per_thousand": 10,
+        "production_limit": 40,
+        "research_days": 4
+      },
+      "base:birch": {
+        "income_per_thousand": 10,
+        "production_limit": 40
+      },
+      "base:cedar": {
+        "income_per_thousand": 10,
+        "production_limit": 40
+      }
+    },
+    "recipes": [
+      {
+        "id": "sample.engineering:mill",
+        "inputs": {
+          "base:grain": 10
+        },
+        "output": "sample.engineering:food",
+        "quantity": 8,
+        "cost": 4
+      },
+      {
+        "id": "sample.engineering:smelt",
+        "inputs": {
+          "sample.engineering:ore": 10,
+          "sample.engineering:fuel": 2
+        },
+        "output": "sample.engineering:metal",
+        "quantity": 6,
+        "cost": 8
+      },
+      {
+        "id": "sample.engineering:materials_line",
+        "inputs": {
+          "sample.engineering:metal": 4
+        },
+        "output": "sample.engineering:materials",
+        "quantity": 5,
+        "cost": 6
+      },
+      {
+        "id": "sample.engineering:machines",
+        "inputs": {
+          "sample.engineering:metal": 5,
+          "sample.engineering:fuel": 1
+        },
+        "output": "sample.engineering:equipment",
+        "quantity": 1,
+        "cost": 10
+      },
+      {
+        "id": "sample.engineering:mill2",
+        "inputs": {
+          "base:grain": 8
+        },
+        "output": "sample.engineering:food",
+        "quantity": 8,
+        "cost": 4
+      }
+    ],
+    "lines": [
+      {
+        "id": "sample.engineering:a",
+        "region": "base:mill",
+        "recipe": "sample.engineering:machines",
+        "priority": 3,
+        "batches": 1
+      },
+      {
+        "id": "sample.engineering:b",
+        "region": "base:mill",
+        "recipe": "sample.engineering:machines",
+        "priority": 3,
+        "batches": 1
+      },
+      {
+        "id": "sample.engineering:food_line",
+        "region": "base:mill",
+        "recipe": "sample.engineering:mill",
+        "priority": 4,
+        "batches": 1
+      },
+      {
+        "id": "sample.engineering:steel",
+        "region": "base:mill",
+        "recipe": "sample.engineering:smelt",
+        "priority": 4,
+        "batches": 1
+      },
+      {
+        "id": "sample.engineering:construction",
+        "region": "base:mill",
+        "recipe": "sample.engineering:materials_line",
+        "priority": 2,
+        "batches": 1
+      }
+    ],
+    "payments": []
+  },
+  "population": {
+    "regions": {
+      "base:mill": {
+        "ages": [
+          600,
+          2000,
+          400
+        ],
+        "participation_bp": 10000,
+        "unavailable": 10,
+        "jobs": [
+          30,
+          80,
+          20,
+          20
+        ],
+        "priority": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "base:port": {
+        "ages": [
+          200,
+          700,
+          100
+        ],
+        "participation_bp": 8000,
+        "unavailable": 0,
+        "jobs": [
+          0,
+          40,
+          20,
+          10
+        ],
+        "priority": [
+          2,
+          3,
+          0,
+          1
+        ]
+      },
+      "base:vale": {
+        "ages": [
+          100,
+          300,
+          100
+        ],
+        "participation_bp": 7500,
+        "unavailable": 0,
+        "jobs": [
+          0,
+          40,
+          20,
+          10
+        ],
+        "priority": [
+          2,
+          3,
+          0,
+          1
+        ]
+      }
+    },
+    "needs": {
+      "sample.engineering:food": 2
+    },
+    "satisfaction_days": 3,
+    "adaptation_days": 2,
+    "demobilization_days": 2,
+    "recovery_days": 3,
+    "transport_load_per_worker": 2
+  },
+  "freight": {
+    "fuel": "sample.engineering:fuel",
+    "ports": {
+      "base:port": {
+        "loading": 10,
+        "unloading": 10
+      }
+    },
+    "fleets": {
+      "sample.engineering:rail": 10
+    },
+    "edges": [
+      {
+        "id": "sample.engineering:a_move",
+        "from": "base:mill",
+        "to": "base:port",
+        "hours": 24,
+        "capacity": 10,
+        "fleet": "sample.engineering:rail",
+        "fuel_per_load": 1
+      },
+      {
+        "id": "sample.engineering:b_purchase",
+        "from": "base:vale",
+        "to": "base:port",
+        "hours": 24,
+        "capacity": 10,
+        "fleet": "sample.engineering:rail",
+        "fuel_per_load": 1
+      }
+    ],
+    "terms": {
+      "sample.engineering:move": {
+        "unit_price": 0,
+        "allow_late": true
+      },
+      "sample.engineering:purchase": {
+        "unit_price": 5,
+        "allow_late": true
+      }
+    }
+  },
+  "engineering": {
+    "projects": [
+      {
+        "id": "sample.engineering:p01_build",
+        "region": "base:mill",
+        "work": 40,
+        "cash_centi_per_work": 75,
+        "materials_centi_per_work": {
+          "sample.engineering:materials": 50
+        },
+        "effect": {
+          "type": "build",
+          "machines": 1,
+          "jobs": 10,
+          "power": 5
+        },
+        "priority": 10,
+        "active": true
+      },
+      {
+        "id": "sample.engineering:p02_repair",
+        "region": "base:mill",
+        "work": 2,
+        "cash_centi_per_work": 100,
+        "materials_centi_per_work": {
+          "sample.engineering:materials": 100
+        },
+        "effect": {
+          "type": "repair",
+          "machines": 1,
+          "cause": "accident"
+        },
+        "priority": 20,
+        "active": true
+      },
+      {
+        "id": "sample.engineering:p03_procure",
+        "region": "base:port",
+        "work": 2,
+        "cash_centi_per_work": 50,
+        "materials_centi_per_work": {
+          "sample.engineering:materials": 50
+        },
+        "effect": {
+          "type": "procure",
+          "contract": "sample.engineering:purchase",
+          "machines": 2
+        },
+        "priority": 30,
+        "active": true
+      },
+      {
+        "id": "sample.engineering:p04_refit",
+        "region": "base:mill",
+        "work": 3,
+        "cash_centi_per_work": 100,
+        "materials_centi_per_work": {},
+        "effect": {
+          "type": "refit",
+          "line": "sample.engineering:food_line",
+          "recipe": "sample.engineering:mill2"
+        },
+        "priority": 40,
+        "active": false
+      },
+      {
+        "id": "sample.engineering:p05_relocate",
+        "region": "base:mill",
+        "work": 6,
+        "cash_centi_per_work": 50,
+        "materials_centi_per_work": {},
+        "effect": {
+          "type": "relocate",
+          "line": "sample.engineering:food_line",
+          "contract": "sample.engineering:move"
+        },
+        "priority": 40,
+        "active": false
+      },
+      {
+        "id": "sample.engineering:p06_cross_refit",
+        "region": "base:mill",
+        "work": 7,
+        "cash_centi_per_work": 100,
+        "materials_centi_per_work": {},
+        "effect": {
+          "type": "refit",
+          "line": "sample.engineering:food_line",
+          "recipe": "sample.engineering:machines"
+        },
+        "priority": 40,
+        "active": false
+      }
+    ],
+    "budgets": {
+      "base:alder": {
+        "limit": 40,
+        "first": true
+      },
+      "base:birch": {
+        "limit": 40,
+        "first": true
+      },
+      "base:cedar": {
+        "limit": 40,
+        "first": true
+      }
+    },
+    "builders": {
+      "base:alder": 20,
+      "base:birch": 20,
+      "base:cedar": 20
+    },
+    "recipe_groups": {
+      "sample.engineering:mill": "civil",
+      "sample.engineering:smelt": "heavy",
+      "sample.engineering:materials_line": "heavy",
+      "sample.engineering:machines": "heavy",
+      "sample.engineering:mill2": "civil"
+    },
+    "refit_days": [
+      3,
+      7
+    ],
+    "retained_bp": [
+      7500,
+      2500
+    ],
+    "dismantle_days": 3,
+    "install_days": 3,
+    "proficiency_start": 5000,
+    "proficiency_gain": 100,
+    "maintenance": {
+      "cash_centi": 25,
+      "materials_centi": {
+        "sample.engineering:materials": 10
+      },
+      "grace_days": 3
+    },
+    "damage": {
+      "base:mill": {
+        "accident": 1
+      }
+    }
+  }
+}

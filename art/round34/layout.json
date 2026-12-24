@@ -1,0 +1,1086 @@
+{
+  "version": "0.34.0",
+  "density": 2,
+  "disabledOpacity": 0.46,
+  "slots": {
+    "flag": [
+      16,
+      53,
+      31,
+      17
+    ],
+    "rank": [
+      51,
+      50,
+      90,
+      22
+    ],
+    "count": [
+      97,
+      9,
+      50,
+      38
+    ]
+  },
+  "bindings": {
+    "ember.isles:watch": "art.core:infantry"
+  },
+  "items": {
+    "infantry": {
+      "pack": "art.military",
+      "size": [
+        160,
+        80
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／步兵编制与 ember.isles:watch 试装",
+      "design": "MIL-02",
+      "zh-CN": "步兵单位牌",
+      "en-GB": "Infantry"
+    },
+    "motorized": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／摩托化步兵",
+      "design": "MIL-02",
+      "zh-CN": "摩托化步兵",
+      "en-GB": "Motor infantry"
+    },
+    "mechanized": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／机械化步兵",
+      "design": "MIL-02",
+      "zh-CN": "机械化步兵",
+      "en-GB": "Mech infantry"
+    },
+    "mountain": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／山地步兵",
+      "design": "MIL-02",
+      "zh-CN": "山地步兵",
+      "en-GB": "Mountain infantry"
+    },
+    "marines": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／海军步兵",
+      "design": "MIL-02",
+      "zh-CN": "海军步兵",
+      "en-GB": "Marines"
+    },
+    "airborne": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／伞兵",
+      "design": "MIL-02",
+      "zh-CN": "伞兵",
+      "en-GB": "Paratroops"
+    },
+    "cavalry": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／骑兵",
+      "design": "MIL-02",
+      "zh-CN": "骑兵",
+      "en-GB": "Cavalry"
+    },
+    "light_armor": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／轻装甲兵",
+      "design": "MIL-02",
+      "zh-CN": "轻装甲兵",
+      "en-GB": "Light armour"
+    },
+    "heavy_armor": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／重装甲兵",
+      "design": "MIL-02",
+      "zh-CN": "重装甲兵",
+      "en-GB": "Heavy armour"
+    },
+    "artillery": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／炮兵",
+      "design": "MIL-02",
+      "zh-CN": "炮兵",
+      "en-GB": "Artillery"
+    },
+    "antitank": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／反坦克兵",
+      "design": "MIL-02",
+      "zh-CN": "反坦克兵",
+      "en-GB": "Anti-tank"
+    },
+    "antiair": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／高射炮兵",
+      "design": "MIL-02",
+      "zh-CN": "高射炮兵",
+      "en-GB": "Air defence"
+    },
+    "engineer": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／工兵",
+      "design": "MIL-02",
+      "zh-CN": "工兵",
+      "en-GB": "Engineers"
+    },
+    "scouts": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／侦察兵",
+      "design": "MIL-02",
+      "zh-CN": "侦察兵",
+      "en-GB": "Scouts"
+    },
+    "signals": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／通信兵",
+      "design": "MIL-02",
+      "zh-CN": "通信兵",
+      "en-GB": "Signals"
+    },
+    "medical": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／卫生兵",
+      "design": "MIL-02",
+      "zh-CN": "卫生兵",
+      "en-GB": "Medical"
+    },
+    "transport_corps": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／运输兵",
+      "design": "MIL-02",
+      "zh-CN": "运输兵",
+      "en-GB": "Transport corps"
+    },
+    "garrison": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-1",
+      "usage": "陆军地图／守备队",
+      "design": "MIL-02",
+      "zh-CN": "守备队",
+      "en-GB": "Garrison"
+    },
+    "battleship": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／战列舰",
+      "design": "MIL-07",
+      "zh-CN": "战列舰",
+      "en-GB": "Battleship"
+    },
+    "battlecruiser": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／战列巡洋舰",
+      "design": "MIL-07",
+      "zh-CN": "战列巡洋舰",
+      "en-GB": "Battlecruiser"
+    },
+    "carrier": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／航空母舰",
+      "design": "MIL-07",
+      "zh-CN": "航空母舰",
+      "en-GB": "Aircraft carrier"
+    },
+    "heavy_cruiser": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／重巡洋舰",
+      "design": "MIL-07",
+      "zh-CN": "重巡洋舰",
+      "en-GB": "Heavy cruiser"
+    },
+    "cruiser": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／轻巡洋舰",
+      "design": "MIL-07",
+      "zh-CN": "轻巡洋舰",
+      "en-GB": "Light cruiser"
+    },
+    "destroyer": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／驱逐舰",
+      "design": "MIL-07",
+      "zh-CN": "驱逐舰",
+      "en-GB": "Destroyer"
+    },
+    "frigate": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／护卫舰",
+      "design": "MIL-07",
+      "zh-CN": "护卫舰",
+      "en-GB": "Frigate"
+    },
+    "submarine": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／潜艇",
+      "design": "MIL-07",
+      "zh-CN": "潜艇",
+      "en-GB": "Submarine"
+    },
+    "torpedo_boat": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／鱼雷艇",
+      "design": "MIL-07",
+      "zh-CN": "鱼雷艇",
+      "en-GB": "Torpedo boat"
+    },
+    "minesweeper": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／扫雷舰",
+      "design": "MIL-07",
+      "zh-CN": "扫雷舰",
+      "en-GB": "Minesweeper"
+    },
+    "freighter": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／运输舰",
+      "design": "MIL-07",
+      "zh-CN": "运输舰",
+      "en-GB": "Freighter"
+    },
+    "tanker": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-2",
+      "usage": "海军地图／补给舰",
+      "design": "MIL-07",
+      "zh-CN": "补给舰",
+      "en-GB": "Supply ship"
+    },
+    "air_superiority": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／制空",
+      "design": "MIL-08",
+      "zh-CN": "制空",
+      "en-GB": "Air superiority"
+    },
+    "patrol": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／空中巡逻",
+      "design": "MIL-08",
+      "zh-CN": "空中巡逻",
+      "en-GB": "Air patrol"
+    },
+    "intercept": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／拦截",
+      "design": "MIL-08",
+      "zh-CN": "拦截",
+      "en-GB": "Interception"
+    },
+    "fighter_escort": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／伴飞护航",
+      "design": "MIL-08",
+      "zh-CN": "伴飞护航",
+      "en-GB": "Fighter escort"
+    },
+    "ground_support": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／对地支援",
+      "design": "MIL-08",
+      "zh-CN": "对地支援",
+      "en-GB": "Ground support"
+    },
+    "naval_strike": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／对海打击",
+      "design": "MIL-08",
+      "zh-CN": "对海打击",
+      "en-GB": "Naval strike"
+    },
+    "interdiction": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／交通遮断",
+      "design": "MIL-08",
+      "zh-CN": "交通遮断",
+      "en-GB": "Interdiction"
+    },
+    "recon": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／空中侦察",
+      "design": "MIL-08",
+      "zh-CN": "空中侦察",
+      "en-GB": "Air recon"
+    },
+    "airlift": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／空运",
+      "design": "MIL-08",
+      "zh-CN": "空运",
+      "en-GB": "Airlift"
+    },
+    "airdrop": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-3",
+      "usage": "空中任务／空投",
+      "design": "MIL-08",
+      "zh-CN": "空投",
+      "en-GB": "Airdrop"
+    },
+    "rank": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／军阶星章",
+      "design": "MIL-01",
+      "zh-CN": "军阶星章",
+      "en-GB": "Rank"
+    },
+    "battalion": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／营级编制",
+      "design": "MIL-01",
+      "zh-CN": "营级编制",
+      "en-GB": "Battalion"
+    },
+    "regiment": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／团级编制",
+      "design": "MIL-01",
+      "zh-CN": "团级编制",
+      "en-GB": "Regiment"
+    },
+    "brigade": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／旅级编制",
+      "design": "MIL-01",
+      "zh-CN": "旅级编制",
+      "en-GB": "Brigade"
+    },
+    "division": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／师级编制",
+      "design": "MIL-01",
+      "zh-CN": "师级编制",
+      "en-GB": "Division"
+    },
+    "corps": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／军级编制",
+      "design": "MIL-01",
+      "zh-CN": "军级编制",
+      "en-GB": "Corps"
+    },
+    "army": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／集团军",
+      "design": "MIL-01",
+      "zh-CN": "集团军",
+      "en-GB": "Army"
+    },
+    "fleet": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／舰队编制",
+      "design": "MIL-01",
+      "zh-CN": "舰队编制",
+      "en-GB": "Fleet"
+    },
+    "wing": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／航空联队",
+      "design": "MIL-01",
+      "zh-CN": "航空联队",
+      "en-GB": "Air wing"
+    },
+    "headquarters": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-4",
+      "usage": "编制层级／司令部",
+      "design": "MIL-01",
+      "zh-CN": "司令部",
+      "en-GB": "Headquarters"
+    },
+    "supplied": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／补给充足",
+      "design": "MIL-04",
+      "zh-CN": "补给充足",
+      "en-GB": "Supplied"
+    },
+    "low_supply": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／补给不足",
+      "design": "MIL-04",
+      "zh-CN": "补给不足",
+      "en-GB": "Low supply"
+    },
+    "isolated": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／被围困",
+      "design": "MIL-04",
+      "zh-CN": "被围困",
+      "en-GB": "Encircled"
+    },
+    "depleted": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／装备缺额",
+      "design": "MIL-04",
+      "zh-CN": "装备缺额",
+      "en-GB": "Short of kit"
+    },
+    "wounded": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／人员伤亡",
+      "design": "MIL-04",
+      "zh-CN": "人员伤亡",
+      "en-GB": "Casualties"
+    },
+    "fatigue": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／部队疲劳",
+      "design": "MIL-04",
+      "zh-CN": "部队疲劳",
+      "en-GB": "Fatigue"
+    },
+    "morale": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／士气低落",
+      "design": "MIL-04",
+      "zh-CN": "士气低落",
+      "en-GB": "Low morale"
+    },
+    "entrenched": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／完成掘壕",
+      "design": "MIL-04",
+      "zh-CN": "完成掘壕",
+      "en-GB": "Entrenched"
+    },
+    "moving": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／行进中",
+      "design": "MIL-04",
+      "zh-CN": "行进中",
+      "en-GB": "Moving"
+    },
+    "engaging": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／交战中",
+      "design": "MIL-04",
+      "zh-CN": "交战中",
+      "en-GB": "Engaged"
+    },
+    "retreating": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／撤退中",
+      "design": "MIL-04",
+      "zh-CN": "撤退中",
+      "en-GB": "Retreating"
+    },
+    "resting": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／整补中",
+      "design": "MIL-04",
+      "zh-CN": "整补中",
+      "en-GB": "Refitting"
+    },
+    "waiting": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／待命",
+      "design": "MIL-04",
+      "zh-CN": "待命",
+      "en-GB": "Waiting"
+    },
+    "broken": {
+      "pack": "art.military",
+      "size": [
+        40,
+        40
+      ],
+      "batch": "A08-5",
+      "usage": "单位状态／失去组织",
+      "design": "MIL-04",
+      "zh-CN": "失去组织",
+      "en-GB": "Disorganised"
+    },
+    "rifle": {
+      "pack": "art.arms",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-1",
+      "usage": "武器图鉴／步枪",
+      "design": "MIL-02",
+      "zh-CN": "步枪",
+      "en-GB": "Rifle"
+    },
+    "machine_gun": {
+      "pack": "art.arms",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-1",
+      "usage": "武器图鉴／机枪",
+      "design": "MIL-02",
+      "zh-CN": "机枪",
+      "en-GB": "Machine gun"
+    },
+    "mortar": {
+      "pack": "art.arms",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-1",
+      "usage": "武器图鉴／迫击炮",
+      "design": "MIL-02",
+      "zh-CN": "迫击炮",
+      "en-GB": "Mortar"
+    },
+    "howitzer": {
+      "pack": "art.arms",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-1",
+      "usage": "武器图鉴／榴弹炮",
+      "design": "MIL-02",
+      "zh-CN": "榴弹炮",
+      "en-GB": "Howitzer"
+    },
+    "at_gun": {
+      "pack": "art.arms",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-1",
+      "usage": "武器图鉴／反坦克炮",
+      "design": "MIL-02",
+      "zh-CN": "反坦克炮",
+      "en-GB": "Anti-tank gun"
+    },
+    "aa_gun": {
+      "pack": "art.arms",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-1",
+      "usage": "武器图鉴／高射炮",
+      "design": "MIL-02",
+      "zh-CN": "高射炮",
+      "en-GB": "Anti-aircraft gun"
+    },
+    "truck": {
+      "pack": "art.vehicles",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-2",
+      "usage": "装备图鉴／运输车大类侧视图",
+      "design": "MIL-02",
+      "zh-CN": "通用运输车辆",
+      "en-GB": "Cargo truck"
+    },
+    "armored_car": {
+      "pack": "art.vehicles",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-2",
+      "usage": "车辆图鉴／装甲侦察车",
+      "design": "MIL-02",
+      "zh-CN": "装甲侦察车",
+      "en-GB": "Armoured car"
+    },
+    "halftrack": {
+      "pack": "art.vehicles",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-2",
+      "usage": "车辆图鉴／半履带运输车",
+      "design": "MIL-02",
+      "zh-CN": "半履带运输车",
+      "en-GB": "Half-track"
+    },
+    "light_tank": {
+      "pack": "art.vehicles",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-2",
+      "usage": "车辆图鉴／轻型坦克",
+      "design": "MIL-02",
+      "zh-CN": "轻型坦克",
+      "en-GB": "Light tank"
+    },
+    "medium_tank": {
+      "pack": "art.vehicles",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-2",
+      "usage": "车辆图鉴／中型坦克",
+      "design": "MIL-02",
+      "zh-CN": "中型坦克",
+      "en-GB": "Medium tank"
+    },
+    "tractor": {
+      "pack": "art.vehicles",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-2",
+      "usage": "车辆图鉴／火炮牵引车",
+      "design": "MIL-02",
+      "zh-CN": "火炮牵引车",
+      "en-GB": "Artillery tractor"
+    },
+    "escort_ship": {
+      "pack": "art.ships",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-3",
+      "usage": "舰艇图鉴／护航舰侧绘",
+      "design": "MIL-07",
+      "zh-CN": "护航舰侧绘",
+      "en-GB": "Escort ship"
+    },
+    "cruiser_ship": {
+      "pack": "art.ships",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-3",
+      "usage": "舰艇图鉴／巡洋舰侧绘",
+      "design": "MIL-07",
+      "zh-CN": "巡洋舰侧绘",
+      "en-GB": "Cruiser"
+    },
+    "capital_ship": {
+      "pack": "art.ships",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-3",
+      "usage": "舰艇图鉴／主力舰侧绘",
+      "design": "MIL-07",
+      "zh-CN": "主力舰侧绘",
+      "en-GB": "Capital ship"
+    },
+    "sub_boat": {
+      "pack": "art.ships",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-3",
+      "usage": "舰艇图鉴／潜艇侧绘",
+      "design": "MIL-07",
+      "zh-CN": "潜艇侧绘",
+      "en-GB": "Submarine profile"
+    },
+    "cargo_ship": {
+      "pack": "art.ships",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-3",
+      "usage": "舰艇图鉴／货轮侧绘",
+      "design": "MIL-07",
+      "zh-CN": "货轮侧绘",
+      "en-GB": "Cargo ship"
+    },
+    "landing_craft": {
+      "pack": "art.ships",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-3",
+      "usage": "舰艇图鉴／登陆艇侧绘",
+      "design": "MIL-07",
+      "zh-CN": "登陆艇侧绘",
+      "en-GB": "Landing craft"
+    },
+    "fighter": {
+      "pack": "art.aircraft",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-4",
+      "usage": "飞机图鉴／战斗机",
+      "design": "MIL-08",
+      "zh-CN": "战斗机",
+      "en-GB": "Fighter"
+    },
+    "strike_plane": {
+      "pack": "art.aircraft",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-4",
+      "usage": "飞机图鉴／攻击机",
+      "design": "MIL-08",
+      "zh-CN": "攻击机",
+      "en-GB": "Attack aircraft"
+    },
+    "bomber": {
+      "pack": "art.aircraft",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-4",
+      "usage": "飞机图鉴／轰炸机",
+      "design": "MIL-08",
+      "zh-CN": "轰炸机",
+      "en-GB": "Bomber"
+    },
+    "scout_plane": {
+      "pack": "art.aircraft",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-4",
+      "usage": "飞机图鉴／侦察机",
+      "design": "MIL-08",
+      "zh-CN": "侦察机",
+      "en-GB": "Scout plane"
+    },
+    "transport_plane": {
+      "pack": "art.aircraft",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-4",
+      "usage": "飞机图鉴／运输机",
+      "design": "MIL-08",
+      "zh-CN": "运输机",
+      "en-GB": "Transport plane"
+    },
+    "flying_boat": {
+      "pack": "art.aircraft",
+      "size": [
+        288,
+        120
+      ],
+      "batch": "A09-4",
+      "usage": "飞机图鉴／水上飞机",
+      "design": "MIL-08",
+      "zh-CN": "水上飞机",
+      "en-GB": "Flying boat"
+    }
+  }
+}

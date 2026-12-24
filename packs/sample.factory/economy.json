@@ -1,0 +1,130 @@
+{
+  "funds": {
+    "base:alder": 125
+  },
+  "adults": {
+    "base:mill": 2000
+  },
+  "economy": {
+    "primary": "base:grain",
+    "equipment": "sample.factory:equipment",
+    "load": {
+      "base:grain": 1,
+      "sample.factory:food": 1,
+      "sample.factory:ore": 1,
+      "sample.factory:metal": 1,
+      "sample.factory:fuel": 1,
+      "sample.factory:materials": 1,
+      "sample.factory:equipment": 2
+    },
+    "sites": {
+      "base:mill": {
+        "population": 3000,
+        "jobs": 2000,
+        "machines": 8,
+        "power": 40
+      }
+    },
+    "budgets": {
+      "base:alder": {
+        "income_per_thousand": 10,
+        "production_limit": 40,
+        "research_days": 4
+      },
+      "base:birch": {
+        "income_per_thousand": 10,
+        "production_limit": 40
+      },
+      "base:cedar": {
+        "income_per_thousand": 10,
+        "production_limit": 40
+      }
+    },
+    "recipes": [
+      {
+        "id": "sample.factory:mill",
+        "inputs": {
+          "base:grain": 10
+        },
+        "output": "sample.factory:food",
+        "quantity": 8,
+        "cost": 4
+      },
+      {
+        "id": "sample.factory:smelt",
+        "inputs": {
+          "sample.factory:ore": 10,
+          "sample.factory:fuel": 2
+        },
+        "output": "sample.factory:metal",
+        "quantity": 6,
+        "cost": 8
+      },
+      {
+        "id": "sample.factory:materials_line",
+        "inputs": {
+          "sample.factory:metal": 4
+        },
+        "output": "sample.factory:materials",
+        "quantity": 5,
+        "cost": 6
+      },
+      {
+        "id": "sample.factory:machines",
+        "inputs": {
+          "sample.factory:metal": 5,
+          "sample.factory:fuel": 1
+        },
+        "output": "sample.factory:equipment",
+        "quantity": 1,
+        "cost": 10
+      }
+    ],
+    "lines": [
+      {
+        "id": "sample.factory:a",
+        "region": "base:mill",
+        "recipe": "sample.factory:machines",
+        "priority": 3,
+        "batches": 1
+      },
+      {
+        "id": "sample.factory:b",
+        "region": "base:mill",
+        "recipe": "sample.factory:machines",
+        "priority": 3,
+        "batches": 1
+      },
+      {
+        "id": "sample.factory:food_line",
+        "region": "base:mill",
+        "recipe": "sample.factory:mill",
+        "priority": 4,
+        "batches": 1
+      },
+      {
+        "id": "sample.factory:steel",
+        "region": "base:mill",
+        "recipe": "sample.factory:smelt",
+        "priority": 4,
+        "batches": 1
+      },
+      {
+        "id": "sample.factory:construction",
+        "region": "base:mill",
+        "recipe": "sample.factory:materials_line",
+        "priority": 2,
+        "batches": 1
+      }
+    ],
+    "payments": [
+      {
+        "id": "sample.factory:settlement",
+        "day": 1,
+        "payer": "base:alder",
+        "recipient": "base:birch",
+        "amount": 10
+      }
+    ]
+  }
+}

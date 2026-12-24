@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "narrative_limit":3, "narrative_gap_days":5, "variables":{},
+    "library":{"effects":{"ember.isles:clean_nets":[
+      {"type":"resource","region":"ember.isles:mist","resource":"ember.isles:water","delta":-4},
+      {"type":"production","region":"ember.isles:mist","resource":"ember.isles:water","basis_points":10000,"days":6}
+    ]}},
+    "events":[{
+      "id":"ember.isles:drought", "root":"ember.isles:drought", "title":"雾港旱季将至，如何供水？",
+      "region":"ember.isles:mist", "hook":"day_start", "kind":"agenda", "days":[1,1],
+      "every_days":1, "cooldown_days":0, "max_fires":1, "priority":8, "lifetime_days":2,
+      "when":{"type":"compare","query":{"type":"stock","region":"ember.isles:mist","resource":"ember.isles:water"},"op":"lt","value":25},
+      "options":[
+        {"id":"ember.isles:condense", "title":"消耗 4 份水清洗凝露网，接下来 6 天集水量翻倍",
+         "when":{"type":"always"},
+         "effects":[{"type":"invoke","key":"ember.isles:clean_nets"}]},
+        {"id":"ember.isles:unseal", "title":"开封应急水窖，立即补充 10 份水", "when":{"type":"always"},
+         "effects":[{"type":"resource","region":"ember.isles:mist","resource":"ember.isles:water","delta":10}]}
+      ]
+    }]
+  }
+}

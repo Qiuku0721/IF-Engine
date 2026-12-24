@@ -1,0 +1,9 @@
+{
+  "delegate": {
+    "until": 120,
+    "production_limit": 5,
+    "task": {
+      "army": { "Post": { "force": { "Unit": 1 }, "posture": "Garrison" } }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+format = 2
+id = "sample.technology"
+version = "1.0.0"
+api_version = 1
+depends = ["sample.battle@^1"]
+technology = "technology.json"

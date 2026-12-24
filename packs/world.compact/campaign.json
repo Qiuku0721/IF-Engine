@@ -1,0 +1,143 @@
+{
+  "campaign": {
+    "opponents": {
+      "tide:west": {
+        "stock_target": 10000,
+        "repair_max_bp": 4000,
+        "sites": {
+          "earth:r_irl": {
+            "stock_target": 100,
+            "repair_max_bp": 3000
+          }
+        }
+      }
+    },
+    "pledges": [
+      {
+        "id": "world.compact:grain",
+        "supplier": "tide:north",
+        "recipient": "tide:south",
+        "quantity": 60,
+        "reserve": 20,
+        "due_day": 7,
+        "public": true,
+        "from": "earth:r_fra",
+        "to": "earth:r_bel"
+      },
+      {
+        "id": "world.compact:return",
+        "supplier": "tide:south",
+        "recipient": "tide:north",
+        "quantity": 20,
+        "reserve": 40,
+        "due_day": 12,
+        "public": true,
+        "from": "earth:r_bel",
+        "to": "earth:r_fra",
+        "requires": "world.compact:grain"
+      }
+    ],
+    "goals": [
+      {
+        "id": "world.compact:union",
+        "title": "两岸互助",
+        "region": "earth:r_bel",
+        "metric": {
+          "all": [
+            "world.compact:out",
+            "world.compact:back",
+            "world.compact:works"
+          ]
+        },
+        "required_days": 1,
+        "deadline": 14,
+        "country": null
+      },
+      {
+        "id": "world.compact:out",
+        "title": "北湾供粮",
+        "region": "earth:r_bel",
+        "metric": {
+          "delivered": "world.compact:grain"
+        },
+        "required_days": 1,
+        "deadline": 7,
+        "country": null,
+        "component": true
+      },
+      {
+        "id": "world.compact:back",
+        "title": "南岸回援",
+        "region": "earth:r_fra",
+        "metric": {
+          "delivered": "world.compact:return"
+        },
+        "required_days": 1,
+        "deadline": 12,
+        "country": null,
+        "component": true
+      },
+      {
+        "id": "world.compact:works",
+        "title": "西岬工程",
+        "region": "earth:r_irl",
+        "metric": {
+          "repair_points": 12000
+        },
+        "required_days": 1,
+        "deadline": 14,
+        "country": null,
+        "component": true
+      },
+      {
+        "id": "world.compact:policy",
+        "title": "储备或整修",
+        "region": "earth:r_fra",
+        "metric": {
+          "any": [
+            "world.compact:reserve",
+            "world.compact:repair"
+          ]
+        },
+        "required_days": 1,
+        "deadline": 14,
+        "country": "tide:north"
+      },
+      {
+        "id": "world.compact:reserve",
+        "title": "北湾储备",
+        "region": "earth:r_fra",
+        "metric": {
+          "stock": 110
+        },
+        "required_days": 1,
+        "deadline": 14,
+        "country": "tide:north",
+        "component": true
+      },
+      {
+        "id": "world.compact:repair",
+        "title": "北湾整修",
+        "region": "earth:r_fra",
+        "metric": {
+          "repair_points": 30000
+        },
+        "required_days": 1,
+        "deadline": 14,
+        "country": "tide:north",
+        "component": true
+      },
+      {
+        "id": "world.compact:south",
+        "title": "南岸储备",
+        "region": "earth:r_bel",
+        "metric": {
+          "stock": 50
+        },
+        "required_days": 1,
+        "deadline": 14,
+        "country": "tide:south"
+      }
+    ]
+  }
+}

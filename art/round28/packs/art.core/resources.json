@@ -1,0 +1,9 @@
+{
+  "icons": {
+    "art.core:crest": "crest.png"
+  },
+  "images": {
+    "art.core:wordmark_zh": "wordmark_zh.png",
+    "art.core:wordmark_en": "wordmark_en.png"
+  }
+}

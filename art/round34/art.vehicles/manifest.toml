@@ -1,0 +1,6 @@
+format = 3
+id = "art.vehicles"
+version = "0.34.0"
+api_version = 1
+depends = ["art.core@=0.28.0"]
+resources = "resources.json"

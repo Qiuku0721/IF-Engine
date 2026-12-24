@@ -1,0 +1,375 @@
+{
+  "format": 1,
+  "version": "embers-1",
+  "projection": "pixel",
+  "size": [240, 156],
+  "wrap_x": false,
+  "timezone": "UTC",
+  "dates": [
+    "1887-04-01"
+  ],
+  "features": [
+    {
+      "id": "ember.isles:mist",
+      "rgb": 701,
+      "kind": "land",
+      "terrain": "shore",
+      "multipart": false
+    },
+    {
+      "id": "ember.isles:crest",
+      "rgb": 730,
+      "kind": "land",
+      "terrain": "ridge",
+      "multipart": false
+    },
+    {
+      "id": "ember.isles:reef",
+      "rgb": 759,
+      "kind": "land",
+      "terrain": "atoll",
+      "multipart": false
+    },
+    {
+      "id": "ember.isles:delta",
+      "rgb": 788,
+      "kind": "land",
+      "terrain": "marsh",
+      "multipart": false
+    },
+    {
+      "id": "ember.isles:kiln",
+      "rgb": 817,
+      "kind": "land",
+      "terrain": "basalt",
+      "multipart": false
+    },
+    {
+      "id": "ember.isles:tide",
+      "rgb": 846,
+      "kind": "sea",
+      "terrain": "sea",
+      "multipart": false
+    }
+  ],
+  "geometry": {
+    "type": "vector",
+    "fill": "ember.isles:tide",
+    "polygons": [
+      {
+        "source": "survey",
+        "regions": {
+          "ember.isles:mist": [57000, 78000],
+          "ember.isles:crest": [64000, 38000]
+        },
+        "rings": [
+          [
+            [10000, 58000],
+            [19000, 36000],
+            [34000, 34000],
+            [39000, 18000],
+            [62000, 12000],
+            [70000, 21000],
+            [84000, 18000],
+            [101000, 36000],
+            [89000, 47000],
+            [103000, 56000],
+            [86000, 60000],
+            [83000, 74000],
+            [92000, 88000],
+            [71000, 96000],
+            [62000, 91000],
+            [42000, 107000],
+            [25000, 98000],
+            [20000, 78000],
+            [36000, 69000],
+            [26000, 57000],
+            [10000, 58000]
+          ]
+        ]
+      },
+      {
+        "source": "survey",
+        "regions": {
+          "ember.isles:reef": [183000, 88000],
+          "ember.isles:delta": [185000, 123000]
+        },
+        "rings": [
+          [
+            [125000, 106000],
+            [142000, 87000],
+            [159000, 91000],
+            [170000, 76000],
+            [189000, 69000],
+            [210000, 73000],
+            [229000, 94000],
+            [216000, 98000],
+            [208000, 115000],
+            [212000, 126000],
+            [193000, 141000],
+            [164000, 137000],
+            [149000, 122000],
+            [154000, 113000],
+            [139000, 118000],
+            [125000, 106000]
+          ]
+        ]
+      },
+      {
+        "source": "survey",
+        "regions": {
+          "ember.isles:kiln": [148000, 41000]
+        },
+        "rings": [
+          [
+            [123000, 44000],
+            [133000, 29000],
+            [146000, 31000],
+            [159000, 17000],
+            [178000, 26000],
+            [168000, 42000],
+            [171000, 52000],
+            [156000, 60000],
+            [148000, 54000],
+            [130000, 58000],
+            [123000, 44000]
+          ]
+        ]
+      }
+    ]
+  },
+  "exclude": [],
+  "crossings": [],
+  "countries": [
+    "ember.isles:aurora",
+    "ember.isles:basalt",
+    "ember.isles:coral"
+  ],
+  "admins": [
+    "ember.isles:upland",
+    "ember.isles:volcano",
+    "ember.isles:lagoon"
+  ],
+  "history": {
+    "ember.isles:mist": [
+      {
+        "owner": "ember.isles:aurora",
+        "controller": "ember.isles:aurora",
+        "administration": "ember.isles:upland",
+        "claims": [],
+        "source": "survey",
+        "from": "1887-04-01",
+        "until": "1888-01-01"
+      }
+    ],
+    "ember.isles:crest": [
+      {
+        "owner": "ember.isles:aurora",
+        "controller": "ember.isles:aurora",
+        "administration": "ember.isles:upland",
+        "claims": [],
+        "source": "survey",
+        "from": "1887-04-01",
+        "until": "1888-01-01"
+      }
+    ],
+    "ember.isles:reef": [
+      {
+        "owner": "ember.isles:coral",
+        "controller": "ember.isles:coral",
+        "administration": "ember.isles:lagoon",
+        "claims": [],
+        "source": "survey",
+        "from": "1887-04-01",
+        "until": "1888-01-01"
+      }
+    ],
+    "ember.isles:delta": [
+      {
+        "owner": "ember.isles:coral",
+        "controller": "ember.isles:coral",
+        "administration": "ember.isles:lagoon",
+        "claims": [],
+        "source": "survey",
+        "from": "1887-04-01",
+        "until": "1888-01-01"
+      }
+    ],
+    "ember.isles:kiln": [
+      {
+        "owner": "ember.isles:basalt",
+        "controller": "ember.isles:basalt",
+        "administration": "ember.isles:volcano",
+        "claims": [],
+        "source": "survey",
+        "from": "1887-04-01",
+        "until": "1888-01-01"
+      }
+    ]
+  },
+  "places": [
+    {
+      "id": "ember.isles:town_mist",
+      "region": "ember.isles:mist",
+      "anchor": [57, 78],
+      "port": "ember.isles:tide",
+      "priority": 2,
+      "base": "雾港",
+      "names": [],
+      "aliases": [],
+      "source": "survey"
+    },
+    {
+      "id": "ember.isles:town_crest",
+      "region": "ember.isles:crest",
+      "anchor": [64, 38],
+      "port": null,
+      "priority": 2,
+      "base": "云脊",
+      "names": [],
+      "aliases": [],
+      "source": "survey"
+    },
+    {
+      "id": "ember.isles:town_reef",
+      "region": "ember.isles:reef",
+      "anchor": [183, 88],
+      "port": "ember.isles:tide",
+      "priority": 2,
+      "base": "浅礁",
+      "names": [],
+      "aliases": [],
+      "source": "survey"
+    },
+    {
+      "id": "ember.isles:town_delta",
+      "region": "ember.isles:delta",
+      "anchor": [185, 123],
+      "port": "ember.isles:tide",
+      "priority": 2,
+      "base": "河汊",
+      "names": [],
+      "aliases": [],
+      "source": "survey"
+    },
+    {
+      "id": "ember.isles:town_kiln",
+      "region": "ember.isles:kiln",
+      "anchor": [148, 41],
+      "port": "ember.isles:tide",
+      "priority": 2,
+      "base": "窑岛",
+      "names": [],
+      "aliases": [],
+      "source": "survey"
+    }
+  ],
+  "sources": {
+    "survey": {
+      "reference": "余烬群岛 · 架空航图",
+      "locator": "isles.json",
+      "license": "project",
+      "precision": "day",
+      "confidence": "synthetic",
+      "review": "checked"
+    }
+  },
+  "cartographic_notes": [
+    "三座火山岛共享同一片海域。雾港的凝露网在旱季需要清洗。"
+  ],
+  "style": {
+    "labels": {
+      "ember.isles:mist": "雾港",
+      "ember.isles:crest": "云脊",
+      "ember.isles:reef": "浅礁",
+      "ember.isles:delta": "河汊",
+      "ember.isles:kiln": "窑岛",
+      "ember.isles:tide": "残照海",
+      "ember.isles:aurora": "极光同盟",
+      "ember.isles:basalt": "黑岩国",
+      "ember.isles:coral": "珊瑚联邦",
+      "ember.isles:upland": "北岸",
+      "ember.isles:volcano": "黑岩岛",
+      "ember.isles:lagoon": "南湾",
+      "ember.isles:water": "淡水"
+    },
+    "colors": {
+      "ember.isles:aurora": 4830887,
+      "ember.isles:basalt": 13010016,
+      "ember.isles:coral": 14005339
+    }
+  },
+  "days": 30,
+  "resources": [
+    "ember.isles:water"
+  ],
+  "cells": [
+    {
+      "region": "ember.isles:mist",
+      "resource": "ember.isles:water",
+      "opening": 22,
+      "base_output": 4,
+      "daily_need": 6
+    },
+    {
+      "region": "ember.isles:crest",
+      "resource": "ember.isles:water",
+      "opening": 30,
+      "base_output": 8,
+      "daily_need": 4
+    },
+    {
+      "region": "ember.isles:reef",
+      "resource": "ember.isles:water",
+      "opening": 16,
+      "base_output": 3,
+      "daily_need": 4
+    },
+    {
+      "region": "ember.isles:delta",
+      "resource": "ember.isles:water",
+      "opening": 45,
+      "base_output": 7,
+      "daily_need": 5
+    },
+    {
+      "region": "ember.isles:kiln",
+      "resource": "ember.isles:water",
+      "opening": 24,
+      "base_output": 5,
+      "daily_need": 5
+    }
+  ],
+  "lanes": [
+    {
+      "from": "ember.isles:crest",
+      "to": "ember.isles:mist",
+      "resource": "ember.isles:water",
+      "capacity": 8,
+      "max_capacity": 16,
+      "travel_days": 1
+    },
+    {
+      "from": "ember.isles:delta",
+      "to": "ember.isles:reef",
+      "resource": "ember.isles:water",
+      "capacity": 8,
+      "max_capacity": 16,
+      "travel_days": 1
+    }
+  ],
+  "units": [
+    {
+      "id": "ember.isles:watch",
+      "region": "ember.isles:mist",
+      "personnel": 50,
+      "equipment": 5
+    },
+    {
+      "id": "ember.isles:guard",
+      "region": "ember.isles:reef",
+      "personnel": 80,
+      "equipment": 8
+    }
+  ]
+}

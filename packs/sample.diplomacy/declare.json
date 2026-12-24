@@ -1,0 +1,11 @@
+{
+  "declare": {
+    "target": {
+      "slot": 1,
+      "generation": 1
+    },
+    "goal": "控制东滩航道",
+    "areas": [],
+    "breach": false
+  }
+}

@@ -1,0 +1,8 @@
+id = "sample.cabinet"
+version = "1.0.0"
+api_version = 1
+depends = ["base@^0.1"]
+optional = ["sample.harvest@^0.1"]
+patches = "patches.json"
+definitions = "definitions.json"
+extensions = "government.json"

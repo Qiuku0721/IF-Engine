@@ -1,0 +1,338 @@
+{
+  "rules": {
+    "events": [
+      {
+        "id": "sample.events:a_harvest",
+        "root": "sample.events:a_harvest",
+        "title": "丰收试点，食品增产两日",
+        "region": "base:mill",
+        "hook": "day_start",
+        "kind": "automatic",
+        "days": [
+          1,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "always"
+        },
+        "effects": [
+          {
+            "type": "production",
+            "region": "base:mill",
+            "resource": "sample.engineering:food",
+            "basis_points": 1000,
+            "days": 2,
+            "cap": null
+          },
+          {
+            "type": "variable",
+            "key": "sample.events:applied",
+            "delta": 1
+          }
+        ],
+        "options": []
+      },
+      {
+        "id": "sample.events:b_agenda",
+        "root": "sample.events:b_agenda",
+        "title": "恢复工程还是保留生产",
+        "region": "base:mill",
+        "hook": "day_start",
+        "kind": "agenda",
+        "days": [
+          1,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "always"
+        },
+        "effects": [],
+        "options": [
+          {
+            "id": "sample.events:a_invest",
+            "title": "拨款 5，启动食品线换型",
+            "when": {
+              "type": "always"
+            },
+            "effects": [
+              {
+                "type": "cash",
+                "region": "base:mill",
+                "delta": -5
+              },
+              {
+                "type": "project",
+                "project": "sample.engineering:p04_refit",
+                "action": "start"
+              },
+              {
+                "type": "variable",
+                "key": "sample.events:policy",
+                "delta": 1
+              },
+              {
+                "type": "schedule",
+                "event": "sample.events:h_followup",
+                "hours": 24
+              }
+            ]
+          },
+          {
+            "id": "sample.events:b_keep",
+            "title": "保留当前生产与资金",
+            "when": {
+              "type": "always"
+            },
+            "effects": [
+              {
+                "type": "variable",
+                "key": "sample.events:policy",
+                "delta": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sample.events:c_duplicate",
+        "root": "sample.events:b_agenda",
+        "title": "同一恢复议题的重复提醒",
+        "region": "base:mill",
+        "hook": "day_start",
+        "kind": "agenda",
+        "days": [
+          1,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 5,
+        "lifetime_days": 3,
+        "when": {
+          "type": "always"
+        },
+        "effects": [],
+        "options": [
+          {
+            "id": "sample.events:a_wait",
+            "title": "继续生产",
+            "when": {
+              "type": "always"
+            },
+            "effects": []
+          },
+          {
+            "id": "sample.events:b_pause",
+            "title": "暂缓议题",
+            "when": {
+              "type": "always"
+            },
+            "effects": []
+          }
+        ]
+      },
+      {
+        "id": "sample.events:d_delivery",
+        "root": "sample.events:d_delivery",
+        "title": "采购设备已实际验收",
+        "region": "base:mill",
+        "hook": "delivery",
+        "kind": "notice",
+        "days": [
+          1,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "compare",
+          "query": {
+            "type": "delivered",
+            "contract": "sample.engineering:purchase"
+          },
+          "op": "ge",
+          "value": 2
+        },
+        "effects": [],
+        "options": []
+      },
+      {
+        "id": "sample.events:e_build",
+        "root": "sample.events:e_build",
+        "title": "扩建验收完成，无需确认",
+        "region": "base:mill",
+        "hook": "day_end",
+        "kind": "notice",
+        "days": [
+          1,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "compare",
+          "query": {
+            "type": "project_done",
+            "project": "sample.engineering:p01_build"
+          },
+          "op": "eq",
+          "value": 1
+        },
+        "effects": [],
+        "options": []
+      },
+      {
+        "id": "sample.events:f_shortage",
+        "root": "sample.events:f_shortage",
+        "title": "食品供给不足，关注地区恢复",
+        "region": "base:mill",
+        "hook": "day_end",
+        "kind": "alert",
+        "days": [
+          1,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 2,
+        "max_fires": 3,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "compare",
+          "query": {
+            "type": "satisfaction",
+            "region": "base:mill",
+            "resource": "sample.engineering:food"
+          },
+          "op": "lt",
+          "value": 6000
+        },
+        "effects": [],
+        "options": [],
+        "valid_while": {
+          "type": "compare",
+          "query": {
+            "type": "satisfaction",
+            "region": "base:mill",
+            "resource": "sample.engineering:food"
+          },
+          "op": "lt",
+          "value": 6000
+        }
+      },
+      {
+        "id": "sample.events:g_crisis",
+        "root": "sample.events:g_crisis",
+        "title": "试验性紧急预算复审",
+        "region": "base:mill",
+        "hook": "day_start",
+        "kind": "crisis",
+        "days": [
+          4,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "always"
+        },
+        "effects": [],
+        "options": [
+          {
+            "id": "sample.events:a_reserve",
+            "title": "保留现有预算",
+            "when": {
+              "type": "always"
+            },
+            "effects": []
+          },
+          {
+            "id": "sample.events:b_reduce",
+            "title": "修复占比降至 10%",
+            "when": {
+              "type": "always"
+            },
+            "effects": [
+              {
+                "type": "repair_ratio",
+                "region": "base:mill",
+                "basis_points": 1000
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sample.events:h_followup",
+        "root": "sample.events:h_followup",
+        "title": "试点复核已排期",
+        "region": "base:mill",
+        "hook": "day_start",
+        "kind": "notice",
+        "days": [
+          1,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "always"
+        },
+        "effects": [],
+        "options": [],
+        "scheduled_only": true
+      },
+      {
+        "id": "sample.events:i_weekly",
+        "root": "sample.events:i_weekly",
+        "title": "部门周报汇总",
+        "region": "base:mill",
+        "hook": "day_start",
+        "kind": "notice",
+        "days": [
+          7,
+          8
+        ],
+        "every_days": 1,
+        "cooldown_days": 1,
+        "max_fires": 1,
+        "priority": 10,
+        "lifetime_days": 3,
+        "when": {
+          "type": "always"
+        },
+        "effects": [],
+        "options": []
+      }
+    ],
+    "variables": {
+      "sample.events:applied": 0,
+      "sample.events:policy": 0
+    },
+    "narrative_limit": 5,
+    "narrative_gap_days": 10
+  }
+}

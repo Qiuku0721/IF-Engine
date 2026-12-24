@@ -1,0 +1,91 @@
+[
+  {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel/gravel_diff_1k.jpg",
+    "md5": "a4cbe2105f51b692057d70459c56b4a3",
+    "size": 925640,
+    "id": "gravel",
+    "page": "https://polyhaven.com/a/gravel",
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "9f668e7926d2e8347eddc9090360da26848b55a12ba306e332cd08ac98c534cf"
+  },
+  {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/farm_soil/farm_soil_diff_1k.jpg",
+    "md5": "29fad1e29469e644759032c3ade249fa",
+    "size": 735837,
+    "id": "farm_soil",
+    "page": "https://polyhaven.com/a/farm_soil",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "sha256": "bfa2850109d1018ecb25342d9f17a5a81e826f7c67edfcaa7c878b60e62cc010"
+  },
+  {
+    "size": 905179,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain/rocky_terrain_diff_1k.jpg",
+    "md5": "306ae62c38ab1942a63e831a534875ab",
+    "id": "rocky_terrain",
+    "page": "https://polyhaven.com/a/rocky_terrain",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "sha256": "429315865fd89c150272592f6d93def174c6f69804a565ff08e53627a885579b"
+  },
+  {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_diff_1k.jpg",
+    "size": 960614,
+    "md5": "a1e243fc8635806381505c7dc44b192a",
+    "id": "coast_sand_01",
+    "page": "https://polyhaven.com/a/coast_sand_01",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "58af2e40100f7f405703a86d593af64379f822c4786850def23ecfc921450d54"
+  },
+  {
+    "size": 501955,
+    "md5": "b141af27b413db140818d0a4998c394c",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud/brown_mud_diff_1k.jpg",
+    "id": "brown_mud",
+    "page": "https://polyhaven.com/a/brown_mud",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "df3f135c899f10a3b018738343b222cbc67d13e7c76c5d8da834a3d34c984417"
+  },
+  {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+    "md5": "299047258586c762735b7284d3c662c3",
+    "size": 876584,
+    "id": "grass_ground",
+    "page": "https://polyhaven.com/a/grass_ground",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "sha256": "a79cc5ed65af0f80261b39a383b64a8c5272c5144d724deb43dbc29f0e4cd19b"
+  },
+  {
+    "size": 356249,
+    "md5": "1e1ad483b74fddd3be67cfb638d42460",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_diff_1k.jpg",
+    "id": "snow_01",
+    "page": "https://polyhaven.com/a/snow_01",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "bf71d93b7e47fe29bfb6ae11626439535b647da041b979ba5303ce8b0a862d53"
+  },
+  {
+    "size": 1272321,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_gravel/rocky_gravel_diff_1k.jpg",
+    "md5": "a1d5a23e5df0f2a43ec69d9a1b1c3f92",
+    "id": "rocky_gravel",
+    "page": "https://polyhaven.com/a/rocky_gravel",
+    "authors": {
+      "Dario Barresi": "Processing",
+      "Dimitrios Savva": "Photography"
+    },
+    "sha256": "96ca2e89a5b5d9413217dddaf6b217afccd2cc5ef39a1dbc2a2939aac4cac38e"
+  }
+]

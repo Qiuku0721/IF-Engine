@@ -1,0 +1,8 @@
+[
+  {"table":"economy.lines","id":"demo:west_line","field":"priority","value":15,"replaces":"sample.foundry"},
+  {"table":"economy.funds","id":"sample.foundry:league","field":"value","value":750},
+  {"table":"technology.models","id":"sample.foundry:radio","field":"training_hours","value":12},
+  {"table":"technology.projects","id":"sample.foundry:relay","field":"cost","value":14},
+  {"table":"engineering.projects","id":"sample.foundry:workshop","field":"work","value":4},
+  {"table":"cells","id":"demo:west@sample.foundry:radio","field":"opening","value":15}
+]

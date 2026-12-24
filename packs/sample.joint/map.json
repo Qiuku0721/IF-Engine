@@ -1,0 +1,390 @@
+{
+  "format": 1,
+  "version": "joint-1",
+  "projection": "pixel",
+  "size": [
+    20,
+    8
+  ],
+  "wrap_x": false,
+  "timezone": "UTC",
+  "dates": [
+    "1939-09-01"
+  ],
+  "features": [
+    {
+      "id": "demo:west",
+      "rgb": 1,
+      "kind": "land",
+      "terrain": "generic",
+      "multipart": false
+    },
+    {
+      "id": "demo:haven",
+      "rgb": 2,
+      "kind": "land",
+      "terrain": "generic",
+      "multipart": false
+    },
+    {
+      "id": "demo:east",
+      "rgb": 3,
+      "kind": "land",
+      "terrain": "generic",
+      "multipart": false
+    },
+    {
+      "id": "demo:beach",
+      "rgb": 4,
+      "kind": "land",
+      "terrain": "generic",
+      "multipart": false
+    },
+    {
+      "id": "demo:bay",
+      "rgb": 5,
+      "kind": "sea",
+      "terrain": "generic",
+      "multipart": false
+    },
+    {
+      "id": "demo:sound",
+      "rgb": 6,
+      "kind": "sea",
+      "terrain": "generic",
+      "multipart": false
+    },
+    {
+      "id": "demo:gulf",
+      "rgb": 7,
+      "kind": "sea",
+      "terrain": "generic",
+      "multipart": false
+    }
+  ],
+  "geometry": {
+    "type": "vector",
+    "fill": "demo:sound",
+    "polygons": [
+      {
+        "source": "sample",
+        "regions": {
+          "demo:west": [
+            0,
+            0
+          ]
+        },
+        "rings": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              4000,
+              0
+            ],
+            [
+              4000,
+              8000
+            ],
+            [
+              0,
+              8000
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "source": "sample",
+        "regions": {
+          "demo:east": [
+            16000,
+            0
+          ]
+        },
+        "rings": [
+          [
+            [
+              16000,
+              0
+            ],
+            [
+              20000,
+              0
+            ],
+            [
+              20000,
+              4000
+            ],
+            [
+              16000,
+              4000
+            ],
+            [
+              16000,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "source": "sample",
+        "regions": {
+          "demo:beach": [
+            16000,
+            4000
+          ]
+        },
+        "rings": [
+          [
+            [
+              16000,
+              4000
+            ],
+            [
+              20000,
+              4000
+            ],
+            [
+              20000,
+              8000
+            ],
+            [
+              16000,
+              8000
+            ],
+            [
+              16000,
+              4000
+            ]
+          ]
+        ]
+      },
+      {
+        "source": "sample",
+        "regions": {
+          "demo:haven": [
+            8000,
+            6000
+          ]
+        },
+        "rings": [
+          [
+            [
+              8000,
+              6000
+            ],
+            [
+              12000,
+              6000
+            ],
+            [
+              12000,
+              8000
+            ],
+            [
+              8000,
+              8000
+            ],
+            [
+              8000,
+              6000
+            ]
+          ]
+        ]
+      },
+      {
+        "source": "sample",
+        "regions": {
+          "demo:bay": [
+            4000,
+            0
+          ]
+        },
+        "rings": [
+          [
+            [
+              4000,
+              0
+            ],
+            [
+              8000,
+              0
+            ],
+            [
+              8000,
+              8000
+            ],
+            [
+              4000,
+              8000
+            ],
+            [
+              4000,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "source": "sample",
+        "regions": {
+          "demo:gulf": [
+            12000,
+            0
+          ]
+        },
+        "rings": [
+          [
+            [
+              12000,
+              0
+            ],
+            [
+              16000,
+              0
+            ],
+            [
+              16000,
+              8000
+            ],
+            [
+              12000,
+              8000
+            ],
+            [
+              12000,
+              0
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "exclude": [],
+  "crossings": [],
+  "countries": [
+    "demo:a",
+    "demo:b"
+  ],
+  "admins": [
+    "demo:district"
+  ],
+  "history": {
+    "demo:west": [
+      {
+        "owner": "demo:a",
+        "controller": "demo:a",
+        "administration": "demo:district",
+        "claims": [],
+        "source": "sample",
+        "until": "1940-01-01",
+        "from": "1939-09-01"
+      }
+    ],
+    "demo:haven": [
+      {
+        "owner": "demo:a",
+        "controller": "demo:a",
+        "administration": "demo:district",
+        "claims": [],
+        "source": "sample",
+        "until": "1940-01-01",
+        "from": "1939-09-01"
+      }
+    ],
+    "demo:east": [
+      {
+        "owner": "demo:b",
+        "controller": "demo:b",
+        "administration": "demo:district",
+        "claims": [],
+        "source": "sample",
+        "until": "1940-01-01",
+        "from": "1939-09-01"
+      }
+    ],
+    "demo:beach": [
+      {
+        "owner": "demo:b",
+        "controller": "demo:b",
+        "administration": "demo:district",
+        "claims": [],
+        "source": "sample",
+        "until": "1940-01-01",
+        "from": "1939-09-01"
+      }
+    ]
+  },
+  "places": [],
+  "sources": {
+    "sample": {
+      "reference": "sample.joint",
+      "locator": "map.json",
+      "license": "project",
+      "precision": "day",
+      "confidence": "synthetic",
+      "review": "checked"
+    }
+  },
+  "cartographic_notes": [
+    "纯合成两方联合演练，距离为小时步长。"
+  ],
+  "style": {
+    "labels": {
+      "demo:a": "甲方",
+      "demo:b": "乙方",
+      "demo:west": "西港",
+      "demo:haven": "中继岛",
+      "demo:east": "东港",
+      "demo:beach": "东滩",
+      "demo:bay": "西湾",
+      "demo:sound": "中海",
+      "demo:gulf": "东湾"
+    },
+    "colors": {
+      "demo:a": 15782147,
+      "demo:b": 5681630
+    }
+  },
+  "days": 90,
+  "resources": [
+    "demo:food"
+  ],
+  "cells": [
+    {
+      "region": "demo:west",
+      "resource": "demo:food",
+      "opening": 500,
+      "base_output": 6,
+      "daily_need": 1
+    },
+    {
+      "region": "demo:haven",
+      "resource": "demo:food",
+      "opening": 500,
+      "base_output": 6,
+      "daily_need": 1
+    },
+    {
+      "region": "demo:east",
+      "resource": "demo:food",
+      "opening": 500,
+      "base_output": 6,
+      "daily_need": 1
+    },
+    {
+      "region": "demo:beach",
+      "resource": "demo:food",
+      "opening": 500,
+      "base_output": 6,
+      "daily_need": 1
+    }
+  ],
+  "lanes": []
+}

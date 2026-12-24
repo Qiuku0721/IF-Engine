@@ -1,0 +1,7 @@
+format = 2
+id = "sample.army"
+version = "1.0.0"
+api_version = 1
+depends = ["sample.northsea@^1"]
+army = "army.json"
+replace_units = true

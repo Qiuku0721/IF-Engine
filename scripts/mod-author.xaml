@@ -1,0 +1,102 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ Title="IF Engine · 事件工坊" Width="1056" Height="736" MinWidth="960" MinHeight="660"
+ WindowStartupLocation="CenterScreen" FontFamily="Microsoft YaHei UI" FontSize="14" Foreground="#183842">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Padding" Value="16,10"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Foreground" Value="#184249"/><Setter Property="Background" Value="#DFEBEA"/>
+   <Setter Property="Template"><Setter.Value>
+    <ControlTemplate TargetType="Button">
+     <Border Name="Surface" Background="{TemplateBinding Background}" CornerRadius="6" Padding="{TemplateBinding Padding}">
+      <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+     </Border>
+     <ControlTemplate.Triggers>
+      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Surface" Property="Opacity" Value="0.85"/></Trigger>
+      <Trigger Property="IsPressed" Value="True"><Setter TargetName="Surface" Property="Opacity" Value="0.65"/></Trigger>
+      <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Surface" Property="Opacity" Value="0.45"/></Trigger>
+     </ControlTemplate.Triggers>
+    </ControlTemplate>
+   </Setter.Value></Setter>
+  </Style>
+  <Style TargetType="TextBox"><Setter Property="Padding" Value="9,7"/><Setter Property="BorderBrush" Value="#C3D5D5"/>
+   <Setter Property="VerticalContentAlignment" Value="Center"/>
+  </Style>
+  <Style TargetType="TextBlock"><Setter Property="VerticalAlignment" Value="Center"/></Style>
+  <Style TargetType="Label"><Setter Property="Padding" Value="0,13,0,6"/><Setter Property="Foreground" Value="#49636A"/></Style>
+ </Window.Resources>
+ <DockPanel Name="Canvas" Background="#EDF2F1">
+  <Border DockPanel.Dock="Top" Background="#14333E" Padding="26,16">
+   <DockPanel>
+    <Button DockPanel.Dock="Right" Name="Open" Content="打开工作目录" Margin="10,0,0,0"/>
+    <Button DockPanel.Dock="Right" Name="Load" Content="载入表单"/>
+    <StackPanel Orientation="Horizontal">
+     <TextBlock Text="IF ENGINE" Foreground="#F1C577" FontSize="15" FontWeight="Bold"/>
+     <TextBlock Text="事件工坊" Foreground="White" FontSize="23" FontWeight="Bold" Margin="20,0,0,0"/>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <Border DockPanel.Dock="Bottom" Background="White" Padding="24,15">
+   <DockPanel>
+    <Button Name="Export" Content="导出本地模组" DockPanel.Dock="Right" Background="#F1C577" Margin="10,0,0,0"/>
+    <Button Name="Test" Content="测试开局" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+    <Button Name="Preview" Content="预览分支" DockPanel.Dock="Right" Background="#0B7068" Foreground="White" Margin="10,0,0,0"/>
+    <Button Name="Check" Content="保存并校验" DockPanel.Dock="Right"/>
+    <TextBlock Text="修改表单后会另存新版本，原项目保持不变。" Foreground="#4C696F" TextWrapping="Wrap"/>
+   </DockPanel>
+  </Border>
+  <Grid Margin="20">
+   <Grid.ColumnDefinitions><ColumnDefinition Width="42*"/><ColumnDefinition Width="58*"/></Grid.ColumnDefinitions>
+   <Border Background="White" CornerRadius="8" Padding="22,18" Margin="0,0,10,0">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+     <StackPanel>
+      <TextBlock Text="编辑议案" FontSize="19" FontWeight="Bold"/>
+      <Label Content="剧本模板"/>
+      <ComboBox Name="Kind" SelectedIndex="0" Padding="9,7">
+       <ComboBoxItem Content="世界地图  ·  法国粮仓，90 天" Tag="mill"/>
+       <ComboBoxItem Content="世界地图  ·  英国港口，90 天" Tag="harbor"/>
+      </ComboBox>
+      <Label Content="模组 ID"/>
+      <TextBox Name="Pack" Text="studio.grain" ToolTip="小写字母开头，可含数字、下划线，用点分段。"/>
+      <Label Content="事件标题"/>
+      <TextBox Name="Heading" Text="冬粮储备计划"/>
+      <Grid>
+       <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+       <StackPanel Margin="0,0,7,0">
+        <Label Content="触发日"/><TextBox Name="Day" Text="2" ToolTip="第几天日初检查条件，从第 1 天开始。"/>
+        <Label Content="A  ·  即时库存变化（箱）"/><TextBox Name="Grant" Text="20" ToolTip="不能为零，负数表示扣减。"/>
+       </StackPanel>
+       <StackPanel Grid.Column="1" Margin="7,0,0,0">
+        <Label Content="最低库存（箱）"/><TextBox Name="Minimum" Text="0" ToolTip="日初库存大于等于此值才会触发。"/>
+        <Label Content="B  ·  两日产量变化（基点）"/><TextBox Name="Rate" Text="5000" ToolTip="取值范围为 -10000 至 1000000。10000 表示增产 100%。"/>
+       </StackPanel>
+      </Grid>
+      <TextBlock Margin="0,18,0,0" Foreground="#526E76" TextWrapping="Wrap" LineHeight="23"
+       Text="日初库存达标时，玩家可在 A、B 中选一项。5000 基点表示增产 50%。两项都可执行才会出现议案。"/>
+     </StackPanel>
+    </ScrollViewer>
+   </Border>
+   <Border Grid.Column="1" Background="White" CornerRadius="8" Padding="22,18" Margin="10,0,0,0">
+    <DockPanel>
+     <TextBlock Name="Status" FontWeight="Bold" FontSize="19" DockPanel.Dock="Top"/>
+     <TextBlock Name="Summary" Margin="0,10,0,16" LineHeight="23" TextWrapping="Wrap" Foreground="#456268" DockPanel.Dock="Top"/>
+     <StackPanel Name="Cards" DockPanel.Dock="Top" Visibility="Collapsed">
+      <Border Padding="17,13" Background="#E5F3EF" CornerRadius="6">
+       <StackPanel>
+        <TextBlock Name="NameA" FontWeight="Bold" Foreground="#12675D"/>
+        <TextBlock Name="ResultA" Margin="0,6,0,0" FontSize="18" FontWeight="Bold"/>
+       </StackPanel>
+      </Border>
+      <Border Padding="17,13" Margin="0,10,0,16" Background="#FBF2DD" CornerRadius="6">
+       <StackPanel>
+        <TextBlock Name="NameB" FontWeight="Bold" Foreground="#92621C"/>
+        <TextBlock Name="ResultB" Margin="0,6,0,0" FontSize="18" FontWeight="Bold"/>
+       </StackPanel>
+      </Border>
+     </StackPanel>
+     <TextBox Name="Details" IsReadOnly="True" Background="#F5F8F8" BorderThickness="0" Padding="14,12"
+      Foreground="#375962" TextWrapping="Wrap" VerticalContentAlignment="Top" VerticalScrollBarVisibility="Auto"/>
+    </DockPanel>
+   </Border>
+  </Grid>
+ </DockPanel>
+</Window>

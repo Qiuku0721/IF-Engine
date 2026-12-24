@@ -1,0 +1,5 @@
+format = 3
+id = "sample.bulletin"
+version = "1.0.0"
+api_version = 1
+resources = "resources.json"

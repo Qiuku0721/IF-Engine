@@ -1,0 +1,13 @@
+{
+  "launch": {
+    "units": [
+      "demo:a_recon"
+    ],
+    "mission": {
+      "recon": "demo:sound_air"
+    },
+    "hours": 10,
+    "intensity_bp": 10000,
+    "reserve": 0
+  }
+}

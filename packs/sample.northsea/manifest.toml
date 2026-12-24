@@ -1,0 +1,9 @@
+format = 2
+id = "sample.northsea"
+version = "1.0.0"
+api_version = 1
+
+[map]
+source = "map.json"
+date = "1939-09-01"
+seed = 42

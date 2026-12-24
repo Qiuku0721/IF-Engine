@@ -1,0 +1,8 @@
+format = 3
+id = "sample.foundry"
+version = "1.0.0"
+api_version = 1
+depends = ["sample.joint@^1", "sample.service@^1", "sample.diplomacy@^1"]
+extensions = "council.json"
+definitions = "definitions.json"
+patches = "patches.json"

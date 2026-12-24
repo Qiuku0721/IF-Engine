@@ -1,0 +1,3913 @@
+{
+ "format": 1,
+ "version": "earth-v1",
+ "projection": "equirectangular",
+ "size": [
+  2048,
+  1024
+ ],
+ "wrap_x": true,
+ "geometry": {
+  "type": "rgb",
+  "file": "earth.png"
+ },
+ "features": [
+  {
+   "id": "earth:r_abw",
+   "rgb": 1,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_afg",
+   "rgb": 2,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ago",
+   "rgb": 3,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_aia",
+   "rgb": 4,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_alb",
+   "rgb": 5,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ald",
+   "rgb": 6,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_and",
+   "rgb": 7,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_are",
+   "rgb": 8,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_arg",
+   "rgb": 9,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_arm",
+   "rgb": 10,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_asm",
+   "rgb": 11,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ata",
+   "rgb": 12,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_atc",
+   "rgb": 13,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_atf",
+   "rgb": 14,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_atg",
+   "rgb": 15,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_aus",
+   "rgb": 16,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_aut",
+   "rgb": 17,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_aze",
+   "rgb": 18,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bdi",
+   "rgb": 19,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bel",
+   "rgb": 20,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ben",
+   "rgb": 21,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bfa",
+   "rgb": 22,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bgd",
+   "rgb": 23,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bgr",
+   "rgb": 24,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bhr",
+   "rgb": 25,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bhs",
+   "rgb": 26,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bih",
+   "rgb": 27,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_blm",
+   "rgb": 28,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_blr",
+   "rgb": 29,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_blz",
+   "rgb": 30,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bmu",
+   "rgb": 31,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bol",
+   "rgb": 32,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bra",
+   "rgb": 33,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_brb",
+   "rgb": 34,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_brn",
+   "rgb": 35,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_btn",
+   "rgb": 36,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_bwa",
+   "rgb": 37,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_caf",
+   "rgb": 38,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_can",
+   "rgb": 39,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_che",
+   "rgb": 40,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_chl",
+   "rgb": 41,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_chn",
+   "rgb": 42,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_civ",
+   "rgb": 43,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cmr",
+   "rgb": 44,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cod",
+   "rgb": 45,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cog",
+   "rgb": 46,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cok",
+   "rgb": 47,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_col",
+   "rgb": 48,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_com",
+   "rgb": 49,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cpv",
+   "rgb": 50,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cri",
+   "rgb": 51,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cub",
+   "rgb": 52,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cuw",
+   "rgb": 53,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cym",
+   "rgb": 54,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cyn",
+   "rgb": 55,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cyp",
+   "rgb": 56,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_cze",
+   "rgb": 57,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_deu",
+   "rgb": 58,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_dji",
+   "rgb": 59,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_dma",
+   "rgb": 60,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_dnk",
+   "rgb": 61,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_dom",
+   "rgb": 62,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_dza",
+   "rgb": 63,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ecu",
+   "rgb": 64,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_egy",
+   "rgb": 65,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_eri",
+   "rgb": 66,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_esp",
+   "rgb": 67,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_est",
+   "rgb": 68,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_eth",
+   "rgb": 69,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_fin",
+   "rgb": 70,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_fji",
+   "rgb": 71,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_flk",
+   "rgb": 72,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_fra",
+   "rgb": 73,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_fro",
+   "rgb": 74,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_fsm",
+   "rgb": 75,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gab",
+   "rgb": 76,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gbr",
+   "rgb": 77,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_geo",
+   "rgb": 78,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ggy",
+   "rgb": 79,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gha",
+   "rgb": 80,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gin",
+   "rgb": 81,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gmb",
+   "rgb": 82,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gnb",
+   "rgb": 83,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gnq",
+   "rgb": 84,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_grc",
+   "rgb": 85,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_grd",
+   "rgb": 86,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_grl",
+   "rgb": 87,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gtm",
+   "rgb": 88,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_gum",
+   "rgb": 89,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_guy",
+   "rgb": 90,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_hkg",
+   "rgb": 91,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_hmd",
+   "rgb": 92,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_hnd",
+   "rgb": 93,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_hrv",
+   "rgb": 94,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_hti",
+   "rgb": 95,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_hun",
+   "rgb": 96,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_idn",
+   "rgb": 97,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_imn",
+   "rgb": 98,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ind",
+   "rgb": 99,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ioa",
+   "rgb": 100,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_iot",
+   "rgb": 101,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_irl",
+   "rgb": 102,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_irn",
+   "rgb": 103,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_irq",
+   "rgb": 104,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_isl",
+   "rgb": 105,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_isr",
+   "rgb": 106,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ita",
+   "rgb": 107,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_jam",
+   "rgb": 108,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_jey",
+   "rgb": 109,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_jor",
+   "rgb": 110,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_jpn",
+   "rgb": 111,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kas",
+   "rgb": 112,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kaz",
+   "rgb": 113,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ken",
+   "rgb": 114,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kgz",
+   "rgb": 115,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_khm",
+   "rgb": 116,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kir",
+   "rgb": 117,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kna",
+   "rgb": 118,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kor",
+   "rgb": 119,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kos",
+   "rgb": 120,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_kwt",
+   "rgb": 121,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lao",
+   "rgb": 122,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lbn",
+   "rgb": 123,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lbr",
+   "rgb": 124,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lby",
+   "rgb": 125,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lca",
+   "rgb": 126,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lie",
+   "rgb": 127,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lka",
+   "rgb": 128,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lso",
+   "rgb": 129,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ltu",
+   "rgb": 130,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lux",
+   "rgb": 131,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_lva",
+   "rgb": 132,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mac",
+   "rgb": 133,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_maf",
+   "rgb": 134,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mar",
+   "rgb": 135,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mco",
+   "rgb": 136,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mda",
+   "rgb": 137,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mdg",
+   "rgb": 138,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mdv",
+   "rgb": 139,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mex",
+   "rgb": 140,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mhl",
+   "rgb": 141,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mkd",
+   "rgb": 142,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mli",
+   "rgb": 143,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mlt",
+   "rgb": 144,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mmr",
+   "rgb": 145,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mne",
+   "rgb": 146,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mng",
+   "rgb": 147,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mnp",
+   "rgb": 148,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_moz",
+   "rgb": 149,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mrt",
+   "rgb": 150,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_msr",
+   "rgb": 151,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mus",
+   "rgb": 152,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mwi",
+   "rgb": 153,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_mys",
+   "rgb": 154,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nam",
+   "rgb": 155,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ncl",
+   "rgb": 156,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ner",
+   "rgb": 157,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nfk",
+   "rgb": 158,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nga",
+   "rgb": 159,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nic",
+   "rgb": 160,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_niu",
+   "rgb": 161,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nld",
+   "rgb": 162,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nor",
+   "rgb": 163,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_npl",
+   "rgb": 164,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nru",
+   "rgb": 165,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_nzl",
+   "rgb": 166,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_omn",
+   "rgb": 167,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_pak",
+   "rgb": 168,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_pan",
+   "rgb": 169,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_pcn",
+   "rgb": 170,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_per",
+   "rgb": 171,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_phl",
+   "rgb": 172,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_plw",
+   "rgb": 173,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_png",
+   "rgb": 174,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_pol",
+   "rgb": 175,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_pri",
+   "rgb": 176,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_prk",
+   "rgb": 177,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_prt",
+   "rgb": 178,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_pry",
+   "rgb": 179,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_psx",
+   "rgb": 180,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_pyf",
+   "rgb": 181,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_qat",
+   "rgb": 182,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_rou",
+   "rgb": 183,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_rus",
+   "rgb": 184,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_rwa",
+   "rgb": 185,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sah",
+   "rgb": 186,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sau",
+   "rgb": 187,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sdn",
+   "rgb": 188,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sds",
+   "rgb": 189,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sen",
+   "rgb": 190,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sgp",
+   "rgb": 191,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sgs",
+   "rgb": 192,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_shn",
+   "rgb": 193,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_slb",
+   "rgb": 194,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sle",
+   "rgb": 195,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_slv",
+   "rgb": 196,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_smr",
+   "rgb": 197,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sol",
+   "rgb": 198,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_som",
+   "rgb": 199,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_spm",
+   "rgb": 200,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_srb",
+   "rgb": 201,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_stp",
+   "rgb": 202,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sur",
+   "rgb": 203,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_svk",
+   "rgb": 204,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_svn",
+   "rgb": 205,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_swe",
+   "rgb": 206,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_swz",
+   "rgb": 207,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_sxm",
+   "rgb": 208,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_syc",
+   "rgb": 209,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_syr",
+   "rgb": 210,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tca",
+   "rgb": 211,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tcd",
+   "rgb": 212,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tgo",
+   "rgb": 213,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tha",
+   "rgb": 214,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tjk",
+   "rgb": 215,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tkm",
+   "rgb": 216,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tls",
+   "rgb": 217,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ton",
+   "rgb": 218,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tto",
+   "rgb": 219,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tun",
+   "rgb": 220,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tur",
+   "rgb": 221,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tuv",
+   "rgb": 222,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_twn",
+   "rgb": 223,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_tza",
+   "rgb": 224,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_uga",
+   "rgb": 225,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ukr",
+   "rgb": 226,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ury",
+   "rgb": 227,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_usa",
+   "rgb": 228,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_uzb",
+   "rgb": 229,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_vat",
+   "rgb": 230,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_vct",
+   "rgb": 231,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_ven",
+   "rgb": 232,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_vgb",
+   "rgb": 233,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_vir",
+   "rgb": 234,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_vnm",
+   "rgb": 235,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_vut",
+   "rgb": 236,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_wlf",
+   "rgb": 237,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_wsm",
+   "rgb": 238,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_yem",
+   "rgb": 239,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_zaf",
+   "rgb": 240,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_zmb",
+   "rgb": 241,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:r_zwe",
+   "rgb": 242,
+   "kind": "land",
+   "terrain": "generic",
+   "multipart": true
+  },
+  {
+   "id": "earth:ocean",
+   "rgb": 255,
+   "kind": "sea",
+   "terrain": "sea",
+   "multipart": true
+  }
+ ],
+ "exclude": [],
+ "crossings": [],
+ "sources": {
+  "ne": {
+   "reference": "Natural Earth 1:50m Admin 0 countries",
+   "locator": "ne50.json 3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+   "license": "Public domain",
+   "precision": "2048 x 1024, generalized",
+   "confidence": "modern reference only",
+   "review": "draft"
+  }
+ },
+ "cartographic_notes": [
+  "现代地理示意，非历史边界。小于一格的区域以单格代示。",
+  "单格示意 aia,atc,blm,bmu,cok,cym,ioa,iot,jey,kna,lie,mac,maf,mco,mlt,msr,nru,pcn,shn,smr,sxm,tca,vat,vgb,wlf"
+ ],
+ "anchors": [
+  {
+   "id": "earth:p_abw",
+   "region": "earth:r_abw",
+   "anchor": [
+    625,
+    440
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_afg",
+   "region": "earth:r_afg",
+   "anchor": [
+    1402,
+    318
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ago",
+   "region": "earth:r_ago",
+   "anchor": [
+    1126,
+    581
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_aia",
+   "region": "earth:r_aia",
+   "anchor": [
+    665,
+    408
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_alb",
+   "region": "earth:r_alb",
+   "anchor": [
+    1138,
+    281
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ald",
+   "region": "earth:r_ald",
+   "anchor": [
+    1137,
+    169
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_and",
+   "region": "earth:r_and",
+   "anchor": [
+    1032,
+    270
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_are",
+   "region": "earth:r_are",
+   "anchor": [
+    1334,
+    379
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_arg",
+   "region": "earth:r_arg",
+   "anchor": [
+    659,
+    703
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_arm",
+   "region": "earth:r_arm",
+   "anchor": [
+    1279,
+    282
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_asm",
+   "region": "earth:r_asm",
+   "anchor": [
+    52,
+    593
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ata",
+   "region": "earth:r_ata",
+   "anchor": [
+    1228,
+    966
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_atc",
+   "region": "earth:r_atc",
+   "anchor": [
+    1727,
+    582
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_atf",
+   "region": "earth:r_atf",
+   "anchor": [
+    1417,
+    792
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_atg",
+   "region": "earth:r_atg",
+   "anchor": [
+    672,
+    414
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_aus",
+   "region": "earth:r_aus",
+   "anchor": [
+    1787,
+    649
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_aut",
+   "region": "earth:r_aut",
+   "anchor": [
+    1104,
+    242
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_aze",
+   "region": "earth:r_aze",
+   "anchor": [
+    1293,
+    282
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bdi",
+   "region": "earth:r_bdi",
+   "anchor": [
+    1194,
+    531
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bel",
+   "region": "earth:r_bel",
+   "anchor": [
+    1051,
+    223
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ben",
+   "region": "earth:r_ben",
+   "anchor": [
+    1037,
+    453
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bfa",
+   "region": "earth:r_bfa",
+   "anchor": [
+    1016,
+    440
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bgd",
+   "region": "earth:r_bgd",
+   "anchor": [
+    1534,
+    374
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bgr",
+   "region": "earth:r_bgr",
+   "anchor": [
+    1167,
+    270
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bhr",
+   "region": "earth:r_bhr",
+   "anchor": [
+    1311,
+    364
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bhs",
+   "region": "earth:r_bhs",
+   "anchor": [
+    585,
+    361
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bih",
+   "region": "earth:r_bih",
+   "anchor": [
+    1127,
+    261
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_blm",
+   "region": "earth:r_blm",
+   "anchor": [
+    666,
+    410
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_blr",
+   "region": "earth:r_blr",
+   "anchor": [
+    1186,
+    206
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_blz",
+   "region": "earth:r_blz",
+   "anchor": [
+    519,
+    414
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bmu",
+   "region": "earth:r_bmu",
+   "anchor": [
+    655,
+    328
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bol",
+   "region": "earth:r_bol",
+   "anchor": [
+    657,
+    607
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bra",
+   "region": "earth:r_bra",
+   "anchor": [
+    742,
+    581
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_brb",
+   "region": "earth:r_brb",
+   "anchor": [
+    685,
+    437
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_brn",
+   "region": "earth:r_brn",
+   "anchor": [
+    1676,
+    487
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_btn",
+   "region": "earth:r_btn",
+   "anchor": [
+    1536,
+    355
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_bwa",
+   "region": "earth:r_bwa",
+   "anchor": [
+    1162,
+    638
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_caf",
+   "region": "earth:r_caf",
+   "anchor": [
+    1143,
+    472
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_can",
+   "region": "earth:r_can",
+   "anchor": [
+    444,
+    169
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_che",
+   "region": "earth:r_che",
+   "anchor": [
+    1066,
+    246
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_chl",
+   "region": "earth:r_chl",
+   "anchor": [
+    613,
+    729
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_chn",
+   "region": "earth:r_chn",
+   "anchor": [
+    1629,
+    327
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_civ",
+   "region": "earth:r_civ",
+   "anchor": [
+    992,
+    469
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cmr",
+   "region": "earth:r_cmr",
+   "anchor": [
+    1095,
+    486
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cod",
+   "region": "earth:r_cod",
+   "anchor": [
+    1157,
+    523
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cog",
+   "region": "earth:r_cog",
+   "anchor": [
+    1114,
+    511
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cok",
+   "region": "earth:r_cok",
+   "anchor": [
+    114,
+    632
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_col",
+   "region": "earth:r_col",
+   "anchor": [
+    608,
+    493
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_com",
+   "region": "earth:r_com",
+   "anchor": [
+    1270,
+    578
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cpv",
+   "region": "earth:r_cpv",
+   "anchor": [
+    890,
+    426
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cri",
+   "region": "earth:r_cri",
+   "anchor": [
+    546,
+    455
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cub",
+   "region": "earth:r_cub",
+   "anchor": [
+    580,
+    391
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cuw",
+   "region": "earth:r_cuw",
+   "anchor": [
+    631,
+    442
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cym",
+   "region": "earth:r_cym",
+   "anchor": [
+    561,
+    402
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cyn",
+   "region": "earth:r_cyn",
+   "anchor": [
+    1216,
+    311
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cyp",
+   "region": "earth:r_cyp",
+   "anchor": [
+    1212,
+    313
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_cze",
+   "region": "earth:r_cze",
+   "anchor": [
+    1111,
+    228
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_deu",
+   "region": "earth:r_deu",
+   "anchor": [
+    1079,
+    222
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_dji",
+   "region": "earth:r_dji",
+   "anchor": [
+    1266,
+    444
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_dma",
+   "region": "earth:r_dma",
+   "anchor": [
+    675,
+    424
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_dnk",
+   "region": "earth:r_dnk",
+   "anchor": [
+    1075,
+    194
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_dom",
+   "region": "earth:r_dom",
+   "anchor": [
+    622,
+    403
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_dza",
+   "region": "earth:r_dza",
+   "anchor": [
+    1040,
+    356
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ecu",
+   "region": "earth:r_ecu",
+   "anchor": [
+    579,
+    519
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_egy",
+   "region": "earth:r_egy",
+   "anchor": [
+    1192,
+    363
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_eri",
+   "region": "earth:r_eri",
+   "anchor": [
+    1242,
+    422
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_esp",
+   "region": "earth:r_esp",
+   "anchor": [
+    1004,
+    284
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_est",
+   "region": "earth:r_est",
+   "anchor": [
+    1171,
+    178
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_eth",
+   "region": "earth:r_eth",
+   "anchor": [
+    1246,
+    466
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_fin",
+   "region": "earth:r_fin",
+   "anchor": [
+    1179,
+    152
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_fji",
+   "region": "earth:r_fji",
+   "anchor": [
+    2036,
+    613
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_flk",
+   "region": "earth:r_flk",
+   "anchor": [
+    690,
+    806
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_fra",
+   "region": "earth:r_fra",
+   "anchor": [
+    1039,
+    246
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_fro",
+   "region": "earth:r_fro",
+   "anchor": [
+    984,
+    158
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_fsm",
+   "region": "earth:r_fsm",
+   "anchor": [
+    1924,
+    472
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gab",
+   "region": "earth:r_gab",
+   "anchor": [
+    1091,
+    514
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gbr",
+   "region": "earth:r_gbr",
+   "anchor": [
+    1012,
+    203
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_geo",
+   "region": "earth:r_geo",
+   "anchor": [
+    1273,
+    274
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ggy",
+   "region": "earth:r_ggy",
+   "anchor": [
+    1009,
+    230
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gha",
+   "region": "earth:r_gha",
+   "anchor": [
+    1018,
+    468
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gin",
+   "region": "earth:r_gin",
+   "anchor": [
+    967,
+    452
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gmb",
+   "region": "earth:r_gmb",
+   "anchor": [
+    939,
+    434
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gnb",
+   "region": "earth:r_gnb",
+   "anchor": [
+    941,
+    443
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gnq",
+   "region": "earth:r_gnq",
+   "anchor": [
+    1079,
+    501
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_grc",
+   "region": "earth:r_grc",
+   "anchor": [
+    1148,
+    287
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_grd",
+   "region": "earth:r_grd",
+   "anchor": [
+    673,
+    442
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_grl",
+   "region": "earth:r_grl",
+   "anchor": [
+    800,
+    89
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gtm",
+   "region": "earth:r_gtm",
+   "anchor": [
+    509,
+    427
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_gum",
+   "region": "earth:r_gum",
+   "anchor": [
+    1847,
+    435
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_guy",
+   "region": "earth:r_guy",
+   "anchor": [
+    689,
+    483
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_hkg",
+   "region": "earth:r_hkg",
+   "anchor": [
+    1673,
+    384
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_hmd",
+   "region": "earth:r_hmd",
+   "anchor": [
+    1442,
+    814
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_hnd",
+   "region": "earth:r_hnd",
+   "anchor": [
+    530,
+    428
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_hrv",
+   "region": "earth:r_hrv",
+   "anchor": [
+    1117,
+    251
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_hti",
+   "region": "earth:r_hti",
+   "anchor": [
+    613,
+    402
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_hun",
+   "region": "earth:r_hun",
+   "anchor": [
+    1135,
+    244
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_idn",
+   "region": "earth:r_idn",
+   "anchor": [
+    1604,
+    517
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_imn",
+   "region": "earth:r_imn",
+   "anchor": [
+    998,
+    203
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ind",
+   "region": "earth:r_ind",
+   "anchor": [
+    1475,
+    383
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ioa",
+   "region": "earth:r_ioa",
+   "anchor": [
+    1625,
+    571
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_iot",
+   "region": "earth:r_iot",
+   "anchor": [
+    1429,
+    547
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_irl",
+   "region": "earth:r_irl",
+   "anchor": [
+    980,
+    210
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_irn",
+   "region": "earth:r_irn",
+   "anchor": [
+    1336,
+    329
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_irq",
+   "region": "earth:r_irq",
+   "anchor": [
+    1270,
+    324
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_isl",
+   "region": "earth:r_isl",
+   "anchor": [
+    918,
+    143
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_isr",
+   "region": "earth:r_isr",
+   "anchor": [
+    1222,
+    336
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ita",
+   "region": "earth:r_ita",
+   "anchor": [
+    1087,
+    258
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_jam",
+   "region": "earth:r_jam",
+   "anchor": [
+    584,
+    409
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_jey",
+   "region": "earth:r_jey",
+   "anchor": [
+    1012,
+    231
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_jor",
+   "region": "earth:r_jor",
+   "anchor": [
+    1231,
+    337
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_jpn",
+   "region": "earth:r_jpn",
+   "anchor": [
+    1812,
+    306
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kas",
+   "region": "earth:r_kas",
+   "anchor": [
+    1463,
+    311
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kaz",
+   "region": "earth:r_kaz",
+   "anchor": [
+    1415,
+    233
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ken",
+   "region": "earth:r_ken",
+   "anchor": [
+    1240,
+    509
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kgz",
+   "region": "earth:r_kgz",
+   "anchor": [
+    1448,
+    275
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_khm",
+   "region": "earth:r_khm",
+   "anchor": [
+    1619,
+    440
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kir",
+   "region": "earth:r_kir",
+   "anchor": [
+    128,
+    501
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kna",
+   "region": "earth:r_kna",
+   "anchor": [
+    666,
+    413
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kor",
+   "region": "earth:r_kor",
+   "anchor": [
+    1753,
+    305
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kos",
+   "region": "earth:r_kos",
+   "anchor": [
+    1143,
+    270
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_kwt",
+   "region": "earth:r_kwt",
+   "anchor": [
+    1293,
+    345
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lao",
+   "region": "earth:r_lao",
+   "anchor": [
+    1607,
+    401
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lbn",
+   "region": "earth:r_lbn",
+   "anchor": [
+    1229,
+    318
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lbr",
+   "region": "earth:r_lbr",
+   "anchor": [
+    970,
+    475
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lby",
+   "region": "earth:r_lby",
+   "anchor": [
+    1126,
+    360
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lca",
+   "region": "earth:r_lca",
+   "anchor": [
+    677,
+    433
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lie",
+   "region": "earth:r_lie",
+   "anchor": [
+    1078,
+    243
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lka",
+   "region": "earth:r_lka",
+   "anchor": [
+    1483,
+    469
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lso",
+   "region": "earth:r_lso",
+   "anchor": [
+    1185,
+    680
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ltu",
+   "region": "earth:r_ltu",
+   "anchor": [
+    1161,
+    199
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lux",
+   "region": "earth:r_lux",
+   "anchor": [
+    1059,
+    229
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_lva",
+   "region": "earth:r_lva",
+   "anchor": [
+    1169,
+    187
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mac",
+   "region": "earth:r_mac",
+   "anchor": [
+    1670,
+    386
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_maf",
+   "region": "earth:r_maf",
+   "anchor": [
+    665,
+    409
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mar",
+   "region": "earth:r_mar",
+   "anchor": [
+    983,
+    332
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mco",
+   "region": "earth:r_mco",
+   "anchor": [
+    1066,
+    263
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mda",
+   "region": "earth:r_mda",
+   "anchor": [
+    1186,
+    242
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mdg",
+   "region": "earth:r_mdg",
+   "anchor": [
+    1290,
+    618
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mdv",
+   "region": "earth:r_mdv",
+   "anchor": [
+    1441,
+    493
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mex",
+   "region": "earth:r_mex",
+   "anchor": [
+    442,
+    376
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mhl",
+   "region": "earth:r_mhl",
+   "anchor": [
+    1997,
+    471
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mkd",
+   "region": "earth:r_mkd",
+   "anchor": [
+    1147,
+    276
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mli",
+   "region": "earth:r_mli",
+   "anchor": [
+    1012,
+    406
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mlt",
+   "region": "earth:r_mlt",
+   "anchor": [
+    1106,
+    307
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mmr",
+   "region": "earth:r_mmr",
+   "anchor": [
+    1569,
+    389
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mne",
+   "region": "earth:r_mne",
+   "anchor": [
+    1133,
+    268
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mng",
+   "region": "earth:r_mng",
+   "anchor": [
+    1617,
+    250
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mnp",
+   "region": "earth:r_mnp",
+   "anchor": [
+    1852,
+    426
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_moz",
+   "region": "earth:r_moz",
+   "anchor": [
+    1239,
+    591
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mrt",
+   "region": "earth:r_mrt",
+   "anchor": [
+    969,
+    401
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_msr",
+   "region": "earth:r_msr",
+   "anchor": [
+    670,
+    416
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mus",
+   "region": "earth:r_mus",
+   "anchor": [
+    1351,
+    627
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mwi",
+   "region": "earth:r_mwi",
+   "anchor": [
+    1215,
+    588
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_mys",
+   "region": "earth:r_mys",
+   "anchor": [
+    1672,
+    498
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nam",
+   "region": "earth:r_nam",
+   "anchor": [
+    1121,
+    629
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ncl",
+   "region": "earth:r_ncl",
+   "anchor": [
+    1963,
+    632
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ner",
+   "region": "earth:r_ner",
+   "anchor": [
+    1078,
+    413
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nfk",
+   "region": "earth:r_nfk",
+   "anchor": [
+    1979,
+    677
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nga",
+   "region": "earth:r_nga",
+   "anchor": [
+    1067,
+    458
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nic",
+   "region": "earth:r_nic",
+   "anchor": [
+    540,
+    440
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_niu",
+   "region": "earth:r_niu",
+   "anchor": [
+    57,
+    620
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nld",
+   "region": "earth:r_nld",
+   "anchor": [
+    1056,
+    214
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nor",
+   "region": "earth:r_nor",
+   "anchor": [
+    1079,
+    163
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_npl",
+   "region": "earth:r_npl",
+   "anchor": [
+    1500,
+    351
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nru",
+   "region": "earth:r_nru",
+   "anchor": [
+    1973,
+    514
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_nzl",
+   "region": "earth:r_nzl",
+   "anchor": [
+    2007,
+    742
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_omn",
+   "region": "earth:r_omn",
+   "anchor": [
+    1350,
+    386
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_pak",
+   "region": "earth:r_pak",
+   "anchor": [
+    1414,
+    345
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_pan",
+   "region": "earth:r_pan",
+   "anchor": [
+    567,
+    462
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_pcn",
+   "region": "earth:r_pcn",
+   "anchor": [
+    294,
+    650
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_per",
+   "region": "earth:r_per",
+   "anchor": [
+    609,
+    586
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_phl",
+   "region": "earth:r_phl",
+   "anchor": [
+    1721,
+    448
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_plw",
+   "region": "earth:r_plw",
+   "anchor": [
+    1789,
+    469
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_png",
+   "region": "earth:r_png",
+   "anchor": [
+    1843,
+    544
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_pol",
+   "region": "earth:r_pol",
+   "anchor": [
+    1135,
+    216
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_pri",
+   "region": "earth:r_pri",
+   "anchor": [
+    646,
+    408
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_prk",
+   "region": "earth:r_prk",
+   "anchor": [
+    1743,
+    285
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_prt",
+   "region": "earth:r_prt",
+   "anchor": [
+    977,
+    287
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_pry",
+   "region": "earth:r_pry",
+   "anchor": [
+    682,
+    635
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_psx",
+   "region": "earth:r_psx",
+   "anchor": [
+    1225,
+    330
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_pyf",
+   "region": "earth:r_pyf",
+   "anchor": [
+    174,
+    612
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_qat",
+   "region": "earth:r_qat",
+   "anchor": [
+    1315,
+    368
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_rou",
+   "region": "earth:r_rou",
+   "anchor": [
+    1166,
+    252
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_rus",
+   "region": "earth:r_rus",
+   "anchor": [
+    1278,
+    181
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_rwa",
+   "region": "earth:r_rwa",
+   "anchor": [
+    1195,
+    523
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sah",
+   "region": "earth:r_sah",
+   "anchor": [
+    952,
+    376
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sau",
+   "region": "earth:r_sau",
+   "anchor": [
+    1278,
+    377
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sdn",
+   "region": "earth:r_sdn",
+   "anchor": [
+    1190,
+    419
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sds",
+   "region": "earth:r_sds",
+   "anchor": [
+    1197,
+    471
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sen",
+   "region": "earth:r_sen",
+   "anchor": [
+    940,
+    426
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sgp",
+   "region": "earth:r_sgp",
+   "anchor": [
+    1614,
+    504
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sgs",
+   "region": "earth:r_sgs",
+   "anchor": [
+    819,
+    823
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_shn",
+   "region": "earth:r_shn",
+   "anchor": [
+    991,
+    602
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_slb",
+   "region": "earth:r_slb",
+   "anchor": [
+    1930,
+    558
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sle",
+   "region": "earth:r_sle",
+   "anchor": [
+    957,
+    463
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_slv",
+   "region": "earth:r_slv",
+   "anchor": [
+    518,
+    434
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_smr",
+   "region": "earth:r_smr",
+   "anchor": [
+    1094,
+    262
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sol",
+   "region": "earth:r_sol",
+   "anchor": [
+    1290,
+    458
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_som",
+   "region": "earth:r_som",
+   "anchor": [
+    1281,
+    492
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_spm",
+   "region": "earth:r_spm",
+   "anchor": [
+    703,
+    244
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_srb",
+   "region": "earth:r_srb",
+   "anchor": [
+    1142,
+    261
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_stp",
+   "region": "earth:r_stp",
+   "anchor": [
+    1061,
+    510
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sur",
+   "region": "earth:r_sur",
+   "anchor": [
+    706,
+    488
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_svk",
+   "region": "earth:r_svk",
+   "anchor": [
+    1132,
+    235
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_svn",
+   "region": "earth:r_svn",
+   "anchor": [
+    1109,
+    250
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_swe",
+   "region": "earth:r_swe",
+   "anchor": [
+    1132,
+    137
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_swz",
+   "region": "earth:r_swz",
+   "anchor": [
+    1203,
+    663
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_sxm",
+   "region": "earth:r_sxm",
+   "anchor": [
+    666,
+    409
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_syc",
+   "region": "earth:r_syc",
+   "anchor": [
+    1339,
+    538
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_syr",
+   "region": "earth:r_syr",
+   "anchor": [
+    1242,
+    313
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tca",
+   "region": "earth:r_tca",
+   "anchor": [
+    615,
+    387
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tcd",
+   "region": "earth:r_tcd",
+   "anchor": [
+    1130,
+    426
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tgo",
+   "region": "earth:r_tgo",
+   "anchor": [
+    1030,
+    462
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tha",
+   "region": "earth:r_tha",
+   "anchor": [
+    1599,
+    424
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tjk",
+   "region": "earth:r_tjk",
+   "anchor": [
+    1437,
+    295
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tkm",
+   "region": "earth:r_tkm",
+   "anchor": [
+    1358,
+    285
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tls",
+   "region": "earth:r_tls",
+   "anchor": [
+    1740,
+    562
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ton",
+   "region": "earth:r_ton",
+   "anchor": [
+    27,
+    632
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tto",
+   "region": "earth:r_tto",
+   "anchor": [
+    676,
+    450
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tun",
+   "region": "earth:r_tun",
+   "anchor": [
+    1075,
+    320
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tur",
+   "region": "earth:r_tur",
+   "anchor": [
+    1220,
+    288
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tuv",
+   "region": "earth:r_tuv",
+   "anchor": [
+    2043,
+    560
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_twn",
+   "region": "earth:r_twn",
+   "anchor": [
+    1712,
+    377
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_tza",
+   "region": "earth:r_tza",
+   "anchor": [
+    1223,
+    546
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_uga",
+   "region": "earth:r_uga",
+   "anchor": [
+    1211,
+    501
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ukr",
+   "region": "earth:r_ukr",
+   "anchor": [
+    1207,
+    229
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ury",
+   "region": "earth:r_ury",
+   "anchor": [
+    706,
+    700
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_usa",
+   "region": "earth:r_usa",
+   "anchor": [
+    469,
+    287
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_uzb",
+   "region": "earth:r_uzb",
+   "anchor": [
+    1388,
+    275
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_vat",
+   "region": "earth:r_vat",
+   "anchor": [
+    1094,
+    273
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_vct",
+   "region": "earth:r_vct",
+   "anchor": [
+    675,
+    436
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_ven",
+   "region": "earth:r_ven",
+   "anchor": [
+    657,
+    471
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_vgb",
+   "region": "earth:r_vgb",
+   "anchor": [
+    656,
+    407
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_vir",
+   "region": "earth:r_vir",
+   "anchor": [
+    654,
+    407
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_vnm",
+   "region": "earth:r_vnm",
+   "anchor": [
+    1624,
+    388
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_vut",
+   "region": "earth:r_vut",
+   "anchor": [
+    1974,
+    599
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_wlf",
+   "region": "earth:r_wlf",
+   "anchor": [
+    10,
+    593
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_wsm",
+   "region": "earth:r_wsm",
+   "anchor": [
+    43,
+    589
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_yem",
+   "region": "earth:r_yem",
+   "anchor": [
+    1285,
+    425
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_zaf",
+   "region": "earth:r_zaf",
+   "anchor": [
+    1159,
+    681
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_zmb",
+   "region": "earth:r_zmb",
+   "anchor": [
+    1174,
+    595
+   ],
+   "port": null
+  },
+  {
+   "id": "earth:p_zwe",
+   "region": "earth:r_zwe",
+   "anchor": [
+    1194,
+    620
+   ],
+   "port": null
+  }
+ ]
+}

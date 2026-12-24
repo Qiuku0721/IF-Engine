@@ -1,0 +1,110 @@
+{
+  "roster": {
+    "units": [
+      {
+        "id": "relief:guard",
+        "region": "earth:r_fra",
+        "personnel": 1000,
+        "equipment": 50
+      },
+      {
+        "id": "relief:reserve",
+        "region": "earth:r_deu",
+        "personnel": 1000,
+        "equipment": 50
+      }
+    ],
+    "army": {
+      "templates": {
+        "relief:line": {
+          "name": "步兵师",
+          "formation": "division",
+          "branch": "infantry",
+          "components": [
+            {
+              "role": "主力",
+              "personnel": 3240,
+              "equipment": 162
+            },
+            {
+              "role": "支援",
+              "personnel": 360,
+              "equipment": 18
+            }
+          ],
+          "speed_kmh": 4,
+          "countries": [],
+          "until": "2100-01-01",
+          "from": "1939-01-01"
+        }
+      },
+      "postings": {
+        "relief:guard": {
+          "name": "北堤警备旅",
+          "template": "relief:line",
+          "hq": null,
+          "reserve": false,
+          "organization_bp": 9000,
+          "experience_bp": 4000
+        },
+        "relief:reserve": {
+          "name": "工场守备旅",
+          "template": "relief:line",
+          "hq": null,
+          "reserve": false,
+          "organization_bp": 9000,
+          "experience_bp": 4000
+        }
+      },
+      "commands": {},
+      "default_km": 36,
+      "roads": [],
+      "open_crossings": {}
+    }
+  },
+  "rules": {
+    "date": "2048-03-01",
+    "sides": [
+      "tide:north",
+      "tide:south"
+    ],
+    "start_tick": 0,
+    "end_tick": 336,
+    "profiles": {
+      "relief:line": {
+        "fire": 520,
+        "defense": 160,
+        "idle": [
+          0,
+          0,
+          0
+        ],
+        "travel": [
+          0,
+          0,
+          0
+        ],
+        "fight": [
+          24,
+          72,
+          0
+        ],
+        "carry": [
+          48,
+          120,
+          0
+        ]
+      }
+    },
+    "ground": {
+      "generic": {
+        "capacity": 10000,
+        "fire_bp": 10000,
+        "defense_bp": 10000
+      }
+    },
+    "depots": {},
+    "delivery_limit": 100,
+    "occupation_output_bp": 5000
+  }
+}

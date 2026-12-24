@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "description": "合成拓扑测试。仅用于像素与逻辑关系校验，不对应真实地点或历史边界。",
+  "size": [12, 6],
+  "wrap_x": true,
+  "rgb_image": "map-case.png",
+  "pixels": [
+    "............",
+    "AABBB~~~~~CC",
+    "AABBB~~I~~CC",
+    "AABBB~~~~~CC",
+    "~~DD~~~~~~~~",
+    "............"
+  ],
+  "palette": {
+    ".": {"rgb": "000000", "kind": "background"},
+    "~": {"rgb": "0110F0", "kind": "water", "id": "demo:bay"},
+    "A": {"rgb": "A80109", "kind": "land", "id": "demo:west"},
+    "B": {"rgb": "180BA0", "kind": "land", "id": "demo:central"},
+    "C": {"rgb": "00C10C", "kind": "land", "id": "demo:east"},
+    "D": {"rgb": "080D5D", "kind": "land", "id": "demo:south"},
+    "I": {"rgb": "7E00FF", "kind": "land", "id": "demo:island"}
+  },
+  "connections": [{"a":"B","b":"I","kind":"crossing"}],
+  "transport": [{"from":"B","to":"I"}],
+  "states": [
+    {"date":"1939-09-01","owner":"AABBA","controller":"AABBA","name_B":"中湾"},
+    {"date":"1940-07-01","owner":"AABBA","controller":"ABBBA","name_B":"中湾港"}
+  ],
+  "land_order": "ABCDI",
+  "checks": {
+    "shared_sides_wrap": {"AB":3,"AC":3,"BD":2},
+    "shared_sides_flat": {"AB":3,"BD":2},
+    "legal_borders": [["BD","AC"],["BD","AC"]],
+    "control_borders": [["BD","AC"],["AB","AC"]],
+    "picks_wrap": [[-0.1,1,"C"],[12,1,"A"],[1.999,2,"A"],[2,2,"B"],[7.5,2.5,"I"],[7.5,3,"~"],[1,0,"."],[0,-0.01,null],[1,6,null]],
+    "picks_flat": [[-0.1,1,null],[12,1,null],[11.99,1,"C"],[1.5,0.999,"."]]
+  }
+}

@@ -1,0 +1,16 @@
+format = 3
+id = "world.relief"
+version = "1.0.0"
+api_version = 1
+depends = []
+
+extensions = "campaign.json"
+
+battle = "battle.json"
+diplomacy = "diplomacy.json"
+
+[map]
+source = "earth-v1"
+date = "2048-03-01"
+seed = 84
+opening = "opening.json"

@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "世界模型日结算对照用例 v1",
+  "description": "本格式仅用于单资源设计验证。引用、唯一性和跨字段关系见 world-model.md。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema","format","scenario","commands","expected"],
+  "properties": {
+    "$schema": {"type":"string"},
+    "format": {"const":1},
+    "scenario": {"$ref":"#/$defs/scenario"},
+    "commands": {"type":"array","items":{"$ref":"#/$defs/command"},"minItems":0},
+    "expected": {"type":"array","items":{"$ref":"#/$defs/result"},"minItems":1}
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*:[a-z][a-z0-9_]*$",
+      "maxLength": 128
+    },
+    "qty": {"type":"integer","minimum":0,"maximum":9007199254740991},
+    "region": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","pick","owner","controller","repair_bp"],
+      "properties": {
+        "id": {"$ref":"#/$defs/id"},
+        "pick": {"type":"integer","minimum":1,"maximum":16777215},
+        "owner": {"$ref":"#/$defs/id"},
+        "controller": {"$ref":"#/$defs/id"},
+        "repair_bp": {"type":"integer","minimum":0,"maximum":10000}
+      }
+    },
+    "lane": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from","to","resource","capacity","max_capacity","travel_days"],
+      "properties": {
+        "from": {"$ref":"#/$defs/id"},
+        "to": {"$ref":"#/$defs/id"},
+        "resource": {"$ref":"#/$defs/id"},
+        "capacity": {"$ref":"#/$defs/qty"},
+        "max_capacity": {"type":"integer","minimum":1,"maximum":9007199254740991},
+        "travel_days": {"type":"integer","minimum":1,"maximum":1000000}
+      }
+    },
+    "cell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["region","resource","opening","base_output","daily_need"],
+      "properties": {
+        "region": {"$ref":"#/$defs/id"},
+        "resource": {"$ref":"#/$defs/id"},
+        "opening": {"$ref":"#/$defs/qty"},
+        "base_output": {"$ref":"#/$defs/qty"},
+        "daily_need": {"$ref":"#/$defs/qty"}
+      }
+    },
+    "contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","supplier","recipient","from","to","resource","quantity","priority","due_day"],
+      "properties": {
+        "id": {"$ref":"#/$defs/id"},
+        "supplier": {"$ref":"#/$defs/id"},
+        "recipient": {"$ref":"#/$defs/id"},
+        "from": {"$ref":"#/$defs/id"},
+        "to": {"$ref":"#/$defs/id"},
+        "resource": {"$ref":"#/$defs/id"},
+        "quantity": {"type":"integer","minimum":1,"maximum":9007199254740991},
+        "priority": {"type":"integer","minimum":0,"maximum":255},
+        "due_day": {"type":"integer","minimum":1,"maximum":1000000}
+      }
+    },
+    "modifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","phase","target","when","modifier"],
+      "properties": {
+        "id": {"$ref":"#/$defs/id"},
+        "phase": {"const":"production.plan"},
+        "target": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["resource"],
+          "properties": {"resource":{"$ref":"#/$defs/id"}}
+        },
+        "when": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["campaign_day"],
+          "properties": {
+            "campaign_day": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["min","max"],
+              "properties": {
+                "min": {"type":"integer","minimum":1,"maximum":1000000},
+                "max": {"type":"integer","minimum":1,"maximum":1000000}
+              }
+            }
+          }
+        },
+        "modifier": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["field","add_basis_points"],
+          "properties": {
+            "field": {"const":"output"},
+            "add_basis_points": {"type":"integer","minimum":-10000,"maximum":1000000}
+          }
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","day","region","resource","extra_need"],
+      "properties": {
+        "id": {"$ref":"#/$defs/id"},
+        "day": {"type":"integer","minimum":1,"maximum":1000000},
+        "region": {"$ref":"#/$defs/id"},
+        "resource": {"$ref":"#/$defs/id"},
+        "extra_need": {"type":"integer","minimum":1,"maximum":9007199254740991}
+      }
+    },
+    "command": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["seq","tick","actor","op","region","value_bp"],
+      "properties": {
+        "seq": {"type":"integer","minimum":1,"maximum":9007199254740991},
+        "tick": {"type":"integer","minimum":0,"maximum":23999999},
+        "actor": {"$ref":"#/$defs/id"},
+        "op": {"const":"set_repair"},
+        "region": {"$ref":"#/$defs/id"},
+        "value_bp": {"type":"integer","minimum":0,"maximum":10000}
+      }
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["day","date","output","used","sent","transit","stocks","states"],
+      "properties": {
+        "day": {"type":"integer","minimum":1,"maximum":1000000},
+        "date": {"type":"string","format":"date","pattern":"^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "output": {"$ref":"#/$defs/qty"},
+        "used": {"$ref":"#/$defs/qty"},
+        "sent": {"type":"array","items":{"$ref":"#/$defs/qty"},"minItems":0},
+        "transit": {"$ref":"#/$defs/qty"},
+        "stocks": {"type":"array","items":{"$ref":"#/$defs/qty"},"minItems":1},
+        "states": {"type":"array","items":{"enum":["active","met","missed"]},"minItems":0}
+      }
+    },
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start","days","seed","countries","resources","regions","lanes","cells","contracts","modifiers","events"],
+      "properties": {
+        "start": {"type":"string","format":"date","pattern":"^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "days": {"type":"integer","minimum":1,"maximum":1000000},
+        "seed": {"$ref":"#/$defs/qty"},
+        "countries": {"type":"array","items":{"$ref":"#/$defs/id"},"minItems":1,"uniqueItems":true},
+        "resources": {"type":"array","items":{"$ref":"#/$defs/id"},"minItems":1,"maxItems":1,"uniqueItems":true},
+        "regions": {"type":"array","items":{"$ref":"#/$defs/region"},"minItems":1},
+        "lanes": {"type":"array","items":{"$ref":"#/$defs/lane"},"minItems":0},
+        "cells": {"type":"array","items":{"$ref":"#/$defs/cell"},"minItems":0},
+        "contracts": {"type":"array","items":{"$ref":"#/$defs/contract"},"minItems":0},
+        "modifiers": {"type":"array","items":{"$ref":"#/$defs/modifier"},"minItems":0},
+        "events": {"type":"array","items":{"$ref":"#/$defs/event"},"minItems":0}
+      }
+    }
+  }
+}

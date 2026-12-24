@@ -1,0 +1,9 @@
+{
+  "politics.persons": [
+    {"id":"sample.balance:minister","name":"林岚","country":"sample.foundry:league",
+     "active_days":[1,90],"roles":["economy_industry"],"party":"sample.foundry:council"}
+  ],
+  "politics.appointments": [
+    {"country":"sample.foundry:league","role":"economy_industry","person":"sample.balance:minister"}
+  ]
+}

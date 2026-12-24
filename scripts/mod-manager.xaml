@@ -1,0 +1,90 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  Title="IF Engine · 模组管理器" Width="1040" Height="730" MinWidth="940" MinHeight="610"
+  WindowStartupLocation="CenterScreen" Background="#EFF2F1" Foreground="#193541"
+  FontFamily="Microsoft YaHei UI" FontSize="14">
+  <Window.Resources>
+    <Style TargetType="Button">
+      <Setter Property="Padding" Value="16,8"/>
+      <Setter Property="Background" Value="#E2ECEC"/>
+      <Setter Property="Foreground" Value="#163B42"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border Name="Surface" Background="{TemplateBinding Background}" CornerRadius="5" Padding="{TemplateBinding Padding}">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Surface" Property="Opacity" Value="0.82"/></Trigger>
+              <Trigger Property="IsPressed" Value="True"><Setter TargetName="Surface" Property="Opacity" Value="0.62"/></Trigger>
+              <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Surface" Property="Opacity" Value="0.5"/></Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style TargetType="TextBox"><Setter Property="Padding" Value="8,6"/><Setter Property="BorderBrush" Value="#C6D4D5"/></Style>
+    <Style TargetType="CheckBox"><Setter Property="Padding" Value="7,4"/><Setter Property="VerticalContentAlignment" Value="Center"/></Style>
+  </Window.Resources>
+  <DockPanel Name="Canvas" Background="#EFF2F1">
+    <Border DockPanel.Dock="Top" Background="#14333E" Padding="26,19">
+      <DockPanel>
+        <Button DockPanel.Dock="Right" Name="Play" Content="启动当前配置" Foreground="#163540" Background="#F1C577" Margin="18,0,0,0"/>
+        <TextBlock DockPanel.Dock="Right" Name="Active" VerticalAlignment="Center" Foreground="#D7EAE7"/>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="WORKSERVER" Foreground="#F1C577" FontSize="15" FontWeight="Bold" VerticalAlignment="Center"/>
+          <TextBlock Text="模组管理器" Foreground="White" FontSize="23" FontWeight="Bold" Margin="20,0,0,0"/>
+        </StackPanel>
+      </DockPanel>
+    </Border>
+    <Grid Margin="20">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="47*"/><ColumnDefinition Width="53*"/></Grid.ColumnDefinitions>
+      <Border Background="White" CornerRadius="8" Padding="20" Margin="0,0,10,0">
+        <DockPanel>
+          <DockPanel DockPanel.Dock="Top">
+            <Button Name="Reset" DockPanel.Dock="Right" Content="清空勾选" Padding="12,5"/>
+            <TextBlock Name="Installed" VerticalAlignment="Center" FontWeight="Bold" FontSize="18"/>
+          </DockPanel>
+          <TextBlock DockPanel.Dock="Top" Margin="0,10,0,15" TextWrapping="Wrap" Foreground="#516C72"
+            Text="勾选要启用的包，悬停查看依赖。必需的逻辑依赖会自动加入。外观所需的玩法请手动选定。"/>
+          <TextBox Name="Filter" DockPanel.Dock="Top" ToolTip="按包名、日期或清单文件筛选"/>
+          <TextBlock DockPanel.Dock="Top" Name="Hint" Margin="0,6,0,8" Foreground="#59737A" FontSize="12" Text="按包名、日期或清单文件筛选"/>
+          <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Name="Packages"/>
+          </ScrollViewer>
+        </DockPanel>
+      </Border>
+      <Grid Grid.Column="1" Margin="10,0,0,0">
+        <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <Border Background="White" CornerRadius="8" Padding="20">
+          <DockPanel>
+            <DockPanel DockPanel.Dock="Top">
+              <Button DockPanel.Dock="Right" Name="Preview" Content="检查组合" Background="#0F7069" Foreground="White"/>
+              <TextBlock Text="新组合" FontWeight="Bold" FontSize="18" VerticalAlignment="Center"/>
+            </DockPanel>
+            <DockPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
+              <Button Name="Save" DockPanel.Dock="Right" Content="另存为新配置" Margin="12,0,0,0" Background="#0F7069" Foreground="White"/>
+              <TextBox Name="NewName" VerticalContentAlignment="Center" ToolTip="新配置名，如 harbour_day"/>
+            </DockPanel>
+            <TextBlock DockPanel.Dock="Bottom" Text="新配置名用小写字母开头，可含数字和下划线。保存后手动切换。" TextWrapping="Wrap" FontSize="12" Foreground="#516C72" Margin="0,12,0,0"/>
+            <TextBlock DockPanel.Dock="Top" Name="Status" Margin="0,13,0,7" FontWeight="Bold"/>
+            <TextBox Name="Report" IsReadOnly="True" BorderThickness="0" Padding="12" Background="#F2F6F5"
+              TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Foreground="#20424A" FontSize="14" TextBlock.LineHeight="23"/>
+          </DockPanel>
+        </Border>
+        <Border Grid.Row="1" Background="White" CornerRadius="8" Padding="20" Margin="0,16,0,0">
+          <StackPanel>
+            <TextBlock Text="已保存的配置" FontWeight="Bold" FontSize="18"/>
+            <TextBlock Text="切换只影响下次启动。旧版本可离线使用。" Foreground="#516C72" Margin="0,7,0,12"/>
+            <DockPanel>
+              <Button Name="Switch" DockPanel.Dock="Right" Content="切换" Margin="10,0,0,0"/>
+              <Button Name="Copy" DockPanel.Dock="Right" Content="复制勾选" Margin="10,0,0,0"/>
+              <ComboBox Name="Profiles" Padding="8" VerticalContentAlignment="Center"/>
+            </DockPanel>
+          </StackPanel>
+        </Border>
+      </Grid>
+    </Grid>
+  </DockPanel>
+</Window>

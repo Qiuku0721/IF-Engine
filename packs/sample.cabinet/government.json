@@ -1,0 +1,236 @@
+{
+  "funds": {
+    "base:alder": 1001,
+    "base:birch": 500
+  },
+  "adults": {
+    "base:mill": 30000,
+    "base:vale": 20000,
+    "base:port": 16000
+  },
+  "units": [
+    {
+      "id": "sample.cabinet:mill",
+      "region": "base:mill",
+      "personnel": 1200,
+      "equipment": 40
+    },
+    {
+      "id": "sample.cabinet:vale",
+      "region": "base:vale",
+      "personnel": 800,
+      "equipment": 20
+    },
+    {
+      "id": "sample.cabinet:reserve",
+      "region": "base:vale",
+      "personnel": 100,
+      "equipment": 3,
+      "loyalty": "neutral"
+    }
+  ],
+  "obligations": [
+    {
+      "contract": "base:c1",
+      "escrow": 20,
+      "in_transit": 8
+    }
+  ],
+  "triggers": [
+    {
+      "id": "sample.cabinet:relief",
+      "day": 1,
+      "region": "base:mill",
+      "min_stock": 10,
+      "effect": {
+        "type": "transfer",
+        "to": "base:vale",
+        "amount": 5
+      }
+    },
+    {
+      "id": "sample.cabinet:shift",
+      "day": 1,
+      "region": "base:vale",
+      "controller": "base:alder",
+      "effect": {
+        "type": "production",
+        "basis_points": 2000,
+        "days": 2,
+        "cap": 60
+      }
+    },
+    {
+      "id": "sample.cabinet:division",
+      "day": 1,
+      "region": "base:mill",
+      "effect": {
+        "type": "split",
+        "regions": [
+          "base:vale"
+        ],
+        "units": [
+          "sample.cabinet:vale"
+        ]
+      }
+    },
+    {
+      "id": "sample.cabinet:succession",
+      "day": 3,
+      "region": "base:vale",
+      "after": "sample.cabinet:division",
+      "effect": {
+        "type": "succession"
+      }
+    }
+  ],
+  "politics": {
+    "parties": [
+      {
+        "id": "alder_reform",
+        "country": "base:alder",
+        "name": "Alder Reform Party"
+      },
+      {
+        "id": "alder_union",
+        "country": "base:alder",
+        "name": "Alder Union Party"
+      },
+      {
+        "id": "birch_reform",
+        "country": "base:birch",
+        "name": "Birch Reform Party"
+      },
+      {
+        "id": "cedar_civic",
+        "country": "base:cedar",
+        "name": "Cedar Civic Party"
+      }
+    ],
+    "regions": [
+      {
+        "region": "base:mill",
+        "shares": {
+          "alder_reform": 620000,
+          "alder_union": 280000
+        },
+        "unaffiliated": 100000
+      },
+      {
+        "region": "base:port",
+        "shares": {
+          "birch_reform": 710000
+        },
+        "unaffiliated": 290000
+      },
+      {
+        "region": "base:vale",
+        "shares": {
+          "cedar_civic": 540000
+        },
+        "unaffiliated": 460000
+      }
+    ],
+    "laws": [
+      {
+        "group": "economic_management",
+        "title": "Economic management",
+        "levels": [
+          "Normal production",
+          "Directed production",
+          "War economy"
+        ],
+        "initial_level": 0
+      },
+      {
+        "group": "recruitment",
+        "title": "Recruitment",
+        "levels": [
+          "Volunteer",
+          "Limited conscription",
+          "Mass mobilization"
+        ],
+        "initial_level": 0
+      },
+      {
+        "group": "domestic_supply",
+        "title": "Domestic supply",
+        "levels": [
+          "Market supply",
+          "Priority supply",
+          "Rationing"
+        ],
+        "initial_level": 0
+      },
+      {
+        "group": "local_governance",
+        "title": "Local governance",
+        "levels": [
+          "Local autonomy",
+          "Central coordination",
+          "Emergency authority"
+        ],
+        "initial_level": 0,
+        "renewal_window_days": 7
+      },
+      {
+        "group": "trade_management",
+        "title": "Trade management",
+        "levels": [
+          "Open trade",
+          "Licensed trade",
+          "Strategic controls"
+        ],
+        "initial_level": 0
+      }
+    ],
+    "persons": [
+      {
+        "id": "alder_reformer",
+        "country": "base:alder",
+        "name": "Alder Reformer",
+        "active_days": [
+          1,
+          8
+        ],
+        "roles": [
+          "economy_industry"
+        ],
+        "party": "alder_reform",
+        "support_party": "alder_reform",
+        "daily_support": 200
+      }
+    ],
+    "appointments": [
+      {
+        "country": "base:alder",
+        "role": "economy_industry",
+        "person": "alder_reformer"
+      }
+    ],
+    "interest_groups": [
+      {
+        "id": "alder_industrial_council",
+        "country": "base:alder",
+        "name": "Alder Industrial Council",
+        "ordinary_laws": [
+          "economic_management"
+        ],
+        "core_laws": [
+          "recruitment"
+        ],
+        "organization": 44
+      },
+      {
+        "id": "birch_local_council",
+        "country": "base:birch",
+        "name": "Birch Local Council",
+        "ordinary_laws": [
+          "local_governance"
+        ],
+        "core_laws": [],
+        "organization": 32
+      }
+    ]
+  }
+}

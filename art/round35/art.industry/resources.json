@@ -1,0 +1,8 @@
+{
+  "images": {
+    "art.core:workshop": "workshop.png",
+    "art.core:housing": "housing.png",
+    "art.core:rebuilding": "rebuilding.png",
+    "art.core:loading": "loading.png"
+  }
+}

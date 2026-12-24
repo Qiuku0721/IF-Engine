@@ -1,0 +1,6 @@
+format = 3
+id = "art.isles"
+version = "0.27.0"
+api_version = 1
+depends = ["art.core@=0.27.0", "ember.isles@=1.0.0"]
+resources = "resources.json"

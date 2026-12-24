@@ -1,0 +1,48 @@
+{
+  "campaign": {
+    "corridor": {
+      "source": "earth:r_fra",
+      "destination": "earth:r_bel",
+      "workshop": "earth:r_deu",
+      "work": 36000,
+      "daily_capacity": 80,
+      "demand": 640,
+      "reserve": 20
+    },
+    "goals": [
+      {
+        "id": "world.relief:supply",
+        "title": "北堤收到救济粮",
+        "country": null,
+        "region": "earth:r_bel",
+        "metric": {
+          "stock": 640
+        },
+        "required_days": 1,
+        "deadline": 14
+      },
+      {
+        "id": "world.relief:reserve",
+        "title": "本地保有口粮",
+        "country": "tide:north",
+        "region": "earth:r_fra",
+        "metric": {
+          "stock": 600
+        },
+        "required_days": 1,
+        "deadline": 14
+      },
+      {
+        "id": "world.relief:south",
+        "title": "工场储备",
+        "country": "tide:south",
+        "region": "earth:r_deu",
+        "metric": {
+          "stock": 1250
+        },
+        "required_days": 1,
+        "deadline": 14
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "engine": "IF Engine",
+  "descriptor": "战略模拟引擎",
+  "canvas": [
+    1280,
+    720
+  ],
+  "wordmarks": {
+    "zh-CN": "wordmark_zh",
+    "en-GB": "wordmark_en"
+  },
+  "scenes": {
+    "key_visual": {
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "focus": [
+        0.69,
+        0.5
+      ]
+    },
+    "menu_scene": {
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "focus": [
+        0.69,
+        0.5
+      ]
+    },
+    "scenario_scene": {
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "focus": [
+        0.69,
+        0.5
+      ]
+    },
+    "country_scene": {
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "focus": [
+        0.69,
+        0.5
+      ]
+    },
+    "lobby_scene": {
+      "safe": [
+        24,
+        32,
+        390,
+        656
+      ],
+      "focus": [
+        0.69,
+        0.5
+      ]
+    },
+    "loading_station": {
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "focus": [
+        0.53,
+        0.45
+      ]
+    },
+    "loading_port": {
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "focus": [
+        0.53,
+        0.45
+      ]
+    },
+    "loading_factory": {
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "focus": [
+        0.53,
+        0.45
+      ]
+    },
+    "loading_radio": {
+      "safe": [
+        120,
+        578,
+        1040,
+        118
+      ],
+      "focus": [
+        0.53,
+        0.45
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "table": "lanes",
+    "id": "base:mill>base:port@base:grain",
+    "field": "capacity",
+    "value": 40
+  }
+]

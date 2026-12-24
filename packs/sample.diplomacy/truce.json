@@ -1,0 +1,25 @@
+{
+  "draft": {
+    "parties": [
+      {
+        "slot": 0,
+        "generation": 1
+      },
+      {
+        "slot": 1,
+        "generation": 1
+      }
+    ],
+    "public": true,
+    "deadline": 40,
+    "until": 48,
+    "clauses": [
+      {
+        "ceasefire": {
+          "war": 1,
+          "areas": []
+        }
+      }
+    ]
+  }
+}

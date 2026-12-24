@@ -1,0 +1,13 @@
+{
+  "politics": {
+    "parties": [],
+    "regions": [],
+    "laws": [
+      {"group":"economic_management","title":"工业调度","levels":["自主","协调","统筹"],"initial_level":1},
+      {"group":"recruitment","title":"兵员征集","levels":["志愿","征集","动员"],"initial_level":0},
+      {"group":"domestic_supply","title":"生活供应","levels":["自由","限购","配给"],"initial_level":0},
+      {"group":"local_governance","title":"地方治理","levels":["自治","共治","直辖"],"initial_level":1},
+      {"group":"trade_management","title":"外贸管理","levels":["开放","许可","统制"],"initial_level":0}
+    ]
+  }
+}

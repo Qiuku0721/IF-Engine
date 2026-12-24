@@ -1,0 +1,35 @@
+[workspace]
+members = ["crates/transport", "crates/protocol", "crates/content", "crates/sim", "crates/cli", "crates/client", "crates/session", "crates/server"]
+default-members = ["crates/transport", "crates/protocol", "crates/content", "crates/sim", "crates/cli", "crates/session", "crates/server"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.91"
+version = "0.1.0"
+publish = false
+
+[workspace.dependencies]
+game-transport = { path = "crates/transport" }
+game-protocol = { path = "crates/protocol" }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+rayon = "=1.12.0"
+blake3 = "=1.8.9"
+toml = "0.8"
+bevy = { version = "=0.18.1", default-features = false, features = ["std", "async_executor", "bevy_asset", "bevy_log", "bevy_window", "bevy_winit", "bevy_render", "bevy_core_pipeline", "bevy_sprite", "bevy_sprite_render", "bevy_image", "bevy_mesh", "bevy_camera", "bevy_color", "bevy_shader", "multi_threaded", "png"] }
+game-content = { path = "crates/content" }
+game-sim = { path = "crates/sim" }
+game-session = { path = "crates/session" }
+
+[profile.release]
+overflow-checks = true
+
+
+# Keep local builds small. Tests inherit dev settings and retain assertions.
+[profile.dev]
+debug = "line-tables-only"
+incremental = false
+
+[profile.dev.package."*"]
+debug = 0

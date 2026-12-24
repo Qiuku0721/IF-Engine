@@ -1,0 +1,5 @@
+id = "sample.events"
+version = "1.0.0"
+api_version = 1
+depends = ["base@^0.1","sample.engineering@^1"]
+extensions = "events.json"

@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "narrative_limit": 5, "narrative_gap_days": 10, "variables": {},
+    "library":{"effects":{"official.channel:night_shift":[
+      {"type":"production","region":"ns:r_lille","resource":"ns:grain","basis_points":10000,"days":2}
+    ]}},
+    "events": [{
+      "id":"official.channel:stores", "root":"official.channel:stores", "title":"里尔粮站申请调拨",
+      "region":"ns:r_lille", "hook":"day_start", "kind":"agenda", "days":[1,1],
+      "every_days":1, "cooldown_days":0, "max_fires":1, "priority":10, "lifetime_days":2,
+      "when":{"type":"always"},
+      "options":[
+        {"id":"official.channel:dispatch", "title":"从后方调入 12 箱粮食", "when":{"type":"always"},
+         "effects":[{"type":"resource","region":"ns:r_lille","resource":"ns:grain","delta":12}]},
+        {"id":"official.channel:mill", "title":"磨坊增开夜班，两天内产量翻倍", "when":{"type":"always"},
+         "effects":[{"type":"invoke","key":"official.channel:night_shift"}]}
+      ]
+    }]
+  }
+}

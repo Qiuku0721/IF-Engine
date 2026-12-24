@@ -1,0 +1,900 @@
+{
+  "version": "0.30.0",
+  "namespace": "art.core",
+  "size": [
+    40,
+    40
+  ],
+  "density": 2,
+  "items": {
+    "pause": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／暂停",
+      "zh-CN": "暂停",
+      "en-GB": "Pause"
+    },
+    "play": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／继续运行",
+      "zh-CN": "继续运行",
+      "en-GB": "Resume"
+    },
+    "speed_low": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／低速",
+      "zh-CN": "低速",
+      "en-GB": "Slow"
+    },
+    "speed_mid": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／中速",
+      "zh-CN": "中速",
+      "en-GB": "Medium"
+    },
+    "speed_high": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／高速",
+      "zh-CN": "高速",
+      "en-GB": "Fast"
+    },
+    "next_hour": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／推进一小时",
+      "zh-CN": "推进一小时",
+      "en-GB": "Next hour"
+    },
+    "next_day": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／推进一天",
+      "zh-CN": "推进一天",
+      "en-GB": "Next day"
+    },
+    "calendar": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／开启日历",
+      "zh-CN": "开启日历",
+      "en-GB": "Calendar"
+    },
+    "home_map": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／回到首府",
+      "zh-CN": "回到首府",
+      "en-GB": "Go to capital"
+    },
+    "center": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／定位选中项",
+      "zh-CN": "定位选中项",
+      "en-GB": "Centre selection"
+    },
+    "pan": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／平移镜头",
+      "zh-CN": "平移镜头",
+      "en-GB": "Pan"
+    },
+    "reset_view": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／重置视角",
+      "zh-CN": "重置视角",
+      "en-GB": "Reset view"
+    },
+    "layers": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／展开图层",
+      "zh-CN": "展开图层",
+      "en-GB": "Layers"
+    },
+    "terrain": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／地形视图",
+      "zh-CN": "地形视图",
+      "en-GB": "Terrain"
+    },
+    "political": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／政治视图",
+      "zh-CN": "政治视图",
+      "en-GB": "Political"
+    },
+    "operations": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／作战视图",
+      "zh-CN": "作战视图",
+      "en-GB": "Operations"
+    },
+    "transport": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／运输视图",
+      "zh-CN": "运输视图",
+      "en-GB": "Transport"
+    },
+    "resources": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／资源视图",
+      "zh-CN": "资源视图",
+      "en-GB": "Resources"
+    },
+    "population": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／人口视图",
+      "zh-CN": "人口视图",
+      "en-GB": "Population"
+    },
+    "fog": {
+      "batch": "A04-1",
+      "usage": "时钟与地图／战争迷雾",
+      "zh-CN": "战争迷雾",
+      "en-GB": "Fog of war"
+    },
+    "profile": {
+      "batch": "A04-2",
+      "usage": "配置与存档／配置管理",
+      "zh-CN": "配置管理",
+      "en-GB": "Profiles"
+    },
+    "profile_new": {
+      "batch": "A04-2",
+      "usage": "配置与存档／新建配置",
+      "zh-CN": "新建配置",
+      "en-GB": "New profile"
+    },
+    "profile_copy": {
+      "batch": "A04-2",
+      "usage": "配置与存档／复制配置",
+      "zh-CN": "复制配置",
+      "en-GB": "Copy profile"
+    },
+    "profile_apply": {
+      "batch": "A04-2",
+      "usage": "配置与存档／应用配置",
+      "zh-CN": "应用配置",
+      "en-GB": "Apply profile"
+    },
+    "scenario": {
+      "batch": "A04-2",
+      "usage": "配置与存档／选择剧本",
+      "zh-CN": "选择剧本",
+      "en-GB": "Scenario"
+    },
+    "country": {
+      "batch": "A04-2",
+      "usage": "配置与存档／选择国家",
+      "zh-CN": "选择国家",
+      "en-GB": "Country"
+    },
+    "new_game": {
+      "batch": "A04-2",
+      "usage": "配置与存档／开始新局",
+      "zh-CN": "开始新局",
+      "en-GB": "New game"
+    },
+    "continue_game": {
+      "batch": "A04-2",
+      "usage": "配置与存档／继续上局",
+      "zh-CN": "继续上局",
+      "en-GB": "Continue"
+    },
+    "save": {
+      "batch": "A04-2",
+      "usage": "配置与存档／写入存档",
+      "zh-CN": "写入存档",
+      "en-GB": "Save"
+    },
+    "load": {
+      "batch": "A04-2",
+      "usage": "配置与存档／读取存档",
+      "zh-CN": "读取存档",
+      "en-GB": "Load"
+    },
+    "autosave": {
+      "batch": "A04-2",
+      "usage": "配置与存档／自动存档",
+      "zh-CN": "自动存档",
+      "en-GB": "Autosave"
+    },
+    "save_as": {
+      "batch": "A04-2",
+      "usage": "配置与存档／另存新档",
+      "zh-CN": "另存新档",
+      "en-GB": "Save as"
+    },
+    "backup": {
+      "batch": "A04-2",
+      "usage": "配置与存档／备份归档",
+      "zh-CN": "备份归档",
+      "en-GB": "Back up"
+    },
+    "restore": {
+      "batch": "A04-2",
+      "usage": "配置与存档／恢复备份",
+      "zh-CN": "恢复备份",
+      "en-GB": "Restore"
+    },
+    "mod": {
+      "batch": "A04-2",
+      "usage": "配置与存档／模组列表",
+      "zh-CN": "模组列表",
+      "en-GB": "Mods"
+    },
+    "enable": {
+      "batch": "A04-2",
+      "usage": "配置与存档／启用模组",
+      "zh-CN": "启用模组",
+      "en-GB": "Enable mod"
+    },
+    "disable": {
+      "batch": "A04-2",
+      "usage": "配置与存档／停用模组",
+      "zh-CN": "停用模组",
+      "en-GB": "Disable mod"
+    },
+    "dependency": {
+      "batch": "A04-2",
+      "usage": "配置与存档／依赖关系",
+      "zh-CN": "依赖关系",
+      "en-GB": "Dependencies"
+    },
+    "conflict": {
+      "batch": "A04-2",
+      "usage": "配置与存档／依赖冲突",
+      "zh-CN": "依赖冲突",
+      "en-GB": "Conflict"
+    },
+    "missing": {
+      "batch": "A04-2",
+      "usage": "配置与存档／缺失内容",
+      "zh-CN": "缺失内容",
+      "en-GB": "Missing content"
+    },
+    "version": {
+      "batch": "A04-2",
+      "usage": "配置与存档／版本详情",
+      "zh-CN": "版本详情",
+      "en-GB": "Version"
+    },
+    "mismatch": {
+      "batch": "A04-2",
+      "usage": "配置与存档／版本不符",
+      "zh-CN": "版本不符",
+      "en-GB": "Version mismatch"
+    },
+    "lock_file": {
+      "batch": "A04-2",
+      "usage": "配置与存档／逻辑锁",
+      "zh-CN": "逻辑锁",
+      "en-GB": "Content lock"
+    },
+    "offline": {
+      "batch": "A04-2",
+      "usage": "配置与存档／离线快照",
+      "zh-CN": "离线快照",
+      "en-GB": "Offline snapshot"
+    },
+    "alert": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／紧急警报",
+      "zh-CN": "紧急警报",
+      "en-GB": "Urgent alert"
+    },
+    "notice": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／普通通知",
+      "zh-CN": "普通通知",
+      "en-GB": "Notification"
+    },
+    "inbox": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／待办箱",
+      "zh-CN": "待办箱",
+      "en-GB": "Inbox"
+    },
+    "dispatch_log": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／命令历史",
+      "zh-CN": "命令历史",
+      "en-GB": "Command log"
+    },
+    "accepted": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／命令受理",
+      "zh-CN": "命令受理",
+      "en-GB": "Accepted"
+    },
+    "rejected": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／命令驳回",
+      "zh-CN": "命令驳回",
+      "en-GB": "Rejected"
+    },
+    "pending": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／排队等待",
+      "zh-CN": "排队等待",
+      "en-GB": "Queued"
+    },
+    "resolved": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／事项办结",
+      "zh-CN": "事项办结",
+      "en-GB": "Resolved"
+    },
+    "timeout": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／响应超时",
+      "zh-CN": "响应超时",
+      "en-GB": "Timed out"
+    },
+    "deadline": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／临近到期",
+      "zh-CN": "临近到期",
+      "en-GB": "Due soon"
+    },
+    "shortage": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／物资短缺",
+      "zh-CN": "物资短缺",
+      "en-GB": "Shortage"
+    },
+    "deficit": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／财政赤字",
+      "zh-CN": "财政赤字",
+      "en-GB": "Deficit"
+    },
+    "damage": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／设施受损",
+      "zh-CN": "设施受损",
+      "en-GB": "Damage"
+    },
+    "cut": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／运输中断",
+      "zh-CN": "运输中断",
+      "en-GB": "Route cut"
+    },
+    "threat": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／敌情接近",
+      "zh-CN": "敌情接近",
+      "en-GB": "Enemy nearby"
+    },
+    "victory": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／战斗获胜",
+      "zh-CN": "战斗获胜",
+      "en-GB": "Victory"
+    },
+    "defeat": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／战斗失利",
+      "zh-CN": "战斗失利",
+      "en-GB": "Defeat"
+    },
+    "report": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／周报生成",
+      "zh-CN": "周报生成",
+      "en-GB": "Weekly report"
+    },
+    "acknowledge": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／确认收悉",
+      "zh-CN": "确认收悉",
+      "en-GB": "Acknowledge"
+    },
+    "snooze": {
+      "batch": "A04-4",
+      "usage": "警报与命令回执／稍后提醒",
+      "zh-CN": "稍后提醒",
+      "en-GB": "Remind later"
+    },
+    "search": {
+      "batch": "A04-7",
+      "usage": "基础操作／查找",
+      "zh-CN": "查找",
+      "en-GB": "Search",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/search.svg",
+        "path": "art/round30/sources/search.svg",
+        "sha256": "9322d964b61cf729b3a81210568d5a97eaf4a1f3239f25a056fda3013bf35611",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "zoom_in": {
+      "batch": "A04-7",
+      "usage": "地图工具／增加一级缩放",
+      "zh-CN": "放大",
+      "en-GB": "Zoom in",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/zoom-in.svg",
+        "path": "art/round27/sources/zoom-in.svg",
+        "sha256": "91206ae20013e2c84f2f5d09db5a7200f11698a84fc4e857b06fab2ce7c933f1",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "zoom_out": {
+      "batch": "A04-7",
+      "usage": "基础操作／缩小",
+      "zh-CN": "缩小",
+      "en-GB": "Zoom out",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/zoom-out.svg",
+        "path": "art/round30/sources/zoom-out.svg",
+        "sha256": "28e7849b55bb9b34cb24be83b4e8ef58f2ae164fc451fbd60e026bfb507d2921",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "close": {
+      "batch": "A04-7",
+      "usage": "基础操作／关闭",
+      "zh-CN": "关闭",
+      "en-GB": "Close",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/x.svg",
+        "path": "art/round30/sources/x.svg",
+        "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "check": {
+      "batch": "A04-7",
+      "usage": "基础操作／确认",
+      "zh-CN": "确认",
+      "en-GB": "Confirm",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/check.svg",
+        "path": "art/round30/sources/check.svg",
+        "sha256": "7f33acc9a77a61659531044525fc008edebe215bf4dcf1c789c8674ad3277db0",
+        "contributors": [
+          "colebemis"
+        ]
+      }
+    },
+    "plus": {
+      "batch": "A04-7",
+      "usage": "基础操作／增加",
+      "zh-CN": "增加",
+      "en-GB": "Add",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/plus.svg",
+        "path": "art/round30/sources/plus.svg",
+        "sha256": "7f6af73bf1ff6c4bca3f18351c8d1bdec6749c0c2530c4de5da85d520c21df17",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "minus": {
+      "batch": "A04-7",
+      "usage": "基础操作／减少",
+      "zh-CN": "减少",
+      "en-GB": "Remove",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/minus.svg",
+        "path": "art/round30/sources/minus.svg",
+        "sha256": "a0c743ab6dbf545d8a6e19ef3874f48ede686ce68d25e231bd81f540d97b1f19",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "back": {
+      "batch": "A04-7",
+      "usage": "基础操作／后退",
+      "zh-CN": "后退",
+      "en-GB": "Back",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/arrow-left.svg",
+        "path": "art/round30/sources/arrow-left.svg",
+        "sha256": "c5f4b88076108eb1a0d95336e1aa7e7bb1419a3a92af96f6247d88cd3456f933",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "forward": {
+      "batch": "A04-7",
+      "usage": "基础操作／前进",
+      "zh-CN": "前进",
+      "en-GB": "Forward",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/arrow-right.svg",
+        "path": "art/round30/sources/arrow-right.svg",
+        "sha256": "288397fdb73bb4f783cf9eabb726ff47357df1d4e3f1201dd748090579f108b9",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "up": {
+      "batch": "A04-7",
+      "usage": "基础操作／上移",
+      "zh-CN": "上移",
+      "en-GB": "Move up",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/arrow-up.svg",
+        "path": "art/round30/sources/arrow-up.svg",
+        "sha256": "8c22c25874c80bb062bef985d207d8f1d4a4d7847237d0a8cf720a3235968518",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "down": {
+      "batch": "A04-7",
+      "usage": "基础操作／下移",
+      "zh-CN": "下移",
+      "en-GB": "Move down",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/arrow-down.svg",
+        "path": "art/round30/sources/arrow-down.svg",
+        "sha256": "2b641c7a59d39450edfed72067fcc9940a1a316a737346af23b4b9103c0689f2",
+        "contributors": [
+          "colebemis",
+          "ericfennis"
+        ]
+      }
+    },
+    "first": {
+      "batch": "A04-7",
+      "usage": "基础操作／跳至开头",
+      "zh-CN": "跳至开头",
+      "en-GB": "First",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/chevron-first.svg",
+        "path": "art/round30/sources/chevron-first.svg",
+        "sha256": "f34cc770d25c575cb022a842e187c1ee7210444dea6a8a92d61aa56f12dcba36",
+        "contributors": [
+          "dperezcabrera",
+          "ericfennis"
+        ]
+      }
+    },
+    "last": {
+      "batch": "A04-7",
+      "usage": "基础操作／跳至末尾",
+      "zh-CN": "跳至末尾",
+      "en-GB": "Last",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/chevron-last.svg",
+        "path": "art/round30/sources/chevron-last.svg",
+        "sha256": "daf0a680699c827516f6b2e373d47461799cbab66dea75428946c270fa114fd2",
+        "contributors": [
+          "dperezcabrera",
+          "ericfennis"
+        ]
+      }
+    },
+    "edit": {
+      "batch": "A04-7",
+      "usage": "基础操作／编辑",
+      "zh-CN": "编辑",
+      "en-GB": "Edit",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/pencil.svg",
+        "path": "art/round30/sources/pencil.svg",
+        "sha256": "7e1ca7a6f5c1eb949671df762f2baadd32f5bd841d43153c3a15279af7d78d0c",
+        "contributors": [
+          "ericfennis",
+          "wojtekmaj",
+          "mittalyashu",
+          "danielbayley",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "delete": {
+      "batch": "A04-7",
+      "usage": "基础操作／删除",
+      "zh-CN": "删除",
+      "en-GB": "Delete",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/trash-2.svg",
+        "path": "art/round30/sources/trash-2.svg",
+        "sha256": "e63698acf757d3043fcb4a9ea6ffceff9dd84708707eafc879c86b34a6ff2786",
+        "contributors": [
+          "colebemis",
+          "csandman",
+          "ericfennis",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "copy": {
+      "batch": "A04-7",
+      "usage": "基础操作／复制",
+      "zh-CN": "复制",
+      "en-GB": "Copy",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/copy.svg",
+        "path": "art/round30/sources/copy.svg",
+        "sha256": "ea80e566c7a12628a447cb53179b19aea4f60b9143e2becd0d0f20bf260e5718",
+        "contributors": [
+          "colebemis",
+          "csandman",
+          "ericfennis",
+          "danielbayley",
+          "jguddas"
+        ]
+      }
+    },
+    "paste": {
+      "batch": "A04-7",
+      "usage": "基础操作／粘贴",
+      "zh-CN": "粘贴",
+      "en-GB": "Paste",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/clipboard-paste.svg",
+        "path": "art/round30/sources/clipboard-paste.svg",
+        "sha256": "1b6ae38c9a03b6f4587aab3def027f2dd9a87361045a97acc15b0516e272d0e8",
+        "contributors": [
+          "xnousnow",
+          "ericfennis"
+        ]
+      }
+    },
+    "undo": {
+      "batch": "A04-7",
+      "usage": "基础操作／撤销",
+      "zh-CN": "撤销",
+      "en-GB": "Undo",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/undo-2.svg",
+        "path": "art/round30/sources/undo-2.svg",
+        "sha256": "efad2edbbd2be6038cc23fd64df2d012fad5cc6460dfbf227cfa3d990e9e897f",
+        "contributors": [
+          "lscheibel",
+          "danielbayley",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "redo": {
+      "batch": "A04-7",
+      "usage": "基础操作／重做",
+      "zh-CN": "重做",
+      "en-GB": "Redo",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/redo-2.svg",
+        "path": "art/round30/sources/redo-2.svg",
+        "sha256": "4cbd2cdebc70b6b7979c681ed3f313d9cbb102465dcf7d0d2d6a72c937b344bc",
+        "contributors": [
+          "lscheibel",
+          "danielbayley",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "refresh": {
+      "batch": "A04-7",
+      "usage": "基础操作／刷新",
+      "zh-CN": "刷新",
+      "en-GB": "Refresh",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/refresh-cw.svg",
+        "path": "art/round30/sources/refresh-cw.svg",
+        "sha256": "2e10dd403c85a24f163d59fc6151aa21147fe9402e1305dfc8979208caee8944",
+        "contributors": [
+          "colebemis",
+          "csandman",
+          "ericfennis",
+          "danielbayley",
+          "jguddas",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "filter": {
+      "batch": "A04-7",
+      "usage": "基础操作／筛选",
+      "zh-CN": "筛选",
+      "en-GB": "Filter",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/filter.svg",
+        "path": "art/round30/sources/filter.svg",
+        "sha256": "769ad333052a63cacbd71ba1332b986dcee546ea5a53018acb9b8408a4fbe0fd",
+        "contributors": [
+          "colebemis"
+        ]
+      }
+    },
+    "sort": {
+      "batch": "A04-7",
+      "usage": "基础操作／排序",
+      "zh-CN": "排序",
+      "en-GB": "Sort",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/arrow-up-down.svg",
+        "path": "art/round30/sources/arrow-up-down.svg",
+        "sha256": "d15411438095bac7cab0cf91f18cadfbde2ca752284c06b4b3642c4695b1774e",
+        "contributors": [
+          "it-is-not",
+          "karsa-mistmere",
+          "ericfennis"
+        ]
+      }
+    },
+    "more": {
+      "batch": "A04-7",
+      "usage": "基础操作／更多操作",
+      "zh-CN": "更多操作",
+      "en-GB": "More",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/ellipsis.svg",
+        "path": "art/round30/sources/ellipsis.svg",
+        "sha256": "4f495cc72013ffdfec677f03b33a150f7b4dd741979283fd6853a09024bca112",
+        "contributors": [
+          "colebemis"
+        ]
+      }
+    },
+    "info": {
+      "batch": "A04-7",
+      "usage": "基础操作／信息",
+      "zh-CN": "信息",
+      "en-GB": "Information",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/info.svg",
+        "path": "art/round30/sources/info.svg",
+        "sha256": "bc977a64eb96f3e9c1041ffd09a3fceb70e3e65c02b571f76064062ed31f3cb9",
+        "contributors": [
+          "colebemis",
+          "ericfennis",
+          "danielbayley"
+        ]
+      }
+    },
+    "help": {
+      "batch": "A04-7",
+      "usage": "基础操作／帮助",
+      "zh-CN": "帮助",
+      "en-GB": "Help",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/circle-help.svg",
+        "path": "art/round30/sources/circle-help.svg",
+        "sha256": "975db087da041530dbf59ba1e61a7b99c3519fad43dae6375e42ccc74ba63924",
+        "contributors": [
+          "danbovey",
+          "colebemis",
+          "csandman",
+          "ericfennis",
+          "danielbayley"
+        ]
+      }
+    },
+    "pin": {
+      "batch": "A04-7",
+      "usage": "基础操作／固定",
+      "zh-CN": "固定",
+      "en-GB": "Pin",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/pin.svg",
+        "path": "art/round30/sources/pin.svg",
+        "sha256": "55e8e5e04bcb671179fc1dd589abf09cf6a1e71301ff14eb739419cfab6011e7",
+        "contributors": [
+          "mittalyashu",
+          "ericfennis",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "unpin": {
+      "batch": "A04-7",
+      "usage": "基础操作／取消固定",
+      "zh-CN": "取消固定",
+      "en-GB": "Unpin",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/pin-off.svg",
+        "path": "art/round30/sources/pin-off.svg",
+        "sha256": "149a4fb01201562c05dd7eb53573090cd3a0ba5b111686c45e2df8c6cd04a3be",
+        "contributors": [
+          "karsa-mistmere",
+          "ericfennis"
+        ]
+      }
+    },
+    "eye": {
+      "batch": "A04-7",
+      "usage": "基础操作／显示",
+      "zh-CN": "显示",
+      "en-GB": "Show",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/eye.svg",
+        "path": "art/round30/sources/eye.svg",
+        "sha256": "5bf90197dd7629cad64a2e48d1186a71559deb6121207d10e3dc5b19ebaffdcf",
+        "contributors": [
+          "colebemis",
+          "karsa-mistmere",
+          "ericfennis"
+        ]
+      }
+    },
+    "eye_off": {
+      "batch": "A04-7",
+      "usage": "基础操作／隐藏",
+      "zh-CN": "隐藏",
+      "en-GB": "Hide",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/eye-off.svg",
+        "path": "art/round30/sources/eye-off.svg",
+        "sha256": "774bcd975c5de781a4ee778c76e5591bcdeb409955f7054847e7e6003da0a520",
+        "contributors": [
+          "colebemis",
+          "csandman",
+          "ericfennis",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "maximize": {
+      "batch": "A04-7",
+      "usage": "基础操作／最大化",
+      "zh-CN": "最大化",
+      "en-GB": "Maximise",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/maximize.svg",
+        "path": "art/round30/sources/maximize.svg",
+        "sha256": "1f790856b0de805ab62e871609f1990b89d227d472022e57a11fde015aad4826",
+        "contributors": [
+          "colebemis",
+          "csandman",
+          "ericfennis",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "minimize": {
+      "batch": "A04-7",
+      "usage": "基础操作／最小化",
+      "zh-CN": "最小化",
+      "en-GB": "Minimise",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/minimize.svg",
+        "path": "art/round30/sources/minimize.svg",
+        "sha256": "7daa304bc3dccac1f100304e66a41139662cc6c0ba3eba67480d97466a9ce02b",
+        "contributors": [
+          "colebemis",
+          "csandman",
+          "ericfennis",
+          "karsa-mistmere"
+        ]
+      }
+    },
+    "external_link": {
+      "batch": "A04-7",
+      "usage": "基础操作／打开外部链接",
+      "zh-CN": "打开外部链接",
+      "en-GB": "External link",
+      "outline": {
+        "url": "https://github.com/lucide-icons/lucide/blob/0.468.0/icons/external-link.svg",
+        "path": "art/round30/sources/external-link.svg",
+        "sha256": "3891241b8c3bfc3a8a930078f26ffc5a7e9763da6d0162ace2050b28d4c1d1fe",
+        "contributors": [
+          "colebemis",
+          "csandman",
+          "ericfennis"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "resources": [
+    "sample.factory:food",
+    "sample.factory:ore",
+    "sample.factory:metal",
+    "sample.factory:fuel",
+    "sample.factory:materials",
+    "sample.factory:equipment"
+  ],
+  "cells": [
+    {
+      "region": "base:mill",
+      "resource": "sample.factory:food",
+      "opening": 0,
+      "base_output": 0,
+      "daily_need": 4
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.factory:ore",
+      "opening": 20,
+      "base_output": 10,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.factory:metal",
+      "opening": 5,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.factory:fuel",
+      "opening": 8,
+      "base_output": 3,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.factory:materials",
+      "opening": 0,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.factory:equipment",
+      "opening": 0,
+      "base_output": 0,
+      "daily_need": 0
+    }
+  ]
+}

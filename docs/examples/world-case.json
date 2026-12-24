@@ -1,0 +1,47 @@
+{
+  "$schema": "./world-case.schema.json",
+  "format": 1,
+  "scenario": {
+    "start": "1936-02-26",
+    "days": 8,
+    "seed": 42,
+    "countries": ["base:alder", "base:birch", "base:cedar"],
+    "resources": ["base:grain"],
+    "regions": [
+      {"id":"base:mill", "pick":101, "owner":"base:alder", "controller":"base:alder", "repair_bp":0},
+      {"id":"base:port", "pick":205, "owner":"base:birch", "controller":"base:birch", "repair_bp":0},
+      {"id":"base:vale", "pick":309, "owner":"base:cedar", "controller":"base:cedar", "repair_bp":0}
+    ],
+    "lanes": [
+      {"from":"base:mill", "to":"base:port", "resource":"base:grain", "capacity":60, "max_capacity":100, "travel_days":1},
+      {"from":"base:mill", "to":"base:vale", "resource":"base:grain", "capacity":60, "max_capacity":100, "travel_days":1}
+    ],
+    "cells": [
+      {"region":"base:mill", "resource":"base:grain", "opening":1, "base_output":100, "daily_need":0}
+    ],
+    "contracts": [
+      {"id":"base:c1", "supplier":"base:alder", "recipient":"base:birch", "from":"base:mill", "to":"base:port", "resource":"base:grain", "quantity":100, "priority":1, "due_day":3},
+      {"id":"base:c2", "supplier":"base:alder", "recipient":"base:cedar", "from":"base:mill", "to":"base:vale", "resource":"base:grain", "quantity":100, "priority":1, "due_day":3}
+    ],
+    "modifiers": [
+      {"id":"sample.harvest:week_one", "phase":"production.plan", "target":{"resource":"base:grain"}, "when":{"campaign_day":{"min":1,"max":7}}, "modifier":{"field":"output","add_basis_points":1000}}
+    ],
+    "events": [
+      {"id":"sample.demand:market", "day":7, "region":"base:mill", "resource":"base:grain", "extra_need":30}
+    ]
+  },
+  "commands": [
+    {"seq":1, "tick":24, "actor":"base:alder", "op":"set_repair", "region":"base:mill", "value_bp":2000},
+    {"seq":2, "tick":48, "actor":"base:alder", "op":"set_repair", "region":"base:mill", "value_bp":4000}
+  ],
+  "expected": [
+    {"day":1, "date":"1936-02-26", "output":110, "used":0,  "sent":[56,55], "transit":111, "stocks":[0,0,0],      "states":["active","active"]},
+    {"day":2, "date":"1936-02-27", "output":88,  "used":0,  "sent":[44,44], "transit":88,  "stocks":[0,56,55],    "states":["active","active"]},
+    {"day":3, "date":"1936-02-28", "output":66,  "used":0,  "sent":[0,0],   "transit":0,   "stocks":[66,100,99],  "states":["met","missed"]},
+    {"day":4, "date":"1936-02-29", "output":66,  "used":0,  "sent":[0,0],   "transit":0,   "stocks":[132,100,99], "states":["met","missed"]},
+    {"day":5, "date":"1936-03-01", "output":66,  "used":0,  "sent":[0,0],   "transit":0,   "stocks":[198,100,99], "states":["met","missed"]},
+    {"day":6, "date":"1936-03-02", "output":66,  "used":0,  "sent":[0,0],   "transit":0,   "stocks":[264,100,99], "states":["met","missed"]},
+    {"day":7, "date":"1936-03-03", "output":66,  "used":30, "sent":[0,0],   "transit":0,   "stocks":[300,100,99], "states":["met","missed"]},
+    {"day":8, "date":"1936-03-04", "output":60,  "used":0,  "sent":[0,0],   "transit":0,   "stocks":[360,100,99], "states":["met","missed"]}
+  ]
+}

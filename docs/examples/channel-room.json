@@ -1,0 +1,4 @@
+{
+  "countries": ["ns:fra", "ns:bel"],
+  "settings": {"grace_ms": 30000, "caretaker": true, "shared_clock": false}
+}

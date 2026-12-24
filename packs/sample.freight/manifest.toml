@@ -1,0 +1,7 @@
+id = "sample.freight"
+version = "1.0.0"
+api_version = 1
+depends = ["base@^0.1","sample.factory@^1"]
+definitions = "orders.json"
+patches = "openings.json"
+extensions = "network.json"

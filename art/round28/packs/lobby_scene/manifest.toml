@@ -1,0 +1,6 @@
+format = 3
+id = "art.scene.lobby_scene"
+version = "0.28.0"
+api_version = 1
+depends = ["art.core@=0.28.0"]
+resources = "resources.json"

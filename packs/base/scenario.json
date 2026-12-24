@@ -1,0 +1,97 @@
+{
+  "start": "1936-02-26",
+  "days": 8,
+  "seed": 42,
+  "countries": [
+    "base:alder",
+    "base:birch",
+    "base:cedar"
+  ],
+  "resources": [
+    "base:grain"
+  ],
+  "regions": [
+    {
+      "id": "base:mill",
+      "pick": 101,
+      "owner": "base:alder",
+      "controller": "base:alder",
+      "repair_bp": 0
+    },
+    {
+      "id": "base:port",
+      "pick": 205,
+      "owner": "base:birch",
+      "controller": "base:birch",
+      "repair_bp": 0
+    },
+    {
+      "id": "base:vale",
+      "pick": 309,
+      "owner": "base:cedar",
+      "controller": "base:cedar",
+      "repair_bp": 0
+    }
+  ],
+  "lanes": [
+    {
+      "from": "base:mill",
+      "to": "base:port",
+      "resource": "base:grain",
+      "capacity": 60,
+      "max_capacity": 100,
+      "travel_days": 1
+    },
+    {
+      "from": "base:mill",
+      "to": "base:vale",
+      "resource": "base:grain",
+      "capacity": 60,
+      "max_capacity": 100,
+      "travel_days": 1
+    }
+  ],
+  "cells": [
+    {
+      "region": "base:mill",
+      "resource": "base:grain",
+      "opening": 1,
+      "base_output": 100,
+      "daily_need": 0
+    }
+  ],
+  "contracts": [
+    {
+      "id": "base:c1",
+      "supplier": "base:alder",
+      "recipient": "base:birch",
+      "from": "base:mill",
+      "to": "base:port",
+      "resource": "base:grain",
+      "quantity": 100,
+      "priority": 1,
+      "due_day": 3
+    },
+    {
+      "id": "base:c2",
+      "supplier": "base:alder",
+      "recipient": "base:cedar",
+      "from": "base:mill",
+      "to": "base:vale",
+      "resource": "base:grain",
+      "quantity": 100,
+      "priority": 1,
+      "due_day": 3
+    }
+  ],
+  "modifiers": [],
+  "events": [
+    {
+      "id": "sample.demand:market",
+      "day": 7,
+      "region": "base:mill",
+      "resource": "base:grain",
+      "extra_need": 30
+    }
+  ]
+}

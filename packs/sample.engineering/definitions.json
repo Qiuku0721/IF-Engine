@@ -1,0 +1,120 @@
+{
+  "resources": [
+    "sample.engineering:food",
+    "sample.engineering:ore",
+    "sample.engineering:metal",
+    "sample.engineering:fuel",
+    "sample.engineering:materials",
+    "sample.engineering:equipment"
+  ],
+  "cells": [
+    {
+      "region": "base:mill",
+      "resource": "sample.engineering:food",
+      "opening": 0,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.engineering:ore",
+      "opening": 20,
+      "base_output": 10,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.engineering:metal",
+      "opening": 30,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.engineering:fuel",
+      "opening": 100,
+      "base_output": 3,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.engineering:materials",
+      "opening": 40,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:mill",
+      "resource": "sample.engineering:equipment",
+      "opening": 4,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:port",
+      "resource": "sample.engineering:fuel",
+      "opening": 100,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:port",
+      "resource": "sample.engineering:materials",
+      "opening": 4,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:port",
+      "resource": "sample.engineering:equipment",
+      "opening": 0,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:vale",
+      "resource": "sample.engineering:fuel",
+      "opening": 100,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:vale",
+      "resource": "sample.engineering:materials",
+      "opening": 4,
+      "base_output": 0,
+      "daily_need": 0
+    },
+    {
+      "region": "base:vale",
+      "resource": "sample.engineering:equipment",
+      "opening": 2,
+      "base_output": 0,
+      "daily_need": 0
+    }
+  ],
+  "contracts": [
+    {
+      "id": "sample.engineering:move",
+      "supplier": "base:alder",
+      "recipient": "base:alder",
+      "from": "base:mill",
+      "to": "base:port",
+      "resource": "sample.engineering:equipment",
+      "quantity": 1,
+      "priority": 4,
+      "due_day": 8
+    },
+    {
+      "id": "sample.engineering:purchase",
+      "supplier": "base:cedar",
+      "recipient": "base:alder",
+      "from": "base:vale",
+      "to": "base:port",
+      "resource": "sample.engineering:equipment",
+      "quantity": 2,
+      "priority": 3,
+      "due_day": 8
+    }
+  ]
+}

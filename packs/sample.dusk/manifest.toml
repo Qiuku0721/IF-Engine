@@ -1,0 +1,6 @@
+format = 3
+id = "sample.dusk"
+version = "1.0.0"
+api_version = 1
+resources = "resources.json"
+depends = ["sample.bulletin@^1", "sample.relief@^1"]

@@ -1,0 +1,7 @@
+{
+  "produce": {
+    "line": "ns:shop_arras",
+    "model": "ns:field",
+    "batches": 3
+  }
+}

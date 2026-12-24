@@ -1,0 +1,628 @@
+{
+  "version": "0.31.0",
+  "namespace": "art.core",
+  "size": [
+    40,
+    40
+  ],
+  "density": 2,
+  "disabledOpacity": 0.46,
+  "items": {
+    "politics": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／政治总览",
+      "design": "POL-03",
+      "zh-CN": "政治总览",
+      "en-GB": "Politics"
+    },
+    "cabinet": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／内阁任命",
+      "design": "POL-05",
+      "zh-CN": "内阁任命",
+      "en-GB": "Appoint minister"
+    },
+    "law": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／颁行法律",
+      "design": "POL-04",
+      "zh-CN": "颁行法律",
+      "en-GB": "Enact law"
+    },
+    "authorize": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／授予权限",
+      "design": "POL-03",
+      "zh-CN": "授予权限",
+      "en-GB": "Grant power"
+    },
+    "reform": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／推进改革",
+      "design": "POL-06",
+      "zh-CN": "推进改革",
+      "en-GB": "Reform"
+    },
+    "coalition": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／重组政府",
+      "design": "POL-07",
+      "zh-CN": "重组政府",
+      "en-GB": "Form coalition"
+    },
+    "agenda": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／答复议案",
+      "design": "POL-08",
+      "zh-CN": "答复议案",
+      "en-GB": "Answer motion"
+    },
+    "mandate": {
+      "batch": "A04-3",
+      "usage": "政治与内阁／收回授权",
+      "design": "POL-03",
+      "zh-CN": "收回授权",
+      "en-GB": "Revoke power"
+    },
+    "economy": {
+      "batch": "A04-3",
+      "usage": "经济与预算／经济总览",
+      "design": "ECO-04",
+      "zh-CN": "经济总览",
+      "en-GB": "Economy"
+    },
+    "budget": {
+      "batch": "A04-3",
+      "usage": "经济与预算／分配预算",
+      "design": "ECO-04",
+      "zh-CN": "分配预算",
+      "en-GB": "Allocate budget"
+    },
+    "cut_spending": {
+      "batch": "A04-3",
+      "usage": "经济与预算／削减开支",
+      "design": "ECO-04",
+      "zh-CN": "削减开支",
+      "en-GB": "Cut spending"
+    },
+    "census": {
+      "batch": "A04-3",
+      "usage": "经济与预算／人口统计",
+      "design": "ECO-04",
+      "zh-CN": "人口统计",
+      "en-GB": "Census"
+    },
+    "labor": {
+      "batch": "A04-3",
+      "usage": "经济与预算／调整用工",
+      "design": "ECO-02",
+      "zh-CN": "调整用工",
+      "en-GB": "Assign labour"
+    },
+    "ration": {
+      "batch": "A04-3",
+      "usage": "经济与预算／调整配给",
+      "design": "ECO-04",
+      "zh-CN": "调整配给",
+      "en-GB": "Set rations"
+    },
+    "trade": {
+      "batch": "A04-3",
+      "usage": "经济与预算／发起贸易",
+      "design": "ECO-06",
+      "zh-CN": "发起贸易",
+      "en-GB": "Start trade"
+    },
+    "ledger": {
+      "batch": "A04-3",
+      "usage": "经济与预算／查看收支",
+      "design": "ECO-04",
+      "zh-CN": "查看收支",
+      "en-GB": "Ledger"
+    },
+    "military": {
+      "batch": "A04-3",
+      "usage": "联合作战／军事总览",
+      "design": "MIL-06",
+      "zh-CN": "军事总览",
+      "en-GB": "Military"
+    },
+    "recruit": {
+      "batch": "A04-3",
+      "usage": "联合作战／组建部队",
+      "design": "MIL-03",
+      "zh-CN": "组建部队",
+      "en-GB": "Raise unit"
+    },
+    "train": {
+      "batch": "A04-3",
+      "usage": "联合作战／训练部队",
+      "design": "MIL-03",
+      "zh-CN": "训练部队",
+      "en-GB": "Train troops"
+    },
+    "march": {
+      "batch": "A04-3",
+      "usage": "联合作战／下达行军",
+      "design": "MIL-06",
+      "zh-CN": "下达行军",
+      "en-GB": "March"
+    },
+    "attack": {
+      "batch": "A04-3",
+      "usage": "联合作战／发起进攻",
+      "design": "MIL-05",
+      "zh-CN": "发起进攻",
+      "en-GB": "Attack"
+    },
+    "defend": {
+      "batch": "A04-3",
+      "usage": "联合作战／部署防御",
+      "design": "MIL-05",
+      "zh-CN": "部署防御",
+      "en-GB": "Defend"
+    },
+    "retreat": {
+      "batch": "A04-3",
+      "usage": "联合作战／主动撤退",
+      "design": "MIL-05",
+      "zh-CN": "主动撤退",
+      "en-GB": "Retreat"
+    },
+    "land": {
+      "batch": "A04-3",
+      "usage": "联合作战／发起登陆",
+      "design": "MIL-09",
+      "zh-CN": "发起登陆",
+      "en-GB": "Land troops"
+    },
+    "industry": {
+      "batch": "A04-3",
+      "usage": "工业与建设／工业总览",
+      "design": "IND-03",
+      "zh-CN": "工业总览",
+      "en-GB": "Industry"
+    },
+    "build": {
+      "batch": "A04-3",
+      "usage": "工业与建设／开工建设",
+      "design": "IND-05",
+      "zh-CN": "开工建设",
+      "en-GB": "Build"
+    },
+    "repair": {
+      "batch": "A04-3",
+      "usage": "工业与建设／安排修复",
+      "design": "IND-05",
+      "zh-CN": "安排修复",
+      "en-GB": "Repair"
+    },
+    "relocate": {
+      "batch": "A04-3",
+      "usage": "工业与建设／搬迁设施",
+      "design": "IND-06",
+      "zh-CN": "搬迁设施",
+      "en-GB": "Move facility"
+    },
+    "convert": {
+      "batch": "A04-3",
+      "usage": "工业与建设／转换生产线",
+      "design": "IND-04",
+      "zh-CN": "转换生产线",
+      "en-GB": "Retool line"
+    },
+    "maintain": {
+      "batch": "A04-3",
+      "usage": "工业与建设／安排维护",
+      "design": "IND-06",
+      "zh-CN": "安排维护",
+      "en-GB": "Maintenance"
+    },
+    "procure": {
+      "batch": "A04-3",
+      "usage": "工业与建设／采购设备",
+      "design": "IND-03",
+      "zh-CN": "采购设备",
+      "en-GB": "Buy equipment"
+    },
+    "mobilize": {
+      "batch": "A04-3",
+      "usage": "工业与建设／工业动员",
+      "design": "IND-07",
+      "zh-CN": "工业动员",
+      "en-GB": "Mobilise plants"
+    },
+    "science": {
+      "batch": "A04-3",
+      "usage": "研究树／科技总览",
+      "design": "TEC-04",
+      "zh-CN": "科技总览",
+      "en-GB": "Science"
+    },
+    "research": {
+      "batch": "A04-3",
+      "usage": "研究树／开始研究",
+      "design": "TEC-02",
+      "zh-CN": "开始研究",
+      "en-GB": "Start research"
+    },
+    "queue": {
+      "batch": "A04-3",
+      "usage": "研究树／加入排期",
+      "design": "TEC-02",
+      "zh-CN": "加入排期",
+      "en-GB": "Queue project"
+    },
+    "suspend": {
+      "batch": "A04-3",
+      "usage": "研究树／挂起研究",
+      "design": "TEC-02",
+      "zh-CN": "挂起研究",
+      "en-GB": "Pause research"
+    },
+    "pilot": {
+      "batch": "A04-3",
+      "usage": "研究树／启动试点",
+      "design": "TEC-03",
+      "zh-CN": "启动试点",
+      "en-GB": "Start pilot"
+    },
+    "apply": {
+      "batch": "A04-3",
+      "usage": "研究树／推广成果",
+      "design": "TEC-03",
+      "zh-CN": "推广成果",
+      "en-GB": "Roll out"
+    },
+    "co_research": {
+      "batch": "A04-3",
+      "usage": "研究树／联合研发",
+      "design": "TEC-05",
+      "zh-CN": "联合研发",
+      "en-GB": "Joint research"
+    },
+    "license": {
+      "batch": "A04-3",
+      "usage": "研究树／申请许可",
+      "design": "TEC-05",
+      "zh-CN": "申请许可",
+      "en-GB": "Request licence"
+    },
+    "diplomacy": {
+      "batch": "A04-3",
+      "usage": "外交谈判／外交总览",
+      "design": "DIP-02",
+      "zh-CN": "外交总览",
+      "en-GB": "Diplomacy"
+    },
+    "propose": {
+      "batch": "A04-3",
+      "usage": "外交谈判／提出条约",
+      "design": "DIP-02",
+      "zh-CN": "提出条约",
+      "en-GB": "Offer treaty"
+    },
+    "counter": {
+      "batch": "A04-3",
+      "usage": "外交谈判／还价",
+      "design": "DIP-06",
+      "zh-CN": "还价",
+      "en-GB": "Counteroffer"
+    },
+    "sign": {
+      "batch": "A04-3",
+      "usage": "外交谈判／签署条约",
+      "design": "DIP-06",
+      "zh-CN": "签署条约",
+      "en-GB": "Sign treaty"
+    },
+    "guarantee": {
+      "batch": "A04-3",
+      "usage": "外交谈判／提供保证",
+      "design": "DIP-02",
+      "zh-CN": "提供保证",
+      "en-GB": "Guarantee"
+    },
+    "declare_war": {
+      "batch": "A04-3",
+      "usage": "外交谈判／宣战",
+      "design": "DIP-05",
+      "zh-CN": "宣战",
+      "en-GB": "Declare war"
+    },
+    "peace": {
+      "batch": "A04-3",
+      "usage": "外交谈判／议和",
+      "design": "DIP-07",
+      "zh-CN": "议和",
+      "en-GB": "Seek peace"
+    },
+    "join": {
+      "batch": "A04-3",
+      "usage": "外交谈判／加入阵营",
+      "design": "DIP-02",
+      "zh-CN": "加入阵营",
+      "en-GB": "Join alliance"
+    },
+    "logistics": {
+      "batch": "A04-3",
+      "usage": "后勤调运／后勤总览",
+      "design": "LOG-04",
+      "zh-CN": "后勤总览",
+      "en-GB": "Logistics"
+    },
+    "dispatch": {
+      "batch": "A04-3",
+      "usage": "后勤调运／发运",
+      "design": "LOG-04",
+      "zh-CN": "发运",
+      "en-GB": "Dispatch"
+    },
+    "reroute": {
+      "batch": "A04-3",
+      "usage": "后勤调运／改道",
+      "design": "LOG-04",
+      "zh-CN": "改道",
+      "en-GB": "Reroute"
+    },
+    "priority": {
+      "batch": "A04-3",
+      "usage": "后勤调运／设置优先级",
+      "design": "LOG-04",
+      "zh-CN": "设置优先级",
+      "en-GB": "Set priority"
+    },
+    "reserve": {
+      "batch": "A04-3",
+      "usage": "后勤调运／设定储备",
+      "design": "LOG-04",
+      "zh-CN": "设定储备",
+      "en-GB": "Set reserves"
+    },
+    "replenish": {
+      "batch": "A04-3",
+      "usage": "后勤调运／补充军需",
+      "design": "LOG-05",
+      "zh-CN": "补充军需",
+      "en-GB": "Resupply"
+    },
+    "escort": {
+      "batch": "A04-3",
+      "usage": "后勤调运／安排护航",
+      "design": "MIL-07",
+      "zh-CN": "安排护航",
+      "en-GB": "Escort"
+    },
+    "embargo": {
+      "batch": "A04-3",
+      "usage": "后勤调运／中止通行",
+      "design": "LOG-04",
+      "zh-CN": "中止通行",
+      "en-GB": "Block transit"
+    },
+    "host": {
+      "batch": "A04-5",
+      "usage": "房间与席位／创建房间",
+      "design": "SYS-01",
+      "zh-CN": "创建房间",
+      "en-GB": "Create room"
+    },
+    "browse_room": {
+      "batch": "A04-5",
+      "usage": "房间与席位／浏览房间",
+      "design": "SYS-01",
+      "zh-CN": "浏览房间",
+      "en-GB": "Find room"
+    },
+    "enter_room": {
+      "batch": "A04-5",
+      "usage": "房间与席位／加入房间",
+      "design": "SYS-01",
+      "zh-CN": "加入房间",
+      "en-GB": "Join room"
+    },
+    "leave_room": {
+      "batch": "A04-5",
+      "usage": "房间与席位／离开房间",
+      "design": "SYS-01",
+      "zh-CN": "离开房间",
+      "en-GB": "Leave room"
+    },
+    "invite": {
+      "batch": "A04-5",
+      "usage": "房间与席位／席位邀请",
+      "design": "SYS-01",
+      "zh-CN": "席位邀请",
+      "en-GB": "Invite player"
+    },
+    "claim_seat": {
+      "batch": "A04-5",
+      "usage": "房间与席位／认领席位",
+      "design": "SYS-01",
+      "zh-CN": "认领席位",
+      "en-GB": "Claim seat"
+    },
+    "swap_seat": {
+      "batch": "A04-5",
+      "usage": "房间与席位／交换席位",
+      "design": "SYS-01",
+      "zh-CN": "交换席位",
+      "en-GB": "Swap seats"
+    },
+    "spectate": {
+      "batch": "A04-5",
+      "usage": "房间与席位／旁观",
+      "design": "SYS-01",
+      "zh-CN": "旁观",
+      "en-GB": "Spectate"
+    },
+    "ready": {
+      "batch": "A04-5",
+      "usage": "房间与席位／准备就绪",
+      "design": "SYS-01",
+      "zh-CN": "准备就绪",
+      "en-GB": "Ready"
+    },
+    "cancel_ready": {
+      "batch": "A04-5",
+      "usage": "房间与席位／取消准备",
+      "design": "SYS-01",
+      "zh-CN": "取消准备",
+      "en-GB": "Not ready"
+    },
+    "kick": {
+      "batch": "A04-5",
+      "usage": "房间与席位／移出房间",
+      "design": "SYS-01",
+      "zh-CN": "移出房间",
+      "en-GB": "Remove player"
+    },
+    "permissions": {
+      "batch": "A04-5",
+      "usage": "房间与席位／席位权限",
+      "design": "SYS-01",
+      "zh-CN": "席位权限",
+      "en-GB": "Seat rights"
+    },
+    "delegate": {
+      "batch": "A04-5",
+      "usage": "房间与席位／委托AI",
+      "design": "SYS-01",
+      "zh-CN": "委托AI",
+      "en-GB": "Delegate to AI"
+    },
+    "takeover": {
+      "batch": "A04-5",
+      "usage": "房间与席位／人工接管",
+      "design": "SYS-01",
+      "zh-CN": "人工接管",
+      "en-GB": "Take control"
+    },
+    "disconnect": {
+      "batch": "A04-5",
+      "usage": "房间与席位／连接中断",
+      "design": "SYS-01",
+      "zh-CN": "连接中断",
+      "en-GB": "Disconnected"
+    },
+    "reconnect": {
+      "batch": "A04-5",
+      "usage": "房间与席位／尝试重连",
+      "design": "SYS-01",
+      "zh-CN": "尝试重连",
+      "en-GB": "Reconnect"
+    },
+    "sync": {
+      "batch": "A04-5",
+      "usage": "房间与席位／同步进度",
+      "design": "SYS-01",
+      "zh-CN": "同步进度",
+      "en-GB": "Sync progress"
+    },
+    "resend": {
+      "batch": "A04-5",
+      "usage": "房间与席位／重发命令",
+      "design": "SYS-01",
+      "zh-CN": "重发命令",
+      "en-GB": "Resend order"
+    },
+    "verify": {
+      "batch": "A04-5",
+      "usage": "房间与席位／校验内容",
+      "design": "SYS-01",
+      "zh-CN": "校验内容",
+      "en-GB": "Verify content"
+    },
+    "launch": {
+      "batch": "A04-5",
+      "usage": "房间与席位／启动房间",
+      "design": "SYS-01",
+      "zh-CN": "启动房间",
+      "en-GB": "Launch room"
+    },
+    "settings": {
+      "batch": "A04-6",
+      "usage": "偏好设置／设置入口",
+      "design": "SYS-01",
+      "zh-CN": "设置入口",
+      "en-GB": "Settings"
+    },
+    "language": {
+      "batch": "A04-6",
+      "usage": "偏好设置／切换语言",
+      "design": "SYS-01",
+      "zh-CN": "切换语言",
+      "en-GB": "Language"
+    },
+    "sound": {
+      "batch": "A04-6",
+      "usage": "偏好设置／音量",
+      "design": "SYS-01",
+      "zh-CN": "音量",
+      "en-GB": "Volume"
+    },
+    "mute": {
+      "batch": "A04-6",
+      "usage": "偏好设置／静音",
+      "design": "SYS-01",
+      "zh-CN": "静音",
+      "en-GB": "Mute"
+    },
+    "display": {
+      "batch": "A04-6",
+      "usage": "偏好设置／画面设置",
+      "design": "SYS-01",
+      "zh-CN": "画面设置",
+      "en-GB": "Display"
+    },
+    "fullscreen": {
+      "batch": "A04-6",
+      "usage": "偏好设置／全屏分辨率",
+      "design": "SYS-01",
+      "zh-CN": "全屏分辨率",
+      "en-GB": "Full screen"
+    },
+    "keybind": {
+      "batch": "A04-6",
+      "usage": "偏好设置／键位绑定",
+      "design": "SYS-01",
+      "zh-CN": "键位绑定",
+      "en-GB": "Key bindings"
+    },
+    "text_size": {
+      "batch": "A04-6",
+      "usage": "偏好设置／字体大小",
+      "design": "SYS-01",
+      "zh-CN": "字体大小",
+      "en-GB": "Text size"
+    },
+    "contrast": {
+      "batch": "A04-6",
+      "usage": "偏好设置／高对比度",
+      "design": "SYS-01",
+      "zh-CN": "高对比度",
+      "en-GB": "High contrast"
+    },
+    "color_blind": {
+      "batch": "A04-6",
+      "usage": "偏好设置／色觉辅助",
+      "design": "SYS-01",
+      "zh-CN": "色觉辅助",
+      "en-GB": "Colour aid"
+    },
+    "reduce_motion": {
+      "batch": "A04-6",
+      "usage": "偏好设置／减少动画",
+      "design": "SYS-01",
+      "zh-CN": "减少动画",
+      "en-GB": "Less motion"
+    },
+    "defaults": {
+      "batch": "A04-6",
+      "usage": "偏好设置／恢复默认",
+      "design": "SYS-01",
+      "zh-CN": "恢复默认",
+      "en-GB": "Reset defaults"
+    }
+  }
+}

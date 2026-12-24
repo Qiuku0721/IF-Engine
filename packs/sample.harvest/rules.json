@@ -1,0 +1,9 @@
+[
+  {
+    "id": "sample.harvest:week_one",
+    "phase": "production.plan",
+    "target": {"resource": "base:grain"},
+    "when": {"campaign_day": {"min": 1, "max": 7}},
+    "modifier": {"field": "output", "add_basis_points": 1000}
+  }
+]

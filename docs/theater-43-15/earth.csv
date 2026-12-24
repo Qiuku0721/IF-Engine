@@ -1,0 +1,243 @@
+﻿地块,归属,控制,行政,陆邻,沿海
+earth:r_abw,earth:abw,earth:abw,earth:district,,earth:ocean
+earth:r_afg,earth:afg,earth:afg,earth:district,earth:r_chn earth:r_irn earth:r_pak earth:r_tjk earth:r_tkm earth:r_uzb,
+earth:r_ago,earth:ago,earth:ago,earth:district,earth:r_cod earth:r_cog earth:r_nam earth:r_zmb,earth:ocean
+earth:r_aia,earth:aia,earth:aia,earth:district,earth:r_maf,earth:ocean
+earth:r_alb,earth:alb,earth:alb,earth:district,earth:r_grc earth:r_kos earth:r_mkd earth:r_mne,earth:ocean
+earth:r_ald,earth:ald,earth:ald,earth:district,,earth:ocean
+earth:r_and,earth:and,earth:and,earth:district,earth:r_esp earth:r_fra,
+earth:r_are,earth:are,earth:are,earth:district,earth:r_omn earth:r_sau,earth:ocean
+earth:r_arg,earth:arg,earth:arg,earth:district,earth:r_bol earth:r_bra earth:r_chl earth:r_pry earth:r_ury,earth:ocean
+earth:r_arm,earth:arm,earth:arm,earth:district,earth:r_aze earth:r_geo earth:r_irn earth:r_tur,
+earth:r_asm,earth:asm,earth:asm,earth:district,,earth:ocean
+earth:r_ata,earth:ata,earth:ata,earth:district,,earth:ocean
+earth:r_atc,earth:atc,earth:atc,earth:district,,earth:ocean
+earth:r_atf,earth:atf,earth:atf,earth:district,,earth:ocean
+earth:r_atg,earth:atg,earth:atg,earth:district,,earth:ocean
+earth:r_aus,earth:aus,earth:aus,earth:district,,earth:ocean
+earth:r_aut,earth:aut,earth:aut,earth:district,earth:r_che earth:r_cze earth:r_deu earth:r_hun earth:r_ita earth:r_lie earth:r_svk earth:r_svn,
+earth:r_aze,earth:aze,earth:aze,earth:district,earth:r_arm earth:r_geo earth:r_irn earth:r_rus,earth:ocean
+earth:r_bdi,earth:bdi,earth:bdi,earth:district,earth:r_cod earth:r_rwa earth:r_tza,
+earth:r_bel,earth:bel,earth:bel,earth:district,earth:r_deu earth:r_fra earth:r_lux earth:r_nld,earth:ocean
+earth:r_ben,earth:ben,earth:ben,earth:district,earth:r_bfa earth:r_ner earth:r_nga earth:r_tgo,earth:ocean
+earth:r_bfa,earth:bfa,earth:bfa,earth:district,earth:r_ben earth:r_civ earth:r_gha earth:r_mli earth:r_ner earth:r_tgo,
+earth:r_bgd,earth:bgd,earth:bgd,earth:district,earth:r_ind earth:r_mmr,earth:ocean
+earth:r_bgr,earth:bgr,earth:bgr,earth:district,earth:r_grc earth:r_mkd earth:r_rou earth:r_srb earth:r_tur,earth:ocean
+earth:r_bhr,earth:bhr,earth:bhr,earth:district,,earth:ocean
+earth:r_bhs,earth:bhs,earth:bhs,earth:district,,earth:ocean
+earth:r_bih,earth:bih,earth:bih,earth:district,earth:r_hrv earth:r_mne earth:r_srb,earth:ocean
+earth:r_blm,earth:blm,earth:blm,earth:district,earth:r_sxm,earth:ocean
+earth:r_blr,earth:blr,earth:blr,earth:district,earth:r_ltu earth:r_lva earth:r_pol earth:r_rus earth:r_ukr,
+earth:r_blz,earth:blz,earth:blz,earth:district,earth:r_gtm earth:r_mex,earth:ocean
+earth:r_bmu,earth:bmu,earth:bmu,earth:district,,earth:ocean
+earth:r_bol,earth:bol,earth:bol,earth:district,earth:r_arg earth:r_bra earth:r_chl earth:r_per earth:r_pry,
+earth:r_bra,earth:bra,earth:bra,earth:district,earth:r_arg earth:r_bol earth:r_col earth:r_fra earth:r_guy earth:r_per earth:r_pry earth:r_sur earth:r_ury earth:r_ven,earth:ocean
+earth:r_brb,earth:brb,earth:brb,earth:district,,earth:ocean
+earth:r_brn,earth:brn,earth:brn,earth:district,earth:r_mys,earth:ocean
+earth:r_btn,earth:btn,earth:btn,earth:district,earth:r_chn earth:r_ind,
+earth:r_bwa,earth:bwa,earth:bwa,earth:district,earth:r_nam earth:r_zaf earth:r_zmb earth:r_zwe,
+earth:r_caf,earth:caf,earth:caf,earth:district,earth:r_cmr earth:r_cod earth:r_cog earth:r_sdn earth:r_sds earth:r_tcd,
+earth:r_can,earth:can,earth:can,earth:district,earth:r_usa,earth:ocean
+earth:r_che,earth:che,earth:che,earth:district,earth:r_aut earth:r_deu earth:r_fra earth:r_ita earth:r_lie,
+earth:r_chl,earth:chl,earth:chl,earth:district,earth:r_arg earth:r_bol earth:r_per,earth:ocean
+earth:r_chn,earth:chn,earth:chn,earth:district,earth:r_afg earth:r_btn earth:r_hkg earth:r_ind earth:r_kas earth:r_kaz earth:r_kgz earth:r_lao earth:r_mmr earth:r_mng earth:r_npl earth:r_pak earth:r_prk earth:r_rus earth:r_tjk earth:r_vnm,earth:ocean
+earth:r_civ,earth:civ,earth:civ,earth:district,earth:r_bfa earth:r_gha earth:r_gin earth:r_lbr earth:r_mli,earth:ocean
+earth:r_cmr,earth:cmr,earth:cmr,earth:district,earth:r_caf earth:r_cog earth:r_gab earth:r_gnq earth:r_nga earth:r_tcd,earth:ocean
+earth:r_cod,earth:cod,earth:cod,earth:district,earth:r_ago earth:r_bdi earth:r_caf earth:r_cog earth:r_rwa earth:r_sds earth:r_tza earth:r_uga earth:r_zmb,earth:ocean
+earth:r_cog,earth:cog,earth:cog,earth:district,earth:r_ago earth:r_caf earth:r_cmr earth:r_cod earth:r_gab,earth:ocean
+earth:r_cok,earth:cok,earth:cok,earth:district,,earth:ocean
+earth:r_col,earth:col,earth:col,earth:district,earth:r_bra earth:r_ecu earth:r_pan earth:r_per earth:r_ven,earth:ocean
+earth:r_com,earth:com,earth:com,earth:district,,earth:ocean
+earth:r_cpv,earth:cpv,earth:cpv,earth:district,,earth:ocean
+earth:r_cri,earth:cri,earth:cri,earth:district,earth:r_nic earth:r_pan,earth:ocean
+earth:r_cub,earth:cub,earth:cub,earth:district,,earth:ocean
+earth:r_cuw,earth:cuw,earth:cuw,earth:district,,earth:ocean
+earth:r_cym,earth:cym,earth:cym,earth:district,,earth:ocean
+earth:r_cyn,earth:cyn,earth:cyn,earth:district,earth:r_cyp,earth:ocean
+earth:r_cyp,earth:cyp,earth:cyp,earth:district,earth:r_cyn,earth:ocean
+earth:r_cze,earth:cze,earth:cze,earth:district,earth:r_aut earth:r_deu earth:r_pol earth:r_svk,
+earth:r_deu,earth:deu,earth:deu,earth:district,earth:r_aut earth:r_bel earth:r_che earth:r_cze earth:r_dnk earth:r_fra earth:r_lux earth:r_nld earth:r_pol,earth:ocean
+earth:r_dji,earth:dji,earth:dji,earth:district,earth:r_eri earth:r_eth earth:r_sol,earth:ocean
+earth:r_dma,earth:dma,earth:dma,earth:district,,earth:ocean
+earth:r_dnk,earth:dnk,earth:dnk,earth:district,earth:r_deu,earth:ocean
+earth:r_dom,earth:dom,earth:dom,earth:district,earth:r_hti,earth:ocean
+earth:r_dza,earth:dza,earth:dza,earth:district,earth:r_lby earth:r_mar earth:r_mli earth:r_mrt earth:r_ner earth:r_sah earth:r_tun,earth:ocean
+earth:r_ecu,earth:ecu,earth:ecu,earth:district,earth:r_col earth:r_per,earth:ocean
+earth:r_egy,earth:egy,earth:egy,earth:district,earth:r_isr earth:r_lby earth:r_sdn,earth:ocean
+earth:r_eri,earth:eri,earth:eri,earth:district,earth:r_dji earth:r_eth earth:r_sdn,earth:ocean
+earth:r_esp,earth:esp,earth:esp,earth:district,earth:r_and earth:r_fra earth:r_prt,earth:ocean
+earth:r_est,earth:est,earth:est,earth:district,earth:r_lva earth:r_rus,earth:ocean
+earth:r_eth,earth:eth,earth:eth,earth:district,earth:r_dji earth:r_eri earth:r_ken earth:r_sdn earth:r_sds earth:r_sol earth:r_som,
+earth:r_fin,earth:fin,earth:fin,earth:district,earth:r_nor earth:r_rus earth:r_swe,earth:ocean
+earth:r_fji,earth:fji,earth:fji,earth:district,,earth:ocean
+earth:r_flk,earth:flk,earth:flk,earth:district,,earth:ocean
+earth:r_fra,earth:fra,earth:fra,earth:district,earth:r_and earth:r_bel earth:r_bra earth:r_che earth:r_deu earth:r_esp earth:r_ita earth:r_lux earth:r_mco earth:r_sur,earth:ocean
+earth:r_fro,earth:fro,earth:fro,earth:district,,earth:ocean
+earth:r_fsm,earth:fsm,earth:fsm,earth:district,,earth:ocean
+earth:r_gab,earth:gab,earth:gab,earth:district,earth:r_cmr earth:r_cog earth:r_gnq,earth:ocean
+earth:r_gbr,earth:gbr,earth:gbr,earth:district,earth:r_irl,earth:ocean
+earth:r_geo,earth:geo,earth:geo,earth:district,earth:r_arm earth:r_aze earth:r_rus earth:r_tur,earth:ocean
+earth:r_ggy,earth:ggy,earth:ggy,earth:district,,earth:ocean
+earth:r_gha,earth:gha,earth:gha,earth:district,earth:r_bfa earth:r_civ earth:r_tgo,earth:ocean
+earth:r_gin,earth:gin,earth:gin,earth:district,earth:r_civ earth:r_gnb earth:r_lbr earth:r_mli earth:r_sen earth:r_sle,earth:ocean
+earth:r_gmb,earth:gmb,earth:gmb,earth:district,earth:r_sen,earth:ocean
+earth:r_gnb,earth:gnb,earth:gnb,earth:district,earth:r_gin earth:r_sen,earth:ocean
+earth:r_gnq,earth:gnq,earth:gnq,earth:district,earth:r_cmr earth:r_gab,earth:ocean
+earth:r_grc,earth:grc,earth:grc,earth:district,earth:r_alb earth:r_bgr earth:r_mkd earth:r_tur,earth:ocean
+earth:r_grd,earth:grd,earth:grd,earth:district,,earth:ocean
+earth:r_grl,earth:grl,earth:grl,earth:district,,earth:ocean
+earth:r_gtm,earth:gtm,earth:gtm,earth:district,earth:r_blz earth:r_hnd earth:r_mex earth:r_slv,earth:ocean
+earth:r_gum,earth:gum,earth:gum,earth:district,,earth:ocean
+earth:r_guy,earth:guy,earth:guy,earth:district,earth:r_bra earth:r_sur earth:r_ven,earth:ocean
+earth:r_hkg,earth:hkg,earth:hkg,earth:district,earth:r_chn,earth:ocean
+earth:r_hmd,earth:hmd,earth:hmd,earth:district,,earth:ocean
+earth:r_hnd,earth:hnd,earth:hnd,earth:district,earth:r_gtm earth:r_nic earth:r_slv,earth:ocean
+earth:r_hrv,earth:hrv,earth:hrv,earth:district,earth:r_bih earth:r_hun earth:r_ita earth:r_srb earth:r_svn,earth:ocean
+earth:r_hti,earth:hti,earth:hti,earth:district,earth:r_dom,earth:ocean
+earth:r_hun,earth:hun,earth:hun,earth:district,earth:r_aut earth:r_hrv earth:r_rou earth:r_srb earth:r_svk earth:r_svn earth:r_ukr,
+earth:r_idn,earth:idn,earth:idn,earth:district,earth:r_mys earth:r_png earth:r_tls,earth:ocean
+earth:r_imn,earth:imn,earth:imn,earth:district,,earth:ocean
+earth:r_ind,earth:ind,earth:ind,earth:district,earth:r_bgd earth:r_btn earth:r_chn earth:r_kas earth:r_mmr earth:r_npl earth:r_pak,earth:ocean
+earth:r_ioa,earth:ioa,earth:ioa,earth:district,,earth:ocean
+earth:r_iot,earth:iot,earth:iot,earth:district,,earth:ocean
+earth:r_irl,earth:irl,earth:irl,earth:district,earth:r_gbr,earth:ocean
+earth:r_irn,earth:irn,earth:irn,earth:district,earth:r_afg earth:r_arm earth:r_aze earth:r_irq earth:r_pak earth:r_tkm earth:r_tur,earth:ocean
+earth:r_irq,earth:irq,earth:irq,earth:district,earth:r_irn earth:r_jor earth:r_kwt earth:r_sau earth:r_syr earth:r_tur,earth:ocean
+earth:r_isl,earth:isl,earth:isl,earth:district,,earth:ocean
+earth:r_isr,earth:isr,earth:isr,earth:district,earth:r_egy earth:r_jor earth:r_lbn earth:r_psx earth:r_syr,earth:ocean
+earth:r_ita,earth:ita,earth:ita,earth:district,earth:r_aut earth:r_che earth:r_fra earth:r_hrv earth:r_smr earth:r_svn earth:r_vat,earth:ocean
+earth:r_jam,earth:jam,earth:jam,earth:district,,earth:ocean
+earth:r_jey,earth:jey,earth:jey,earth:district,,earth:ocean
+earth:r_jor,earth:jor,earth:jor,earth:district,earth:r_irq earth:r_isr earth:r_psx earth:r_sau earth:r_syr,earth:ocean
+earth:r_jpn,earth:jpn,earth:jpn,earth:district,,earth:ocean
+earth:r_kas,earth:kas,earth:kas,earth:district,earth:r_chn earth:r_ind earth:r_pak,
+earth:r_kaz,earth:kaz,earth:kaz,earth:district,earth:r_chn earth:r_kgz earth:r_rus earth:r_tkm earth:r_uzb,earth:ocean
+earth:r_ken,earth:ken,earth:ken,earth:district,earth:r_eth earth:r_sds earth:r_som earth:r_tza earth:r_uga,earth:ocean
+earth:r_kgz,earth:kgz,earth:kgz,earth:district,earth:r_chn earth:r_kaz earth:r_tjk earth:r_uzb,
+earth:r_khm,earth:khm,earth:khm,earth:district,earth:r_lao earth:r_tha earth:r_vnm,earth:ocean
+earth:r_kir,earth:kir,earth:kir,earth:district,,earth:ocean
+earth:r_kna,earth:kna,earth:kna,earth:district,,earth:ocean
+earth:r_kor,earth:kor,earth:kor,earth:district,earth:r_prk,earth:ocean
+earth:r_kos,earth:kos,earth:kos,earth:district,earth:r_alb earth:r_mkd earth:r_mne earth:r_srb,
+earth:r_kwt,earth:kwt,earth:kwt,earth:district,earth:r_irq earth:r_sau,earth:ocean
+earth:r_lao,earth:lao,earth:lao,earth:district,earth:r_chn earth:r_khm earth:r_mmr earth:r_tha earth:r_vnm,
+earth:r_lbn,earth:lbn,earth:lbn,earth:district,earth:r_isr earth:r_syr,earth:ocean
+earth:r_lbr,earth:lbr,earth:lbr,earth:district,earth:r_civ earth:r_gin earth:r_sle,earth:ocean
+earth:r_lby,earth:lby,earth:lby,earth:district,earth:r_dza earth:r_egy earth:r_ner earth:r_sdn earth:r_tcd earth:r_tun,earth:ocean
+earth:r_lca,earth:lca,earth:lca,earth:district,,earth:ocean
+earth:r_lie,earth:lie,earth:lie,earth:district,earth:r_aut earth:r_che,
+earth:r_lka,earth:lka,earth:lka,earth:district,,earth:ocean
+earth:r_lso,earth:lso,earth:lso,earth:district,earth:r_zaf,
+earth:r_ltu,earth:ltu,earth:ltu,earth:district,earth:r_blr earth:r_lva earth:r_pol earth:r_rus,earth:ocean
+earth:r_lux,earth:lux,earth:lux,earth:district,earth:r_bel earth:r_deu earth:r_fra,
+earth:r_lva,earth:lva,earth:lva,earth:district,earth:r_blr earth:r_est earth:r_ltu earth:r_rus,earth:ocean
+earth:r_mac,earth:mac,earth:mac,earth:district,,earth:ocean
+earth:r_maf,earth:maf,earth:maf,earth:district,earth:r_aia earth:r_sxm,earth:ocean
+earth:r_mar,earth:mar,earth:mar,earth:district,earth:r_dza earth:r_mrt earth:r_sah,earth:ocean
+earth:r_mco,earth:mco,earth:mco,earth:district,earth:r_fra,earth:ocean
+earth:r_mda,earth:mda,earth:mda,earth:district,earth:r_rou earth:r_ukr,
+earth:r_mdg,earth:mdg,earth:mdg,earth:district,,earth:ocean
+earth:r_mdv,earth:mdv,earth:mdv,earth:district,,earth:ocean
+earth:r_mex,earth:mex,earth:mex,earth:district,earth:r_blz earth:r_gtm earth:r_usa,earth:ocean
+earth:r_mhl,earth:mhl,earth:mhl,earth:district,,earth:ocean
+earth:r_mkd,earth:mkd,earth:mkd,earth:district,earth:r_alb earth:r_bgr earth:r_grc earth:r_kos earth:r_srb,
+earth:r_mli,earth:mli,earth:mli,earth:district,earth:r_bfa earth:r_civ earth:r_dza earth:r_gin earth:r_mrt earth:r_ner earth:r_sen,
+earth:r_mlt,earth:mlt,earth:mlt,earth:district,,earth:ocean
+earth:r_mmr,earth:mmr,earth:mmr,earth:district,earth:r_bgd earth:r_chn earth:r_ind earth:r_lao earth:r_tha,earth:ocean
+earth:r_mne,earth:mne,earth:mne,earth:district,earth:r_alb earth:r_bih earth:r_kos earth:r_srb,earth:ocean
+earth:r_mng,earth:mng,earth:mng,earth:district,earth:r_chn earth:r_rus,
+earth:r_mnp,earth:mnp,earth:mnp,earth:district,,earth:ocean
+earth:r_moz,earth:moz,earth:moz,earth:district,earth:r_mwi earth:r_swz earth:r_tza earth:r_zaf earth:r_zmb earth:r_zwe,earth:ocean
+earth:r_mrt,earth:mrt,earth:mrt,earth:district,earth:r_dza earth:r_mar earth:r_mli earth:r_sah earth:r_sen,earth:ocean
+earth:r_msr,earth:msr,earth:msr,earth:district,,earth:ocean
+earth:r_mus,earth:mus,earth:mus,earth:district,,earth:ocean
+earth:r_mwi,earth:mwi,earth:mwi,earth:district,earth:r_moz earth:r_tza earth:r_zmb,
+earth:r_mys,earth:mys,earth:mys,earth:district,earth:r_brn earth:r_idn earth:r_sgp earth:r_tha,earth:ocean
+earth:r_nam,earth:nam,earth:nam,earth:district,earth:r_ago earth:r_bwa earth:r_zaf earth:r_zmb,earth:ocean
+earth:r_ncl,earth:ncl,earth:ncl,earth:district,,earth:ocean
+earth:r_ner,earth:ner,earth:ner,earth:district,earth:r_ben earth:r_bfa earth:r_dza earth:r_lby earth:r_mli earth:r_nga earth:r_tcd,
+earth:r_nfk,earth:nfk,earth:nfk,earth:district,,earth:ocean
+earth:r_nga,earth:nga,earth:nga,earth:district,earth:r_ben earth:r_cmr earth:r_ner earth:r_tcd,earth:ocean
+earth:r_nic,earth:nic,earth:nic,earth:district,earth:r_cri earth:r_hnd,earth:ocean
+earth:r_niu,earth:niu,earth:niu,earth:district,,earth:ocean
+earth:r_nld,earth:nld,earth:nld,earth:district,earth:r_bel earth:r_deu,earth:ocean
+earth:r_nor,earth:nor,earth:nor,earth:district,earth:r_fin earth:r_rus earth:r_swe,earth:ocean
+earth:r_npl,earth:npl,earth:npl,earth:district,earth:r_chn earth:r_ind,
+earth:r_nru,earth:nru,earth:nru,earth:district,,earth:ocean
+earth:r_nzl,earth:nzl,earth:nzl,earth:district,,earth:ocean
+earth:r_omn,earth:omn,earth:omn,earth:district,earth:r_are earth:r_sau earth:r_yem,earth:ocean
+earth:r_pak,earth:pak,earth:pak,earth:district,earth:r_afg earth:r_chn earth:r_ind earth:r_irn earth:r_kas,earth:ocean
+earth:r_pan,earth:pan,earth:pan,earth:district,earth:r_col earth:r_cri,earth:ocean
+earth:r_pcn,earth:pcn,earth:pcn,earth:district,,earth:ocean
+earth:r_per,earth:per,earth:per,earth:district,earth:r_bol earth:r_bra earth:r_chl earth:r_col earth:r_ecu,earth:ocean
+earth:r_phl,earth:phl,earth:phl,earth:district,,earth:ocean
+earth:r_plw,earth:plw,earth:plw,earth:district,,earth:ocean
+earth:r_png,earth:png,earth:png,earth:district,earth:r_idn,earth:ocean
+earth:r_pol,earth:pol,earth:pol,earth:district,earth:r_blr earth:r_cze earth:r_deu earth:r_ltu earth:r_rus earth:r_svk earth:r_ukr,earth:ocean
+earth:r_pri,earth:pri,earth:pri,earth:district,,earth:ocean
+earth:r_prk,earth:prk,earth:prk,earth:district,earth:r_chn earth:r_kor earth:r_rus,earth:ocean
+earth:r_prt,earth:prt,earth:prt,earth:district,earth:r_esp,earth:ocean
+earth:r_pry,earth:pry,earth:pry,earth:district,earth:r_arg earth:r_bol earth:r_bra,
+earth:r_psx,earth:psx,earth:psx,earth:district,earth:r_isr earth:r_jor,earth:ocean
+earth:r_pyf,earth:pyf,earth:pyf,earth:district,,earth:ocean
+earth:r_qat,earth:qat,earth:qat,earth:district,earth:r_sau,earth:ocean
+earth:r_rou,earth:rou,earth:rou,earth:district,earth:r_bgr earth:r_hun earth:r_mda earth:r_srb earth:r_ukr,earth:ocean
+earth:r_rus,earth:rus,earth:rus,earth:district,earth:r_aze earth:r_blr earth:r_chn earth:r_est earth:r_fin earth:r_geo earth:r_kaz earth:r_ltu earth:r_lva earth:r_mng earth:r_nor earth:r_pol earth:r_prk earth:r_ukr,earth:ocean
+earth:r_rwa,earth:rwa,earth:rwa,earth:district,earth:r_bdi earth:r_cod earth:r_tza earth:r_uga,
+earth:r_sah,earth:sah,earth:sah,earth:district,earth:r_dza earth:r_mar earth:r_mrt,earth:ocean
+earth:r_sau,earth:sau,earth:sau,earth:district,earth:r_are earth:r_irq earth:r_jor earth:r_kwt earth:r_omn earth:r_qat earth:r_yem,earth:ocean
+earth:r_sdn,earth:sdn,earth:sdn,earth:district,earth:r_caf earth:r_egy earth:r_eri earth:r_eth earth:r_lby earth:r_sds earth:r_tcd,earth:ocean
+earth:r_sds,earth:sds,earth:sds,earth:district,earth:r_caf earth:r_cod earth:r_eth earth:r_ken earth:r_sdn earth:r_uga,
+earth:r_sen,earth:sen,earth:sen,earth:district,earth:r_gin earth:r_gmb earth:r_gnb earth:r_mli earth:r_mrt,earth:ocean
+earth:r_sgp,earth:sgp,earth:sgp,earth:district,earth:r_mys,earth:ocean
+earth:r_sgs,earth:sgs,earth:sgs,earth:district,,earth:ocean
+earth:r_shn,earth:shn,earth:shn,earth:district,,earth:ocean
+earth:r_slb,earth:slb,earth:slb,earth:district,,earth:ocean
+earth:r_sle,earth:sle,earth:sle,earth:district,earth:r_gin earth:r_lbr,earth:ocean
+earth:r_slv,earth:slv,earth:slv,earth:district,earth:r_gtm earth:r_hnd,earth:ocean
+earth:r_smr,earth:smr,earth:smr,earth:district,earth:r_ita,
+earth:r_sol,earth:sol,earth:sol,earth:district,earth:r_dji earth:r_eth earth:r_som,earth:ocean
+earth:r_som,earth:som,earth:som,earth:district,earth:r_eth earth:r_ken earth:r_sol,earth:ocean
+earth:r_spm,earth:spm,earth:spm,earth:district,,earth:ocean
+earth:r_srb,earth:srb,earth:srb,earth:district,earth:r_bgr earth:r_bih earth:r_hrv earth:r_hun earth:r_kos earth:r_mkd earth:r_mne earth:r_rou,
+earth:r_stp,earth:stp,earth:stp,earth:district,,earth:ocean
+earth:r_sur,earth:sur,earth:sur,earth:district,earth:r_bra earth:r_fra earth:r_guy,earth:ocean
+earth:r_svk,earth:svk,earth:svk,earth:district,earth:r_aut earth:r_cze earth:r_hun earth:r_pol earth:r_ukr,
+earth:r_svn,earth:svn,earth:svn,earth:district,earth:r_aut earth:r_hrv earth:r_hun earth:r_ita,
+earth:r_swe,earth:swe,earth:swe,earth:district,earth:r_fin earth:r_nor,earth:ocean
+earth:r_swz,earth:swz,earth:swz,earth:district,earth:r_moz earth:r_zaf,
+earth:r_sxm,earth:sxm,earth:sxm,earth:district,earth:r_blm earth:r_maf,earth:ocean
+earth:r_syc,earth:syc,earth:syc,earth:district,,earth:ocean
+earth:r_syr,earth:syr,earth:syr,earth:district,earth:r_irq earth:r_isr earth:r_jor earth:r_lbn earth:r_tur,earth:ocean
+earth:r_tca,earth:tca,earth:tca,earth:district,,earth:ocean
+earth:r_tcd,earth:tcd,earth:tcd,earth:district,earth:r_caf earth:r_cmr earth:r_lby earth:r_ner earth:r_nga earth:r_sdn,
+earth:r_tgo,earth:tgo,earth:tgo,earth:district,earth:r_ben earth:r_bfa earth:r_gha,earth:ocean
+earth:r_tha,earth:tha,earth:tha,earth:district,earth:r_khm earth:r_lao earth:r_mmr earth:r_mys,earth:ocean
+earth:r_tjk,earth:tjk,earth:tjk,earth:district,earth:r_afg earth:r_chn earth:r_kgz earth:r_uzb,
+earth:r_tkm,earth:tkm,earth:tkm,earth:district,earth:r_afg earth:r_irn earth:r_kaz earth:r_uzb,earth:ocean
+earth:r_tls,earth:tls,earth:tls,earth:district,earth:r_idn,earth:ocean
+earth:r_ton,earth:ton,earth:ton,earth:district,,earth:ocean
+earth:r_tto,earth:tto,earth:tto,earth:district,,earth:ocean
+earth:r_tun,earth:tun,earth:tun,earth:district,earth:r_dza earth:r_lby,earth:ocean
+earth:r_tur,earth:tur,earth:tur,earth:district,earth:r_arm earth:r_bgr earth:r_geo earth:r_grc earth:r_irn earth:r_irq earth:r_syr,earth:ocean
+earth:r_tuv,earth:tuv,earth:tuv,earth:district,,earth:ocean
+earth:r_twn,earth:twn,earth:twn,earth:district,,earth:ocean
+earth:r_tza,earth:tza,earth:tza,earth:district,earth:r_bdi earth:r_cod earth:r_ken earth:r_moz earth:r_mwi earth:r_rwa earth:r_uga earth:r_zmb,earth:ocean
+earth:r_uga,earth:uga,earth:uga,earth:district,earth:r_cod earth:r_ken earth:r_rwa earth:r_sds earth:r_tza,
+earth:r_ukr,earth:ukr,earth:ukr,earth:district,earth:r_blr earth:r_hun earth:r_mda earth:r_pol earth:r_rou earth:r_rus earth:r_svk,earth:ocean
+earth:r_ury,earth:ury,earth:ury,earth:district,earth:r_arg earth:r_bra,earth:ocean
+earth:r_usa,earth:usa,earth:usa,earth:district,earth:r_can earth:r_mex,earth:ocean
+earth:r_uzb,earth:uzb,earth:uzb,earth:district,earth:r_afg earth:r_kaz earth:r_kgz earth:r_tjk earth:r_tkm,
+earth:r_vat,earth:vat,earth:vat,earth:district,earth:r_ita,
+earth:r_vct,earth:vct,earth:vct,earth:district,,earth:ocean
+earth:r_ven,earth:ven,earth:ven,earth:district,earth:r_bra earth:r_col earth:r_guy,earth:ocean
+earth:r_vgb,earth:vgb,earth:vgb,earth:district,,earth:ocean
+earth:r_vir,earth:vir,earth:vir,earth:district,,earth:ocean
+earth:r_vnm,earth:vnm,earth:vnm,earth:district,earth:r_chn earth:r_khm earth:r_lao,earth:ocean
+earth:r_vut,earth:vut,earth:vut,earth:district,,earth:ocean
+earth:r_wlf,earth:wlf,earth:wlf,earth:district,,earth:ocean
+earth:r_wsm,earth:wsm,earth:wsm,earth:district,,earth:ocean
+earth:r_yem,earth:yem,earth:yem,earth:district,earth:r_omn earth:r_sau,earth:ocean
+earth:r_zaf,earth:zaf,earth:zaf,earth:district,earth:r_bwa earth:r_lso earth:r_moz earth:r_nam earth:r_swz earth:r_zwe,earth:ocean
+earth:r_zmb,earth:zmb,earth:zmb,earth:district,earth:r_ago earth:r_bwa earth:r_cod earth:r_moz earth:r_mwi earth:r_nam earth:r_tza earth:r_zwe,
+earth:r_zwe,earth:zwe,earth:zwe,earth:district,earth:r_bwa earth:r_moz earth:r_zaf earth:r_zmb,

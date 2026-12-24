@@ -1,0 +1,558 @@
+{
+  "units": [
+    {
+      "id": "ns:unit_0",
+      "region": "ns:r_middelburg",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_1",
+      "region": "ns:r_mons",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_2",
+      "region": "ns:r_southend",
+      "personnel": 9600,
+      "equipment": 960
+    },
+    {
+      "id": "ns:unit_3",
+      "region": "ns:r_arras",
+      "personnel": 1760,
+      "equipment": 88
+    },
+    {
+      "id": "ns:unit_4",
+      "region": "ns:r_gent",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_5",
+      "region": "ns:r_cambridge",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_6",
+      "region": "ns:r_ipswich",
+      "personnel": 9600,
+      "equipment": 960
+    },
+    {
+      "id": "ns:unit_7",
+      "region": "ns:r_brighton",
+      "personnel": 1760,
+      "equipment": 88
+    },
+    {
+      "id": "ns:unit_8",
+      "region": "ns:r_luton",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_9",
+      "region": "ns:r_dover",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_10",
+      "region": "ns:r_utrecht",
+      "personnel": 9600,
+      "equipment": 960
+    },
+    {
+      "id": "ns:unit_11",
+      "region": "ns:r_haarlem",
+      "personnel": 1760,
+      "equipment": 88
+    },
+    {
+      "id": "ns:unit_12",
+      "region": "ns:r_calais",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_13",
+      "region": "ns:r_brugge",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_14",
+      "region": "ns:r_namur",
+      "personnel": 9600,
+      "equipment": 960
+    },
+    {
+      "id": "ns:unit_15",
+      "region": "ns:r_charleroi",
+      "personnel": 1760,
+      "equipment": 88
+    },
+    {
+      "id": "ns:unit_16",
+      "region": "ns:r_rotterdam",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_17",
+      "region": "ns:r_lille",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_18",
+      "region": "ns:r_antwerpen",
+      "personnel": 9600,
+      "equipment": 960
+    },
+    {
+      "id": "ns:unit_19",
+      "region": "ns:r_hague",
+      "personnel": 1760,
+      "equipment": 88
+    },
+    {
+      "id": "ns:unit_20",
+      "region": "ns:r_brussels",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_21",
+      "region": "ns:r_amsterdam",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_22",
+      "region": "ns:r_london",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_23",
+      "region": "ns:r_london",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_24",
+      "region": "ns:r_london",
+      "personnel": 3000,
+      "equipment": 960
+    },
+    {
+      "id": "ns:unit_25",
+      "region": "ns:r_gbr2",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_26",
+      "region": "ns:r_gbr3",
+      "personnel": 9600,
+      "equipment": 960
+    },
+    {
+      "id": "ns:unit_27",
+      "region": "ns:r_gbr4",
+      "personnel": 1760,
+      "equipment": 88
+    },
+    {
+      "id": "ns:unit_28",
+      "region": "ns:r_gbr5",
+      "personnel": 2880,
+      "equipment": 144
+    },
+    {
+      "id": "ns:unit_29",
+      "region": "ns:r_gbr6",
+      "personnel": 4800,
+      "equipment": 480
+    },
+    {
+      "id": "ns:unit_30",
+      "region": "ns:r_london",
+      "personnel": 0,
+      "equipment": 0
+    }
+  ],
+  "army": {
+    "templates": {
+      "ns:line_v1": {
+        "name": "步兵师",
+        "formation": "division",
+        "branch": "infantry",
+        "components": [
+          {
+            "role": "主力",
+            "personnel": 3240,
+            "equipment": 162
+          },
+          {
+            "role": "支援",
+            "personnel": 360,
+            "equipment": 18
+          }
+        ],
+        "speed_kmh": 4,
+        "countries": [],
+        "until": "1946-01-01",
+        "from": "1939-01-01"
+      },
+      "ns:mobile_v1": {
+        "name": "机动旅",
+        "formation": "brigade",
+        "branch": "motorized",
+        "components": [
+          {
+            "role": "主力",
+            "personnel": 5400,
+            "equipment": 540
+          },
+          {
+            "role": "支援",
+            "personnel": 600,
+            "equipment": 60
+          }
+        ],
+        "speed_kmh": 8,
+        "countries": [],
+        "until": "1946-01-01",
+        "from": "1939-01-01"
+      },
+      "ns:armor_v1": {
+        "name": "装甲纵队",
+        "formation": "column",
+        "branch": "armor",
+        "components": [
+          {
+            "role": "主力",
+            "personnel": 10800,
+            "equipment": 1080
+          },
+          {
+            "role": "支援",
+            "personnel": 1200,
+            "equipment": 120
+          }
+        ],
+        "speed_kmh": 6,
+        "countries": [],
+        "until": "1946-01-01",
+        "from": "1939-01-01"
+      },
+      "ns:guard_v1": {
+        "name": "守备旅",
+        "formation": "brigade",
+        "branch": "garrison",
+        "components": [
+          {
+            "role": "主力",
+            "personnel": 1980,
+            "equipment": 99
+          },
+          {
+            "role": "支援",
+            "personnel": 220,
+            "equipment": 11
+          }
+        ],
+        "speed_kmh": 3,
+        "countries": [],
+        "until": "1946-01-01",
+        "from": "1939-01-01"
+      }
+    },
+    "postings": {
+      "ns:unit_0": {
+        "name": "第01部队",
+        "template": "ns:line_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_1": {
+        "name": "第02部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_2": {
+        "name": "第03部队",
+        "template": "ns:armor_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_3": {
+        "name": "第04部队",
+        "template": "ns:guard_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_4": {
+        "name": "第05部队",
+        "template": "ns:line_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_5": {
+        "name": "第06部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_6": {
+        "name": "第07部队",
+        "template": "ns:armor_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_7": {
+        "name": "第08部队",
+        "template": "ns:guard_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_8": {
+        "name": "第09部队",
+        "template": "ns:line_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_9": {
+        "name": "第10部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_10": {
+        "name": "第11部队",
+        "template": "ns:armor_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_11": {
+        "name": "第12部队",
+        "template": "ns:guard_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_12": {
+        "name": "第13部队",
+        "template": "ns:line_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_13": {
+        "name": "第14部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_14": {
+        "name": "第15部队",
+        "template": "ns:armor_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_15": {
+        "name": "第16部队",
+        "template": "ns:guard_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_16": {
+        "name": "第17部队",
+        "template": "ns:line_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_17": {
+        "name": "第18部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_18": {
+        "name": "第19部队",
+        "template": "ns:armor_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_19": {
+        "name": "第20部队",
+        "template": "ns:guard_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_20": {
+        "name": "第21部队",
+        "template": "ns:line_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_21": {
+        "name": "第22部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_22": {
+        "name": "第23部队",
+        "template": "ns:line_v1",
+        "hq": "ns:first",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_23": {
+        "name": "第24部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:first",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_24": {
+        "name": "第25部队",
+        "template": "ns:armor_v1",
+        "hq": "ns:first",
+        "reserve": true,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_25": {
+        "name": "第26部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_26": {
+        "name": "第27部队",
+        "template": "ns:armor_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_27": {
+        "name": "第28部队",
+        "template": "ns:guard_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_28": {
+        "name": "第29部队",
+        "template": "ns:line_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_29": {
+        "name": "第30部队",
+        "template": "ns:mobile_v1",
+        "hq": "ns:second",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      },
+      "ns:unit_30": {
+        "name": "第31部队",
+        "template": "ns:line_v1",
+        "hq": "ns:first",
+        "reserve": false,
+        "organization_bp": 8200,
+        "experience_bp": 3500
+      }
+    },
+    "commands": {
+      "ns:front": {
+        "name": "沿岸战区",
+        "parent": null
+      },
+      "ns:first": {
+        "name": "第一军团",
+        "parent": "ns:front"
+      },
+      "ns:second": {
+        "name": "第二军团",
+        "parent": "ns:front"
+      }
+    },
+    "default_km": 32,
+    "roads": [
+      {
+        "to": "ns:r_southend",
+        "km": 51,
+        "speed_bp": 8500,
+        "from": "ns:r_london"
+      },
+      {
+        "to": "ns:r_london",
+        "km": 51,
+        "speed_bp": 10000,
+        "from": "ns:r_southend"
+      }
+    ],
+    "open_crossings": {}
+  }
+}

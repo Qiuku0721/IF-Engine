@@ -1,0 +1,24 @@
+﻿名称,旧地点ID,旧地块,全球底图采样,研究地块,研究省,研究层归属,同块地点,研究陆邻
+米德尔堡,ns:city_middelburg,ns:r_middelburg,earth:ocean,R4345,P944,荷兰,,R4346 R4348 R4351
+蒙斯,ns:city_mons,ns:r_mons,earth:r_bel,R4550,P853,比利时,,R4546 R4548 R4552 R4558 R4570 R4571
+绍森德,ns:city_southend,ns:r_southend,earth:r_gbr,R2814,P848,英国,,R2801 R2808 R2811 R2815 R2823 R2824 R2826
+阿拉斯,ns:city_arras,ns:r_arras,earth:r_fra,R4566,P915,法国,,R4547 R4565 R4568 R4569 R4574 R4575
+根特,ns:city_gent,ns:r_gent,earth:r_bel,R4546,P853,比利时,,R4351 R4352 R4543 R4548 R4550 R4552
+剑桥,ns:city_cambridge,ns:r_cambridge,earth:r_gbr,R2795,P848,英国,,R2781 R2786 R2788 R2801 R2804 R2808
+伊普斯威奇,ns:city_ipswich,ns:r_ipswich,earth:r_gbr,R2805,P986,英国,,R2793 R2796 R2798 R2811
+布赖顿,ns:city_brighton,ns:r_brighton,earth:r_gbr,R2834,P821,英国,,R2822 R2825 R2826
+卢顿,ns:city_luton,ns:r_luton,earth:r_gbr,R2807,P848,英国,,R2791 R2803 R2804 R2815 R2820
+多佛,ns:city_dover,ns:r_dover,earth:ocean,R2823,P848,英国,,R2814 R2824
+乌得勒支,ns:city_utrecht,ns:r_utrecht,earth:r_nld,R4336,P700,荷兰,Haarlem Amsterdam,R4332 R4335 R4339 R4341 R4344
+哈勒姆,ns:city_haarlem,ns:r_haarlem,earth:r_nld,R4336,P700,荷兰,Utrecht Amsterdam,R4332 R4335 R4339 R4341 R4344
+加来,ns:city_calais,ns:r_calais,earth:r_fra,R4564,P927,法国,,R4563 R4565 R4567 R4568
+布鲁日,ns:city_brugge,ns:r_brugge,earth:r_bel,R4543,P853,比利时,,R4351 R4546 R4547 R4553
+那慕尔,ns:city_namur,ns:r_namur,earth:r_bel,R4557,P853,比利时,Charleroi,R4544 R4548 R4549 R4558 R4559 R4578
+沙勒罗瓦,ns:city_charleroi,ns:r_charleroi,earth:r_bel,R4557,P853,比利时,Namur,R4544 R4548 R4549 R4558 R4559 R4578
+鹿特丹,ns:city_rotterdam,ns:r_rotterdam,earth:r_nld,R4339,P944,荷兰,The Hague,R4336 R4344 R4346 R4347
+里尔,ns:city_lille,ns:r_lille,earth:r_fra,R4569,P915,法国,,R4547 R4553 R4566 R4570 R4575 R4576
+安特卫普,ns:city_antwerpen,ns:r_antwerpen,earth:r_bel,R4544,P853,比利时,,R4344 R4346 R4347 R4542 R4548 R4549 R4557
+海牙,ns:city_hague,ns:r_hague,earth:r_nld,R4339,P944,荷兰,Rotterdam,R4336 R4344 R4346 R4347
+布鲁塞尔,ns:city_brussels,ns:r_brussels,earth:r_bel,R4548,P853,比利时,,R4346 R4352 R4544 R4546 R4550 R4557 R4558
+阿姆斯特丹,ns:city_amsterdam,ns:r_amsterdam,earth:r_nld,R4336,P700,荷兰,Utrecht Haarlem,R4332 R4335 R4339 R4341 R4344
+伦敦,ns:city_london,ns:r_london,earth:r_gbr,R2815,P848,英国,,R2804 R2807 R2808 R2814 R2820 R2822 R2826

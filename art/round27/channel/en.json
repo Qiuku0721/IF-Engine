@@ -1,0 +1,6 @@
+{
+  "art.channel:title": "Grain supply",
+  "official.channel:stores": "Supply request from Lille grain depot",
+  "official.channel:dispatch": "Send 12 crates of grain from the rear",
+  "official.channel:mill": "Add a night shift at the mill to double output for two days"
+}

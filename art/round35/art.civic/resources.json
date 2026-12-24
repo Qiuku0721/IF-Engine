@@ -1,0 +1,8 @@
+{
+  "images": {
+    "art.core:council": "council.png",
+    "art.core:ballot": "ballot.png",
+    "art.core:negotiation": "negotiation.png",
+    "art.core:treaty": "treaty.png"
+  }
+}

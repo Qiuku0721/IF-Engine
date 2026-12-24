@@ -1,0 +1,135 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ Title="IF Engine · 战略指挥室" Width="1210" Height="716" MinWidth="840" MinHeight="510"
+ Background="#101820" FontFamily="Microsoft YaHei UI" Foreground="#F4E3C4" WindowStartupLocation="CenterScreen">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="{DynamicResource action_button}"/>
+   <Setter Property="Height" Value="53"/><Setter Property="Margin" Value="0,5"/>
+   <Setter Property="Foreground" Value="#FFE7BC"/><Setter Property="FontSize" Value="21"/>
+   <Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border Name="Frame" Background="{TemplateBinding Background}" BorderThickness="0">
+     <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Frame" Property="Background" Value="{DynamicResource action_button_hover}"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Frame" Property="BorderBrush" Value="#FFDF8D"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="Frame" Property="Background" Value="{DynamicResource action_button_pressed}"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Frame" Property="Background" Value="{DynamicResource action_button_disabled}"/><Setter TargetName="Frame" Property="Opacity" Value=".45"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="ListBoxItem">
+   <Setter Property="Padding" Value="15,9"/><Setter Property="Margin" Value="0,2"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+    <Border Name="Row" Background="{DynamicResource list_row}" Padding="{TemplateBinding Padding}" BorderThickness="2,0,0,0" BorderBrush="#78613E">
+     <ContentPresenter/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Row" Property="Background" Value="{DynamicResource list_row_hover}"/></Trigger>
+     <Trigger Property="IsSelected" Value="True"><Setter TargetName="Row" Property="Background" Value="{DynamicResource list_row_selected}"/><Setter TargetName="Row" Property="BorderBrush" Value="#FFCE74"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <Viewbox><Grid Width="1280" Height="720" Name="Scene">
+  <Border VerticalAlignment="Top" Height="59" Background="{DynamicResource TopFrame}" BorderBrush="#AA854F" BorderThickness="0,0,0,2">
+   <DockPanel Margin="32,0">
+    <Image Name="Crest" Width="44" Margin="0,0,18,0"/>
+    <TextBlock VerticalAlignment="Center" FontSize="21" Text="战略指挥室"/>
+    <TextBlock VerticalAlignment="Center" HorizontalAlignment="Right" FontSize="18" Foreground="#D8B376" Text="IF ENGINE     /     作战准备"/>
+   </DockPanel>
+  </Border>
+  <Border Name="MainPanel" Margin="48,99,0,54" HorizontalAlignment="Left" Width="444" Background="{DynamicResource PanelFrame}" BorderBrush="#BD995E" BorderThickness="2" CornerRadius="10" Padding="28,23">
+   <StackPanel>
+    <Image Source="{DynamicResource Wordmark}" Stretch="Uniform" Height="56" HorizontalAlignment="Center"/>
+    <TextBlock Text="──  战 略 模 拟 引 擎  ──" FontSize="17" Foreground="#DBB675" HorizontalAlignment="Center" Margin="0,6,0,14"/>
+    <Button Name="New" Content="新游戏"/><Button Name="Continue" Content="继续游戏"/>
+    <Button Name="Load" Content="读取存档"/><Button Name="Multi" Content="多人大厅"/><Button Name="Mods" Content="模组配置"/><Button Name="Quit" Content="退出"/>
+    <TextBlock Name="Hint" HorizontalAlignment="Center" FontSize="15" Margin="0,4,0,0" Foreground="#D8B376"/>
+   </StackPanel>
+  </Border>
+  <Border Name="Sheet" Margin="525,99,48,54" Background="{DynamicResource FileFrame}" BorderBrush="#BD995E" BorderThickness="2" CornerRadius="10" Padding="24">
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="53"/><RowDefinition Height="238"/><RowDefinition/><RowDefinition Height="73"/></Grid.RowDefinitions>
+    <TextBlock Name="Title" FontSize="27" Foreground="#F4CD86"/>
+    <ListBox Name="Choices" Grid.Row="1" FontSize="18" Background="Transparent" Foreground="#F4E3C4" BorderThickness="0"/>
+    <TextBox Name="Details" Grid.Row="2" IsReadOnly="True" TextWrapping="Wrap" FontSize="16" Foreground="#EDDCBC" Margin="0,12" VerticalScrollBarVisibility="Auto" Background="Transparent" BorderThickness="0"/>
+    <DockPanel Grid.Row="3"><Button Name="Back" Content="返回" Width="154" Margin="0,5,16,5"/><Button Name="Accept"/></DockPanel>
+   </Grid>
+  </Border>
+  <Border Name="Lobby" Visibility="Collapsed" Margin="43,86,43,31" Background="{DynamicResource LobbyFrame}" BorderBrush="#BD995E" BorderThickness="2" CornerRadius="9" Padding="24,15">
+   <Border.Resources>
+    <Style TargetType="ComboBox">
+     <Setter Property="Foreground" Value="#F3E3C5"/>
+     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBox">
+      <Grid>
+       <ToggleButton IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" Focusable="False">
+        <ToggleButton.Template><ControlTemplate TargetType="ToggleButton">
+         <Border Background="#101F2C" BorderBrush="#796341" BorderThickness="1" Padding="10,0">
+          <TextBlock Text="▾" Foreground="#DBB675" FontSize="18" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+         </Border>
+        </ControlTemplate></ToggleButton.Template>
+       </ToggleButton>
+       <ContentPresenter IsHitTestVisible="False" Margin="10,0,30,0" VerticalAlignment="Center" Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"/>
+       <Popup Name="PART_Popup" Placement="Bottom" IsOpen="{TemplateBinding IsDropDownOpen}" AllowsTransparency="True" Focusable="False">
+        <Border Background="#10202D" BorderBrush="#AB8B55" BorderThickness="1" MinWidth="{Binding ActualWidth,RelativeSource={RelativeSource TemplatedParent}}">
+         <ScrollViewer MaxHeight="220" VerticalScrollBarVisibility="Auto"><ItemsPresenter/></ScrollViewer>
+        </Border>
+       </Popup>
+      </Grid>
+     </ControlTemplate></Setter.Value></Setter>
+    </Style>
+    <Style TargetType="ComboBoxItem">
+     <Setter Property="Foreground" Value="#F4E3C4"/>
+     <Setter Property="Padding" Value="10,6"/>
+     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ComboBoxItem">
+      <Border Name="Item" Background="#10202D" Padding="{TemplateBinding Padding}"><ContentPresenter/></Border>
+      <ControlTemplate.Triggers>
+       <Trigger Property="IsHighlighted" Value="True"><Setter TargetName="Item" Property="Background" Value="{DynamicResource list_row_selected}"/></Trigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate></Setter.Value></Setter>
+    </Style>
+    <Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+     <Setter Property="FontSize" Value="17"/><Setter Property="Height" Value="42"/><Setter Property="Margin" Value="3,5"/><Setter Property="Background" Value="{DynamicResource action_button}"/>
+    </Style>
+    <Style TargetType="TextBox">
+     <Setter Property="Background" Value="#09121B"/><Setter Property="Foreground" Value="#F3E3C5"/><Setter Property="BorderBrush" Value="#796341"/><Setter Property="Padding" Value="8,6"/><Setter Property="FontSize" Value="16"/><Setter Property="VerticalContentAlignment" Value="Center"/>
+    </Style>
+   </Border.Resources>
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="55"/><RowDefinition/><RowDefinition Height="54"/></Grid.RowDefinitions>
+    <DockPanel><TextBlock Text="多人大厅" Foreground="#F4CD86" FontSize="28" Margin="0,0,28,0"/><TextBlock Name="Profile" Margin="0,9" FontSize="17" TextTrimming="CharacterEllipsis"/></DockPanel>
+    <Grid Grid.Row="1">
+     <Grid.ColumnDefinitions><ColumnDefinition Width="390"/><ColumnDefinition Width="28"/><ColumnDefinition/></Grid.ColumnDefinitions>
+     <StackPanel>
+      <TextBlock Text="01   /   主机     ·     选择 2 至 4 国，首行为房主" Foreground="#DBB675" FontSize="17"/>
+      <ListBox Name="Nations" SelectionMode="Multiple" Height="135" Margin="0,10,0,6" Background="#09121B" Foreground="#F3E3C5" FontSize="16" BorderBrush="#796341">
+       <ListBox.Template><ControlTemplate TargetType="ListBox">
+        <Border Background="#09121B" BorderBrush="#796341" BorderThickness="1">
+         <ScrollViewer VerticalScrollBarVisibility="Auto"><ItemsPresenter/></ScrollViewer>
+        </Border>
+       </ControlTemplate></ListBox.Template>
+      </ListBox>
+      <DockPanel><Button Name="CreateRoom" DockPanel.Dock="Right" Width="116" Content="建立房间"/><TextBox Name="Bind" Text="127.0.0.1:0" Margin="0,5,6,5" ToolTip="监听地址与端口，0 表示自动分配"/></DockPanel>
+      <TextBlock Text="本机检查点    /    选中原配置后恢复" Foreground="#DBB675" FontSize="16" Margin="0,9,0,7"/>
+      <ComboBox Name="Archives" FontSize="16" Height="34"/>
+      <UniformGrid Columns="2"><Button Name="ResumeRoom" Content="恢复主机"/><Button Name="StopRoom" Content="停止主机"/></UniformGrid>
+      <TextBox Name="Folder" IsReadOnly="True" TextWrapping="Wrap" Height="91" VerticalScrollBarVisibility="Auto" Text="仅限本机或可信网络。每人只领取自己的 seat 文件。请勿公开房间目录。"/>
+     </StackPanel>
+     <StackPanel Grid.Column="2">
+      <TextBlock Text="02   /   连接     ·     地址与房间码" Foreground="#DBB675" FontSize="17"/>
+      <DockPanel><Button DockPanel.Dock="Right" Name="CheckRoom" Width="122" Content="核对配置"/><TextBox Name="Address" Margin="0,5,6,5" ToolTip="主机地址:端口#房间码"/></DockPanel>
+      <DockPanel><Button DockPanel.Dock="Right" Name="Browse" Width="122" Content="席位文件…"/><TextBox Name="SeatFile" Margin="0,5,6,5" ToolTip="本席 seat-N.json 路径"/></DockPanel>
+      <UniformGrid Columns="5"><Button Name="RemoteMap" Content="战略地图"/><Button Name="Join" Content="加入 / 重连"/><Button Name="Leave" Content="断开席位"/><Button Name="Ready" Content="准备"/><Button Name="Begin" Content="房主开局"/></UniformGrid>
+      <DockPanel><StackPanel Name="Flags" DockPanel.Dock="Left" Orientation="Horizontal"/><TextBlock Name="Clock" FontSize="19" Foreground="#F4CD86" Margin="0,8,0,7"/></DockPanel>
+      <TextBox Name="Roster" Height="148" VerticalScrollBarVisibility="Auto" TextWrapping="Wrap" IsReadOnly="True"/>
+      <DockPanel><Button Name="Step" DockPanel.Dock="Right" Content="推进一小时" Width="125"/><Button Name="Decide" DockPanel.Dock="Right" Content="提交选择" Width="110"/><ComboBox Name="Events" FontSize="15" Margin="0,6,6,6"/></DockPanel>
+     </StackPanel>
+    </Grid>
+    <DockPanel Grid.Row="2"><Button DockPanel.Dock="Right" Name="ExitLobby" Width="155" Content="返回主菜单"/><TextBox Name="Notice" Margin="0,4,12,4" TextWrapping="Wrap" IsReadOnly="True" VerticalScrollBarVisibility="Auto" BorderThickness="0" Background="Transparent" Foreground="#E3BE82"/></DockPanel>
+   </Grid>
+  </Border>
+ </Grid></Viewbox>
+</Window>
+
