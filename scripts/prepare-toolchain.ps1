@@ -15,7 +15,8 @@ try {
         Copy-Item -LiteralPath (Join-Path $source $dll) -Destination $destination -Force
     }
     Copy-Item -LiteralPath (Join-Path $source 'llvm-ar.exe') -Destination (Join-Path $destination 'dlltool.exe') -Force
-    Write-Output 'Project-local LLVM dlltool driver is ready.'
+    Copy-Item -LiteralPath (Join-Path $source 'rust-lld.exe') -Destination (Join-Path $destination 'ld.exe') -Force
+    Write-Output 'Project-local LLVM dlltool and linker are ready.'
 } finally {
     Pop-Location
 }
